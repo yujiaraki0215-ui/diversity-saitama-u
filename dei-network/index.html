@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>埼玉大学 DEI研究ネットワークマップ</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    :root {
+      --bg:    #0d1720;
+      --panel: #162030;
+      --bdr:   #243348;
+      --text:  #dde8f2;
+      --muted: #7a96b0;
+      --acc:   #4a9eff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Hiragino Sans','Meiryo','Yu Gothic',sans-serif;
+      background: var(--bg); color: var(--text);
+      height: 100vh; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    header {
+      background: var(--panel); border-bottom: 1px solid var(--bdr);
+      padding: 8px 16px; display: flex; align-items: center; gap: 12px; flex-shrink: 0;
+    }
+    header h1 { font-size: 14px; font-weight: 700; white-space: nowrap; }
+    header .sub { font-size: 11px; color: var(--muted); white-space: nowrap; }
+    .mode-toggle {
+      display: flex; background: var(--bg); border: 1px solid var(--bdr);
+      border-radius: 6px; overflow: hidden; flex-shrink: 0;
+    }
+    .mode-btn {
+      padding: 5px 11px; font-size: 11px; font-family: inherit;
+      cursor: pointer; border: none; background: transparent;
+      color: var(--muted); transition: all .15s; white-space: nowrap;
+    }
+    .mode-btn.active { background: var(--acc); color: #fff; font-weight: 600; }
+    .search-wrap { margin-left: auto; flex-shrink: 0; }
+    .search-wrap input {
+      background: var(--bg); border: 1px solid var(--bdr);
+      color: var(--text); padding: 5px 11px; border-radius: 6px;
+      width: 160px; font-size: 12px; font-family: inherit;
+    }
+    .search-wrap input:focus { outline: none; border-color: var(--acc); }
+    .search-wrap input::placeholder { color: var(--muted); }
+
+    .main { display: flex; flex: 1; overflow: hidden; }
+
+    /* ── Sidebar ── */
+    .sidebar {
+      width: 268px; background: var(--panel);
+      border-right: 1px solid var(--bdr);
+      display: flex; flex-direction: column; overflow: hidden; flex-shrink: 0;
+    }
+    .sb-sec { padding: 10px 12px; border-bottom: 1px solid var(--bdr); flex-shrink: 0; }
+    .sb-sec h3 {
+      font-size: 10px; text-transform: uppercase; letter-spacing: .09em;
+      color: var(--muted); margin-bottom: 7px;
+    }
+    .kw-filters { display: flex; flex-wrap: wrap; gap: 4px; }
+    .kw-btn {
+      padding: 3px 8px; border-radius: 10px; font-size: 11px;
+      cursor: pointer; border: 1px solid var(--bdr);
+      background: transparent; color: var(--muted); font-family: inherit;
+      transition: all .15s; white-space: nowrap;
+    }
+    .kw-btn.active { font-weight: 600; }
+    /* group filter */
+    .grp-filters { display: flex; flex-wrap: wrap; gap: 4px; }
+    .grp-btn {
+      padding: 3px 9px; border-radius: 10px; font-size: 11px;
+      cursor: pointer; border: 1px solid; background: transparent;
+      font-family: inherit; transition: all .15s; white-space: nowrap;
+    }
+    .grp-btn.active { font-weight: 600; }
+    /* legend */
+    .leg-row { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; font-size: 12px; }
+    .ldot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
+
+    /* ── Info panel ── */
+    .info-panel { padding: 12px; flex: 1; overflow-y: auto; }
+    .info-empty {
+      height: 100%; display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-size: 12px; text-align: center; line-height: 2.2;
+    }
+    .rc-name { font-size: 15px; font-weight: 700; margin-bottom: 3px; }
+    .rc-badge {
+      display: inline-block; font-size: 10px; padding: 1px 7px;
+      border-radius: 9px; margin-bottom: 9px; margin-right: 3px;
+    }
+    .rc-sub { font-size: 11px; color: var(--muted); line-height: 1.7; margin-bottom: 8px; }
+    .rc-lbl {
+      font-size: 10px; text-transform: uppercase; letter-spacing: .09em;
+      color: var(--muted); margin-top: 11px; margin-bottom: 5px;
+    }
+    .rc-body { font-size: 12px; color: #adc4d8; line-height: 1.75; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .tag {
+      padding: 2px 7px; border-radius: 9px; font-size: 11px;
+      background: rgba(74,158,255,.1); color: var(--acc);
+      border: 1px solid rgba(74,158,255,.2);
+    }
+    .course-list { font-size: 11px; color: #8ab0cc; line-height: 2; }
+    .conn-item {
+      padding: 6px 0; border-bottom: 1px solid var(--bdr);
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+    }
+    .conn-item:last-child { border-bottom: none; }
+    .conn-item:hover .conn-name { color: var(--acc); }
+    .conn-name { font-size: 12px; }
+    .conn-dept { font-size: 10px; color: var(--muted); margin-top: 1px; }
+    .conn-kws { font-size: 10px; color: var(--muted); text-align: right; max-width: 100px; line-height: 1.5; }
+
+    /* ── Graph ── */
+    .graph-area { flex: 1; position: relative; overflow: hidden; }
+    svg { width: 100%; height: 100%; display: block; }
+    .stats-bar {
+      position: absolute; top: 10px; left: 10px;
+      display: flex; gap: 7px; pointer-events: none;
+    }
+    .stat-chip {
+      background: rgba(22,32,48,.88); border: 1px solid var(--bdr);
+      border-radius: 5px; padding: 3px 9px; font-size: 11px; color: var(--muted);
+    }
+    .stat-chip b { color: var(--text); }
+    .data-note {
+      position: absolute; bottom: 10px; left: 10px;
+      font-size: 10px; color: var(--muted); pointer-events: none;
+      background: rgba(22,32,48,.75); padding: 3px 8px; border-radius: 4px;
+    }
+    .ctrls { position: absolute; bottom: 14px; right: 14px; display: flex; flex-direction: column; gap: 4px; }
+    .ctrl-btn {
+      width: 30px; height: 30px; background: var(--panel); border: 1px solid var(--bdr);
+      color: var(--text); border-radius: 6px; font-size: 15px;
+      cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: inherit;
+    }
+    .ctrl-btn:hover { background: var(--bdr); }
+    #tooltip {
+      position: absolute; background: rgba(22,32,48,.96); border: 1px solid var(--bdr);
+      border-radius: 6px; padding: 6px 10px; font-size: 12px;
+      pointer-events: none; display: none; z-index: 100; max-width: 210px; line-height: 1.6;
+    }
+    #tooltip .tt-name { font-weight: 700; margin-bottom: 1px; }
+    #tooltip .tt-kws { font-size: 10px; color: var(--muted); margin-top: 3px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>埼玉大学 DEI研究ネットワークマップ</h1>
+    <div class="sub">多様性・公平性・包摂に関わる研究者間の関係可視化</div>
+  </div>
+  <div class="mode-toggle">
+    <button class="mode-btn active" id="btn-uni">研究者間ネットワーク</button>
+    <button class="mode-btn" id="btn-bi">キーワードマップ</button>
+  </div>
+  <div class="search-wrap">
+    <input type="text" id="search" placeholder="研究者名で検索…">
+  </div>
+</header>
+
+<div class="main">
+  <div class="sidebar">
+    <div class="sb-sec">
+      <h3>所属グループ</h3>
+      <div class="grp-filters" id="grp-filters"></div>
+    </div>
+    <div class="sb-sec">
+      <h3>研究キーワード（複数選択可）</h3>
+      <div class="kw-filters" id="kw-filters"></div>
+    </div>
+    <div class="sb-sec">
+      <h3>凡例</h3>
+      <div id="legend"></div>
+    </div>
+    <div class="info-panel" id="info-panel">
+      <div class="info-empty">ノードをクリックすると<br>研究者の詳細が表示されます<br><br>
+        <span style="font-size:10px;opacity:.6">線の太さ = 共通キーワード数<br>ノードの大きさ = キーワード数</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="graph-area" id="graph-area">
+    <svg id="graph"></svg>
+    <div class="stats-bar">
+      <div class="stat-chip">研究者 <b id="sn">—</b> 名</div>
+      <div class="stat-chip">接続 <b id="sl">—</b> 件</div>
+      <div class="stat-chip" id="sf" style="display:none">絞込中</div>
+    </div>
+    <div class="data-note">
+      出典: <a href="https://www.saitama-u.ac.jp/hss/diversity/professors/" target="_blank" style="color:#4a9eff">DEI専攻教員ページ</a> ／
+      <a href="https://arts.kyy.saitama-u.ac.jp/outline/teacher.html" target="_blank" style="color:#4a9eff">教養学部教員一覧</a>
+    </div>
+    <div class="ctrls">
+      <button class="ctrl-btn" id="zi">+</button>
+      <button class="ctrl-btn" id="zo">−</button>
+      <button class="ctrl-btn" id="zr" style="font-size:12px">⟲</button>
+    </div>
+    <div id="tooltip"></div>
+  </div>
+</div>
+
+<script>
+// ════════════════════════════════════════════════
+// 所属グループと色定義
+// ════════════════════════════════════════════════
+const GROUPS = {
+  'DEI専攻・人間文化':   '#4a9eff',
+  'DEI専攻・政策科学':   '#47d4a0',
+  '教養学部':            '#ff9147',
+  'ダイバーシティ推進委員': '#ffd147',
+};
+
+// キーワード → テーマ色
+const KW_COL = {
+  'ジェンダー':          '#ff4a8e',
+  'フェミニズム':        '#ff6898',
+  'セクシュアリティ':    '#ff85ae',
+  '性教育':              '#ffa0c0',
+  '性の多様性':          '#ff9ec0',
+  'クィア':              '#e0408a',
+  'インターセクショナリティ': '#ff9eff',
+  '教育学':              '#47d4ff',
+  '比較教育':            '#6adeff',
+  '多様性教育':          '#88e8ff',
+  '高等教育':            '#50c8e0',
+  'リーダーシップ':      '#4090e0',
+  '多様性マネジメント':  '#3070c8',
+  '人権':                '#ffd147',
+  '社会正義':            '#ffe060',
+  '公平性':              '#ffd880',
+  '包摂':                '#c47aff',
+  '社会的包摂':          '#b060ff',
+  'コミュニティ':        '#a050ee',
+  '社会学':              '#4a9eff',
+  '社会運動':            '#5080ff',
+  '医療社会学':          '#60a0ff',
+  '歴史':                '#7090c0',
+  '障害':                '#ff9147',
+  '非正規労働':          '#ffaa60',
+  '女性活躍':            '#ffc080',
+  'ワーク・ライフ・バランス': '#ffd0a0',
+  '災害':                '#e06020',
+  'ケア倫理':            '#d49aff',
+  '政治思想':            '#c478ff',
+  '移民':                '#47f5ff',
+  '多文化共生':          '#40d8f0',
+  '国際比較':            '#80a0ff',
+  '国際協力':            '#6090ff',
+  '開発':                '#70b0a0',
+  '文化人類学':          '#90c070',
+  '生物多様性':          '#7ad47a',
+  '農業生態学':          '#9ae07a',
+  '持続可能性':          '#b0ee90',
+  '環境':                '#60c060',
+  '環境社会学':          '#50b080',
+  '人種':                '#ffa0a0',
+};
+
+// ════════════════════════════════════════════════
+// 研究者データ（15名）
+// ════════════════════════════════════════════════
+const researchers = [
+  // ── DEI専攻・人間文化プログラム ──
+  {
+    id: 'tashiro', name: '田代 美江子', group: 'DEI専攻・人間文化', title: '教授', type: 'core',
+    lab: 'ジェンダー教育学・性教育研究',
+    source: 'https://www.saitama-u.ac.jp/hss/diversity/professors/',
+    research: 'ジェンダー・セクシュアリティ平等と教育をめぐる諸問題。包括的性教育の実践づくりと理論化。性教育史研究。',
+    courses: ['現代的課題と人権','多様性教育論','ダイバーシティ人間形成論Ⅰ・Ⅱ'],
+    keywords: ['ジェンダー','セクシュアリティ','性教育','教育学','人権','多様性教育','包摂'],
+  },
+  {
+    id: 'kitada', name: '北田 佳子', group: 'DEI専攻・人間文化', title: '教授', type: 'core',
+    lab: '比較教育学・コミュニティ研究',
+    source: 'https://www.saitama-u.ac.jp/hss/diversity/professors/',
+    research: '日本とアメリカの学校現場におけるコミュニティづくり。人権が尊重される教育環境の形成。比較教育学的アプローチ。',
+    courses: ['現代的課題と人権','社会調査法C（フィールド調査）','ダイバーシティリーダーシップ論Ⅰ・Ⅱ'],
+    keywords: ['教育学','比較教育','コミュニティ','人権','リーダーシップ','多様性教育','国際比較'],
+  },
+  {
+    id: 'watanabe_d', name: '渡辺 大輔', group: 'DEI専攻・人間文化', title: '教授', type: 'core',
+    lab: 'クィア教育学・セクシュアリティ研究',
+    source: 'https://www.saitama-u.ac.jp/hss/diversity/professors/',
+    research: '性の多様性をめぐる学校教育の課題。クィア・ペダゴジーの実践と理論化。インターセクショナリティの教育的応用。',
+    courses: ['現代的課題と人権','インターセクショナリティ論','クィア理論','多様性教育論'],
+    keywords: ['クィア','セクシュアリティ','教育学','性の多様性','インターセクショナリティ','多様性教育','包摂'],
+  },
+  // ── DEI専攻・政策科学プログラム ──
+  {
+    id: 'seyama', name: '瀬山 紀子', group: 'DEI専攻・政策科学', title: '准教授', type: 'core',
+    lab: '社会学・ジェンダー論・災害女性学',
+    source: 'https://www.saitama-u.ac.jp/hss/diversity/professors/',
+    research: '障害のある女性が直面する複合的困難。非正規労働とジェンダー不平等の構造分析。災害時のジェンダー格差。',
+    courses: ['現代的課題と人権','障害学','社会福祉とウェルビーイング','防災・災害学とグローバルジャスティス'],
+    keywords: ['社会学','ジェンダー','障害','フェミニズム','インターセクショナリティ','社会的包摂','人権','非正規労働','災害'],
+  },
+  {
+    id: 'okamura', name: '岡村 利恵', group: 'DEI専攻・政策科学', title: '准教授', type: 'core',
+    lab: '高等教育・多様性マネジメント研究',
+    source: 'https://www.saitama-u.ac.jp/hss/diversity/professors/',
+    research: '高等教育機関におけるリーダーシップ開発と多様性マネジメント。女性活躍推進政策の効果分析。ワーク・ライフ・バランス。',
+    courses: ['現代的課題と人権','ダイバーシティマネジメント論','社会調査法B（統計）','ダイバーシティリーダーシップ論Ⅰ・Ⅱ'],
+    keywords: ['社会学','リーダーシップ','女性活躍','ワーク・ライフ・バランス','高等教育','多様性マネジメント','包摂'],
+  },
+  {
+    id: 'tsushima', name: '對馬 果莉', group: 'DEI専攻・政策科学', title: '准教授', type: 'core',
+    lab: 'フェミニスト政治思想・ケア倫理研究',
+    source: 'https://www.saitama-u.ac.jp/hss/diversity/professors/',
+    research: 'ハンナ・アーレントの政治思想と「複数性」の現代的展開。フェミニスト・ケア倫理の理論化。ケア・ネットワーク構築の政治的条件。',
+    courses: ['現代的課題と人権','ケア論','社会正義と排除と政治論','ダイバーシティ政策科学Ⅰ・Ⅱ'],
+    keywords: ['政治思想','フェミニズム','ケア倫理','社会正義','公平性','包摂','社会的包摂'],
+  },
+  // ── ダイバーシティ推進委員 ──
+  {
+    id: 'araki', name: '荒木 祐二', group: 'ダイバーシティ推進委員', title: '教授', type: 'related',
+    lab: '栽培生態学研究室',
+    source: 'https://park.saitama-u.ac.jp/~agroecology/',
+    research: '農業生態系における作物−害虫−天敵の相互作用研究。生物多様性の保全と持続可能な農業。食料安全保障と環境公平性。',
+    courses: ['栽培生態学','農業生態学特論','生態学','植物保護学'],
+    keywords: ['生物多様性','農業生態学','持続可能性','環境','公平性'],
+    note: '大学院教育学研究科 ダイバーシティ推進委員として参画',
+  },
+  // ── 教養学部（関連教員）──
+  {
+    id: 'omoya', name: '大茂矢 由佳', group: '教養学部', title: '准教授', type: 'related',
+    lab: '人の国際移動・メディア研究',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '日本メディアにおける移民と難民の表象研究。人の国際移動と受け入れ社会の関係。移民・難民の社会的包摂をめぐるメディア言説。',
+    courses: ['文化人類学','メディア論','異文化コミュニケーション'],
+    keywords: ['移民','多文化共生','人権','社会的包摂'],
+  },
+  {
+    id: 'keener', name: 'キーナー ヨハネス', group: '教養学部', title: '教授', type: 'related',
+    lab: '人文地理学・都市社会学研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '日本大都市における地域再生とコミュニティ形成。ホームレス問題を通じた社会的排除と包摂の動態分析。',
+    courses: ['都市社会学','人文地理学','地域研究'],
+    keywords: ['社会学','社会的包摂','コミュニティ'],
+  },
+  {
+    id: 'kosugi', name: '小杉 亮子', group: '教養学部', title: '准教授', type: 'related',
+    lab: '社会学・社会運動論研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '戦後日本の社会運動研究。学生運動の組織論・行為論的分析。権利運動と社会変革の歴史社会学。',
+    courses: ['社会学','社会運動論','社会調査法'],
+    keywords: ['社会学','社会運動','人権'],
+  },
+  {
+    id: 'miyata', name: '宮田 伊知郎', group: '教養学部', title: '教授', type: 'related',
+    lab: 'アメリカ史・人種関係研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: 'アメリカ都市における人種関係の変容研究。公民権運動以降の都市人種分離と統合のダイナミクス。',
+    courses: ['アメリカ史','アメリカ研究','近現代史'],
+    keywords: ['人種','多文化共生','人権'],
+  },
+  {
+    id: 'sato_m', name: '佐藤 雅浩', group: '教養学部', title: '教授', type: 'related',
+    lab: '歴史社会学・医療社会学研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '精神医学的知識の社会的影響研究。精神障害の社会構築と排除のメカニズム。医療と社会的スティグマの歴史社会学。',
+    courses: ['歴史社会学','医療社会学','社会学'],
+    keywords: ['社会学','医療社会学','障害','歴史'],
+  },
+  {
+    id: 'sadamatsu', name: '定松 淳', group: '教養学部', title: '准教授', type: 'related',
+    lab: '環境社会学・科学技術社会学研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '環境問題と原発政策の社会学的分析。科学技術リスクの社会的認知とコミュニティ。環境正義と地域社会。',
+    courses: ['環境社会学','科学技術論','社会学'],
+    keywords: ['環境社会学','社会学','環境'],
+  },
+  {
+    id: 'kondo', name: '近藤 久洋', group: '教養学部', title: '教授', type: 'related',
+    lab: '国際開発学・比較政治学研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '開発途上国の政治・ガバナンス研究。国際開発における包摂的成長と公平性。比較政治制度論。',
+    courses: ['国際開発論','比較政治学','グローバル・スタディーズ'],
+    keywords: ['国際協力','国際比較','開発','公平性'],
+  },
+  {
+    id: 'miura', name: '三浦 敦', group: '教養学部', title: '教授', type: 'related',
+    lab: '文化人類学・農村開発研究室',
+    source: 'https://arts.kyy.saitama-u.ac.jp/outline/teacher.html',
+    research: '土地制度と農村組織の比較研究。貧困削減と社会的包摂。グローバル・サウスにおける開発と地域住民の主体性。',
+    courses: ['文化人類学','開発人類学','フィールド調査法'],
+    keywords: ['文化人類学','開発','社会的包摂','国際協力'],
+  },
+];
+
+// 共通キーワードからリンクを自動生成
+function buildLinks(rs) {
+  const lks = [];
+  for (let i = 0; i < rs.length; i++)
+    for (let j = i+1; j < rs.length; j++) {
+      const sh = rs[i].keywords.filter(k => rs[j].keywords.includes(k));
+      if (sh.length) lks.push({ source: rs[i].id, target: rs[j].id, shared: sh, weight: sh.length });
+    }
+  return lks;
+}
+const ALL_LINKS = buildLinks(researchers);
+
+// フィルターに表示するキーワード（重要度順）
+const KEY_KWS = [
+  'ジェンダー','フェミニズム','セクシュアリティ','クィア','性の多様性',
+  '教育学','多様性教育','人権','社会正義','公平性',
+  '包摂','社会的包摂','社会学','障害','インターセクショナリティ',
+  '移民','多文化共生','リーダーシップ','女性活躍',
+  '環境','生物多様性','持続可能性','国際協力','開発',
+];
+
+// ════════════════════════════════════════════════
+// UI構築
+// ════════════════════════════════════════════════
+
+// 凡例
+const legendEl = document.getElementById('legend');
+Object.entries(GROUPS).forEach(([nm, col]) => {
+  const el = document.createElement('div'); el.className = 'leg-row';
+  el.innerHTML = `<div class="ldot" style="background:${col}"></div><span style="font-size:12px">${nm}</span>`;
+  legendEl.appendChild(el);
+});
+const noteEl = document.createElement('div');
+noteEl.style.cssText = 'font-size:10px;color:#7a96b0;margin-top:7px;border-top:1px solid #243348;padding-top:6px;line-height:1.7';
+noteEl.innerHTML = '破線円 = 関連教員（委員会等）<br>実線 = 共通研究キーワード<br>線の太さ = 共通キーワード数';
+legendEl.appendChild(noteEl);
+
+// グループフィルター
+const activeGroups = new Set();
+const grpFiltersEl = document.getElementById('grp-filters');
+Object.entries(GROUPS).forEach(([nm, col]) => {
+  const btn = document.createElement('button'); btn.className = 'grp-btn';
+  btn.textContent = nm; btn.style.borderColor = col; btn.style.color = col;
+  btn.addEventListener('click', () => {
+    if (activeGroups.has(nm)) { activeGroups.delete(nm); btn.classList.remove('active'); btn.style.background='transparent'; }
+    else { activeGroups.add(nm); btn.classList.add('active'); btn.style.background=col+'22'; }
+    updateViz();
+  });
+  grpFiltersEl.appendChild(btn);
+});
+
+// キーワードフィルター
+const activeKws = new Set();
+const kwFiltersEl = document.getElementById('kw-filters');
+KEY_KWS.forEach(kw => {
+  const col = KW_COL[kw] || '#7a96b0';
+  const btn = document.createElement('button'); btn.className = 'kw-btn';
+  btn.textContent = kw; btn.style.borderColor = col+'77';
+  btn.addEventListener('click', () => {
+    if (activeKws.has(kw)) { activeKws.delete(kw); btn.classList.remove('active'); btn.style.background='transparent'; btn.style.color=''; }
+    else { activeKws.add(kw); btn.classList.add('active'); btn.style.background=col+'22'; btn.style.color=col; btn.style.borderColor=col; }
+    updateViz();
+  });
+  kwFiltersEl.appendChild(btn);
+});
+
+// ════════════════════════════════════════════════
+// D3 グラフ
+// ════════════════════════════════════════════════
+const gArea = document.getElementById('graph-area');
+const W = () => gArea.clientWidth, H = () => gArea.clientHeight;
+
+const svg = d3.select('#graph');
+const root = svg.append('g');
+const colorScale = d3.scaleOrdinal().domain(Object.keys(GROUPS)).range(Object.values(GROUPS));
+
+const zoom = d3.zoom().scaleExtent([.1,6]).on('zoom', e => root.attr('transform', e.transform));
+svg.call(zoom);
+
+const linkLyr = root.append('g').attr('class','lyr-l');
+const nodeLyr = root.append('g').attr('class','lyr-n');
+const kwLyr   = root.append('g').attr('class','lyr-k');
+
+const sim = d3.forceSimulation()
+  .force('link',    d3.forceLink().id(d=>d.id).distance(d=>Math.max(85,145-d.weight*14)).strength(.25))
+  .force('charge',  d3.forceManyBody().strength(-260))
+  .force('center',  d3.forceCenter(W()/2, H()/2))
+  .force('collide', d3.forceCollide(d=>nodeR(d)+7));
+
+const tip = document.getElementById('tooltip');
+let linkSel = linkLyr.selectAll('line');
+let nodeSel = nodeLyr.selectAll('g.nd');
+let kwSel   = kwLyr.selectAll('g.kwn');
+let selId = null;
+let mode = 'uni';
+
+function nodeR(d) { return d.type==='keyword' ? 15 : (d.type==='related' ? 18 : 11+d.keywords.length*1.6); }
+
+// ── ユニパータイト描画 ──────────────────────────
+function renderUni(nodes, links) {
+  kwLyr.selectAll('*').remove();
+
+  linkSel = linkLyr.selectAll('line')
+    .data(links, d=>`${d.source.id||d.source}↔${d.target.id||d.target}`)
+    .join(
+      enter => enter.append('line')
+        .attr('stroke','#2a4a6a').attr('stroke-opacity',.5).attr('stroke-width',d=>d.weight*1.8)
+        .on('mouseenter', function(e,d){
+          tip.style.display='block';
+          tip.innerHTML=`<div style="font-size:10px;color:#7a96b0;margin-bottom:3px">共通キーワード</div>${d.shared.map(k=>`<span style="color:${KW_COL[k]||'#dde8f2'}">${k}</span>`).join(' ／ ')}`;
+        })
+        .on('mousemove', e=>{ tip.style.left=(e.offsetX+14)+'px'; tip.style.top=(e.offsetY-10)+'px'; })
+        .on('mouseleave', ()=>{ tip.style.display='none'; }),
+      update => update.attr('stroke-width', d=>d.weight*1.8),
+      exit => exit.remove()
+    );
+
+  nodeSel = nodeLyr.selectAll('g.nd')
+    .data(nodes, d=>d.id)
+    .join(
+      enter => {
+        const g = enter.append('g').attr('class','nd').style('cursor','pointer')
+          .call(d3.drag()
+            .on('start',(e,d)=>{ if(!e.active) sim.alphaTarget(.3).restart(); d.fx=d.x; d.fy=d.y; })
+            .on('drag', (e,d)=>{ d.fx=e.x; d.fy=e.y; })
+            .on('end',  (e,d)=>{ if(!e.active) sim.alphaTarget(0); d.fx=null; d.fy=null; })
+          )
+          .on('click',(e,d)=>{ e.stopPropagation(); selectNode(d); })
+          .on('mouseenter',(e,d)=>{
+            tip.style.display='block';
+            tip.innerHTML=`<div class="tt-name">${d.name}</div><div style="font-size:10px;color:${colorScale(d.group)}">${d.group} / ${d.title}</div><div class="tt-kws">${d.keywords.join(' · ')}</div>`;
+          })
+          .on('mousemove', e=>{ tip.style.left=(e.offsetX+14)+'px'; tip.style.top=(e.offsetY-10)+'px'; })
+          .on('mouseleave', ()=>{ tip.style.display='none'; });
+
+        // 破線外枠（関連教員）
+        g.append('circle').attr('class','outer')
+          .attr('r',d=>nodeR(d)+5).attr('fill','none')
+          .attr('stroke',d=>colorScale(d.group)).attr('stroke-width',2)
+          .attr('stroke-dasharray',d=>d.type==='related'?'4,3':'none')
+          .attr('opacity',d=>d.type==='related'?.65:0);
+
+        g.append('circle').attr('class','main')
+          .attr('r',nodeR)
+          .attr('fill',d=>colorScale(d.group))
+          .attr('fill-opacity',d=>d.type==='related'?.55:.88)
+          .attr('stroke','#0d1720').attr('stroke-width',1.5);
+
+        g.append('circle').attr('class','glow')
+          .attr('r',d=>nodeR(d)+8).attr('fill','none')
+          .attr('stroke','#fff').attr('stroke-width',2.5).attr('opacity',0);
+
+        g.append('text')
+          .attr('dy',d=>nodeR(d)+14).attr('text-anchor','middle')
+          .attr('font-size','12px').attr('font-weight','600')
+          .attr('fill','#dde8f2').attr('pointer-events','none')
+          .text(d=>d.name);
+
+        return g;
+      },
+      update => update, exit => exit.remove()
+    );
+
+  svg.on('click',()=>{ selId=null; applySel(); resetInfo(); });
+  sim.nodes(nodes).on('tick',()=>{
+    linkSel.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y)
+           .attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
+    nodeSel.attr('transform',d=>`translate(${d.x},${d.y})`);
+  });
+  sim.force('link').links(links);
+  sim.alpha(.65).restart();
+}
+
+// ── バイパータイト描画 ──────────────────────────
+function renderBi(nodes) {
+  kwLyr.selectAll('*').remove();
+  const allKws = [...new Set(nodes.flatMap(r=>r.keywords))];
+  const kwNodes = allKws.map(kw=>({
+    id:'kw_'+kw, type:'keyword', label:kw, color:KW_COL[kw]||'#7a96b0',
+    x:W()/2+(Math.random()-.5)*280, y:H()/2+(Math.random()-.5)*280,
+  }));
+  const allNodes = [...nodes, ...kwNodes];
+  const kwLinks = [];
+  nodes.forEach(r=>r.keywords.forEach(kw=>{
+    kwLinks.push({source:r.id, target:'kw_'+kw, weight:1, shared:[kw]});
+  }));
+
+  linkSel = linkLyr.selectAll('line')
+    .data(kwLinks, d=>`${d.source.id||d.source}↔${d.target.id||d.target}`)
+    .join(
+      enter => enter.append('line')
+        .attr('stroke',d=>KW_COL[d.shared[0]]||'#7a96b0').attr('stroke-opacity',.28).attr('stroke-width',1.2),
+      update=>update, exit=>exit.remove()
+    );
+
+  nodeSel = nodeLyr.selectAll('g.nd')
+    .data(nodes,d=>d.id)
+    .join(
+      enter => {
+        const g=enter.append('g').attr('class','nd').style('cursor','pointer')
+          .call(d3.drag()
+            .on('start',(e,d)=>{ if(!e.active) sim.alphaTarget(.3).restart(); d.fx=d.x; d.fy=d.y; })
+            .on('drag', (e,d)=>{ d.fx=e.x; d.fy=e.y; })
+            .on('end',  (e,d)=>{ if(!e.active) sim.alphaTarget(0); d.fx=null; d.fy=null; })
+          )
+          .on('click',(e,d)=>{ e.stopPropagation(); selectNode(d); });
+        g.append('circle').attr('class','main').attr('r',nodeR)
+          .attr('fill',d=>colorScale(d.group)).attr('fill-opacity',d=>d.type==='related'?.55:.88)
+          .attr('stroke','#0d1720').attr('stroke-width',1.5);
+        g.append('circle').attr('class','glow')
+          .attr('r',d=>nodeR(d)+8).attr('fill','none').attr('stroke','#fff').attr('stroke-width',2.5).attr('opacity',0);
+        g.append('text').attr('dy',d=>nodeR(d)+14).attr('text-anchor','middle')
+          .attr('font-size','12px').attr('font-weight','600').attr('fill','#dde8f2').attr('pointer-events','none')
+          .text(d=>d.name);
+        return g;
+      },
+      update=>update, exit=>exit.remove()
+    );
+
+  kwSel = kwLyr.selectAll('g.kwn')
+    .data(kwNodes,d=>d.id)
+    .join(
+      enter => {
+        const g=enter.append('g').attr('class','kwn');
+        g.append('circle').attr('r',15)
+          .attr('fill',d=>d.color+'20').attr('stroke',d=>d.color).attr('stroke-width',1.5);
+        g.append('text').attr('dy','.35em').attr('text-anchor','middle')
+          .attr('font-size','10px').attr('fill',d=>d.color).attr('pointer-events','none')
+          .text(d=>d.label);
+        return g;
+      },
+      update=>update, exit=>exit.remove()
+    );
+
+  svg.on('click',()=>{ selId=null; applySel(); resetInfo(); });
+  sim.nodes(allNodes).on('tick',()=>{
+    linkSel
+      .attr('x1',d=>{ const n=allNodes.find(x=>x.id==(d.source.id||d.source)); return n?n.x:0; })
+      .attr('y1',d=>{ const n=allNodes.find(x=>x.id==(d.source.id||d.source)); return n?n.y:0; })
+      .attr('x2',d=>{ const n=allNodes.find(x=>x.id==(d.target.id||d.target)); return n?n.x:0; })
+      .attr('y2',d=>{ const n=allNodes.find(x=>x.id==(d.target.id||d.target)); return n?n.y:0; });
+    nodeSel.attr('transform',d=>`translate(${d.x},${d.y})`);
+    kwSel.attr('transform',d=>`translate(${d.x},${d.y})`);
+  });
+  sim.force('link').links(kwLinks);
+  sim.force('charge').strength(-100);
+  sim.alpha(.8).restart();
+}
+
+// ── ハイライト ────────────────────────────────
+function applySel() {
+  if (!selId) {
+    nodeSel.selectAll('circle.main').attr('fill-opacity',d=>d.type==='related'?.55:.88);
+    nodeSel.selectAll('circle.glow').attr('opacity',0);
+    linkSel.attr('stroke-opacity',.5).attr('stroke','#2a4a6a');
+    return;
+  }
+  const cids = new Set([selId]);
+  linkSel.each(d=>{ const s=d.source.id||d.source,t=d.target.id||d.target; if(s===selId)cids.add(t); if(t===selId)cids.add(s); });
+  nodeSel.selectAll('circle.main').attr('fill-opacity',function(){
+    const id=d3.select(this.parentNode).datum().id;
+    return id===selId?1:cids.has(id)?(d3.select(this.parentNode).datum().type==='related'?.6:.88):.1;
+  });
+  nodeSel.selectAll('circle.glow').attr('opacity',function(){ return d3.select(this.parentNode).datum().id===selId?.55:0; });
+  linkSel
+    .attr('stroke-opacity',d=>{ const s=d.source.id||d.source,t=d.target.id||d.target; return(s===selId||t===selId)?.88:.05; })
+    .attr('stroke',d=>{ const s=d.source.id||d.source,t=d.target.id||d.target; return(s===selId||t===selId)?'#4a9eff':'#2a4a6a'; });
+}
+
+// ── 情報パネル ────────────────────────────────
+function selectNode(d) {
+  if (d.type==='keyword') return;
+  selId = d.id; applySel();
+  const conn = ALL_LINKS
+    .filter(l=>{ const s=l.source.id||l.source,t=l.target.id||l.target; return s===d.id||t===d.id; })
+    .map(l=>{ const s=l.source.id||l.source,t=l.target.id||l.target; const oid=s===d.id?t:s; return { r:researchers.find(r=>r.id===oid), sh:l.shared }; })
+    .sort((a,b)=>b.sh.length-a.sh.length);
+  const col = colorScale(d.group);
+  const badge = (txt,c,bg)=>`<span class="rc-badge" style="background:${bg};color:${c};border:1px solid ${c}55">${txt}</span>`;
+  document.getElementById('info-panel').innerHTML = `
+    <div>
+      <div class="rc-name">${d.name}</div>
+      ${badge(d.group, col, col+'22')}${badge(d.title,'#7a96b0','#243348')}
+      <div class="rc-sub">${d.lab}${d.note?'<br><span style="color:#ffd14788">⚑ '+d.note+'</span>':''}</div>
+      <div class="rc-lbl">研究概要</div>
+      <div class="rc-body">${d.research}</div>
+      <div class="rc-lbl">研究キーワード</div>
+      <div class="tag-list">${d.keywords.map(k=>`<span class="tag" style="color:${KW_COL[k]||'var(--acc)'};border-color:${(KW_COL[k]||'#4a9eff')+'33'};background:${(KW_COL[k]||'#4a9eff')+'11'}">${k}</span>`).join('')}</div>
+      <div class="rc-lbl">担当授業</div>
+      <div class="course-list">${d.courses.map(c=>'・'+c).join('<br>')}</div>
+      ${conn.length?`
+        <div class="rc-lbl" style="margin-top:13px">関連研究者（${conn.length}名）</div>
+        <div>${conn.map(c=>`
+          <div class="conn-item" onclick="window.__sel('${c.r.id}')">
+            <div><div class="conn-name">${c.r.name}</div><div class="conn-dept" style="color:${colorScale(c.r.group)}">${c.r.group}</div></div>
+            <div class="conn-kws">${c.sh.map(k=>`<span style="color:${KW_COL[k]||'#7a96b0'}">${k}</span>`).join('<br>')}</div>
+          </div>`).join('')}</div>
+      `:'<div class="rc-lbl" style="margin-top:13px">他研究者との共通キーワードなし</div>'}
+      ${d.source?`<div style="margin-top:12px"><a href="${d.source}" target="_blank" style="font-size:11px;color:#4a9eff">↗ 詳細ページ</a></div>`:''}
+    </div>`;
+}
+window.__sel = id => { const d=researchers.find(r=>r.id===id); if(d)selectNode(d); };
+function resetInfo() {
+  document.getElementById('info-panel').innerHTML='<div class="info-empty">ノードをクリックすると<br>研究者の詳細が表示されます<br><br><span style="font-size:10px;opacity:.6">線の太さ = 共通キーワード数<br>ノードの大きさ = キーワード数</span></div>';
+}
+
+// ── フィルター ────────────────────────────────
+function updateViz() {
+  const q = document.getElementById('search').value.trim();
+  let nodes = researchers;
+  let links = ALL_LINKS;
+
+  // グループフィルター
+  if (activeGroups.size > 0)
+    nodes = nodes.filter(r => activeGroups.has(r.group));
+
+  // キーワードフィルター（OR）
+  if (activeKws.size > 0) {
+    nodes = nodes.filter(r => [...activeKws].some(kw=>r.keywords.includes(kw)));
+    const ids = new Set(nodes.map(r=>r.id));
+    links = ALL_LINKS.filter(l=>{ const s=l.source.id||l.source,t=l.target.id||l.target; return ids.has(s)&&ids.has(t)&&l.shared.some(k=>activeKws.has(k)); });
+  } else {
+    const ids = new Set(nodes.map(r=>r.id));
+    links = ALL_LINKS.filter(l=>{ const s=l.source.id||l.source,t=l.target.id||l.target; return ids.has(s)&&ids.has(t); });
+  }
+
+  // 名前検索
+  if (q) {
+    nodes = nodes.filter(r=>r.name.includes(q));
+    const ids = new Set(nodes.map(r=>r.id));
+    links = links.filter(l=>{ const s=l.source.id||l.source,t=l.target.id||l.target; return ids.has(s)&&ids.has(t); });
+  }
+
+  document.getElementById('sn').textContent = nodes.length;
+  document.getElementById('sl').textContent = links.length;
+  const sf = document.getElementById('sf');
+  const filtering = activeGroups.size||activeKws.size||q;
+  sf.style.display = filtering?'':'none';
+  if (filtering) sf.textContent = `絞込 (${[...activeGroups,...activeKws].join('・')}${q?'/'+q:''})`;
+
+  if (mode==='uni') { sim.force('charge').strength(-260); renderUni(nodes, links); }
+  else              { sim.force('charge').strength(-100); renderBi(nodes); }
+}
+document.getElementById('search').addEventListener('input', updateViz);
+
+// ── モード切替 ───────────────────────────────
+document.getElementById('btn-uni').addEventListener('click',()=>{
+  mode='uni';
+  document.getElementById('btn-uni').classList.add('active');
+  document.getElementById('btn-bi').classList.remove('active');
+  linkLyr.selectAll('*').remove(); nodeLyr.selectAll('*').remove(); kwLyr.selectAll('*').remove();
+  updateViz();
+});
+document.getElementById('btn-bi').addEventListener('click',()=>{
+  mode='bi';
+  document.getElementById('btn-bi').classList.add('active');
+  document.getElementById('btn-uni').classList.remove('active');
+  linkLyr.selectAll('*').remove(); nodeLyr.selectAll('*').remove(); kwLyr.selectAll('*').remove();
+  updateViz();
+});
+
+// ── ズーム ───────────────────────────────────
+document.getElementById('zi').addEventListener('click',()=>svg.transition().duration(280).call(zoom.scaleBy,1.35));
+document.getElementById('zo').addEventListener('click',()=>svg.transition().duration(280).call(zoom.scaleBy,.74));
+document.getElementById('zr').addEventListener('click',()=>svg.transition().duration(380).call(zoom.transform,d3.zoomIdentity));
+
+// ── 初期描画 ─────────────────────────────────
+updateViz();
+</script>
+</body>
+</html>
