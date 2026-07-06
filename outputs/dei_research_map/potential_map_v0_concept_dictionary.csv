@@ -1,0 +1,38 @@
+﻿concept_id,concept_label,axis,axis_label,synonyms
+diversity,多様性,human_social,人間・社会の多様性,diversity / diverse / 多様性 / ダイバーシティ
+dei,DEI・公平性,human_social,人間・社会の多様性,dei / equity / 公平 / 公正 / 男女共同参画
+inclusion,包摂,human_social,人間・社会の多様性,inclusion / inclusive / 包摂 / インクルージョン
+gender,ジェンダー・性差,human_social,人間・社会の多様性,gender / sex difference / sex differences / ジェンダー / 性差 / 女性 / feminism / フェミニ
+sexuality,セクシュアリティ,human_social,人間・社会の多様性,sexuality / sexual minorities / lgbt / lgbtq / セクシュアリティ / 性的マイノリティ
+disability,障がい,human_social,人間・社会の多様性,disability / disabilities / 障害 / 障がい / 発達障害 / 特別支援
+accessibility,アクセシビリティ,technology_inclusion,技術と包摂,accessibility / accessible / アクセシビリティ / ユニバーサルデザイン / universal design / barrier-free / バリアフリー
+multicultural,多文化・異文化,human_social,人間・社会の多様性,multicultural / intercultural / cross-cultural / 多文化 / 異文化 / 国際理解
+migration,移民・外国ルーツ,human_social,人間・社会の多様性,migrant / migration / immigrant / foreign resident / 外国人 / 移民 / 外国ルーツ / 難民
+minority,マイノリティ,human_social,人間・社会の多様性,minority / minorities / マイノリティ / 少数者
+inequality,格差・貧困,policy_economy,制度・政策・経済,inequality / poverty / 格差 / 貧困 / 階層 / 不平等
+labor_career,労働・キャリア,policy_economy,制度・政策・経済,labor / labour / career / employment / 労働 / 雇用 / キャリア / 就労
+welfare_health,福祉・健康,human_social,人間・社会の多様性,welfare / health / care / 福祉 / 健康 / 医療 / ケア / 保健
+human_rights_law,人権・法制度,policy_economy,制度・政策・経済,human rights / rights / law / 人権 / 権利 / 法 / 制度
+biodiversity,生物多様性,nature_environment,自然・環境の多様性,biodiversity / biological diversity / species diversity / 生物多様性 / 多様性生物学
+conservation_ecology,保全生態学,nature_environment,自然・環境の多様性,conservation ecology / conservation / 保全生態学 / 保全 / 絶滅危惧 / red data
+ecology,生態・生態系,nature_environment,自然・環境の多様性,ecology / ecosystem / ecological / 生態 / 生態系 / 植生 / vegetation
+forest_wetland_grassland,森林・湿地・草原,nature_environment,自然・環境の多様性,forest / forestry / wetland / grassland / 森林 / 湿地 / 草原 / 人工林
+environment_management,環境マネジメント,nature_environment,自然・環境の多様性,environmental management / environment management / 環境マネジメント / 環境管理 / 環境農学 / 環境動態
+climate_sustainability,気候・持続可能性,nature_environment,自然・環境の多様性,climate / sustainability / sustainable / sdgs / 気候 / 持続可能 / サステナ / 環境政策
+geodiversity_disaster,ジオ・防災,nature_environment,自然・環境の多様性,geodiversity / ジオダイバーシティ / 地形 / 地質 / 防災 / 災害
+urban_region,都市・地域環境,cocreation,共創・実装,urban / regional / 地域 / 都市 / まちづくり / 地域環境
+inclusive_education,インクルーシブ教育,learning,学びの多様性,inclusive education / インクルーシブ教育 / 特別支援教育 / 学習支援 / 学生支援
+science_technology_education,科学・技術教育,learning,学びの多様性,science education / technology education / 技術教育 / 科学教育 / 理科教育 / 生物育成 / 教科教育
+curriculum_pedagogy,カリキュラム・教育方法,learning,学びの多様性,curriculum / pedagogy / teaching / learning / カリキュラム / 授業 / 教育方法 / 学習
+language_education,言語・日本語教育,learning,学びの多様性,language education / japanese language education / 日本語教育 / 言語教育 / 英語教育
+student_support,学生支援,learning,学びの多様性,student support / 学生支援 / 相談 / ピアサポート / キャリアセンター
+ai_bias_data,AI・データ・バイアス,technology_inclusion,技術と包摂,artificial intelligence / ai / machine learning / data science / bias / バイアス / 人工知能 / 機械学習 / データサイエンス
+human_interface,人間中心設計・HCI,technology_inclusion,技術と包摂,human interface / human-computer / hci / ヒューマンインタフェース / ユーザインタフェース / 人間中心
+assistive_robotics,支援技術・ロボティクス,technology_inclusion,技術と包摂,assistive technology / robot / robotics / 支援技術 / ロボット / ロボティクス
+information_access,情報アクセス,technology_inclusion,技術と包摂,information access / information accessibility / 情報アクセス / 情報保障 / 情報工学
+policy_governance,政策・ガバナンス,policy_economy,制度・政策・経済,policy / governance / public policy / 政策 / ガバナンス / 行政
+economy_finance,経済・金融,policy_economy,制度・政策・経済,economy / economic / finance / financial / 経済 / 金融 / ファイナンス
+evaluation_institution,評価・制度設計,policy_economy,制度・政策・経済,evaluation / assessment / institution / 評価 / 制度設計 / 制度
+community_collaboration,地域連携・共創,cocreation,共創・実装,community / collaboration / co-creation / co creation / 共創 / 地域連携 / 協働 / 市民
+fieldwork_action,フィールドワーク・実践,cocreation,共創・実装,fieldwork / action research / フィールドワーク / 実践研究 / アクションリサーチ
+school_society,学校・社会接続,cocreation,共創・実装,school / society / 学校 / 社会 / 地域社会 / 学校教育

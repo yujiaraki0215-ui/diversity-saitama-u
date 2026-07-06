@@ -1,0 +1,3479 @@
+﻿{
+  "source": "https://rdb.eva.saitama-u.ac.jp/search/search.html?typeSearch=mFreeword&keyword=&lang=ja&st=researcher&type=s&page=1&size=500",
+  "collectedAt": "2026-07-03T06:53:14.727Z",
+  "total": 434,
+  "faculty": [
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科助教",
+      "fields": "自然科学一般",
+      "name": "青木 勝輝",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科助教青木 勝輝自然科学一般",
+      "systemId": "e3ebf89ce109c116520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e3ebf89ce109c116520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "青木 恵子",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授青木 恵子人文・社会",
+      "systemId": "4fc83567988eb1d4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4fc83567988eb1d4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 附属教育実践総合センター, 教育学研究科教授",
+      "fields": "",
+      "name": "浅海 純一",
+      "preview": "教育学部 附属教育実践総合センター, 教育学研究科教授浅海 純一",
+      "systemId": "32830827fd0ac7f9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=32830827fd0ac7f9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科教授",
+      "fields": "",
+      "name": "浅田 茂裕",
+      "preview": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科教授浅田 茂裕",
+      "systemId": "c3ee6d2fdd23c1bf520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c3ee6d2fdd23c1bf520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "浅田 英克",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授浅田 英克人文・社会",
+      "systemId": "1d3df5260f36a8cb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1d3df5260f36a8cb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "浅本 晋吾",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授浅本 晋吾社会基盤（土木・建築・防災）",
+      "systemId": "53870179b30a75f9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=53870179b30a75f9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "情報通信, 情報通信, 情報通信",
+      "name": "安積 卓也",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授安積 卓也情報通信, 情報通信, 情報通信",
+      "systemId": "c0ca0b99d63cd4ec520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c0ca0b99d63cd4ec520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 英語教育開発センター准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会, 人文・社会, 人文・社会",
+      "name": "Adriana Edith Edwards Wurzinger",
+      "preview": "教育機構 英語教育開発センター准教授Adriana Edith Edwards Wurzinger人文・社会, 人文・社会, 人文・社会, 人文・社会, 人文・社会",
+      "systemId": "1ffa2b13cf9c9f55520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1ffa2b13cf9c9f55520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "",
+      "name": "阿部 壮志",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授阿部 壮志",
+      "systemId": "cd8122892a537cbd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cd8122892a537cbd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "荒井 甲",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教荒井 甲ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "1884a44c6d9b9148520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1884a44c6d9b9148520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "新井 高子",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授新井 高子人文・社会",
+      "systemId": "a1af6105e79847ad520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a1af6105e79847ad520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門, 工学部教授",
+      "fields": "",
+      "name": "新井 正敏",
+      "preview": "理工学研究科 イノベーション人材育成部門, 工学部教授新井 正敏",
+      "systemId": "3854ec504d44aa78520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3854ec504d44aa78520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科教授",
+      "fields": "環境・農学, 環境・農学, ライフサイエンス, 環境・農学, 人文・社会, ライフサイエンス, ライフサイエンス, 環境・農学, 人文・社会",
+      "name": "荒木 祐二",
+      "preview": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科教授荒木 祐二環境・農学, 環境・農学, ライフサイエンス, 環境・農学, 人文・社会, ライフサイエンス, ライフサイエンス, 環境・農学, 人文・社会",
+      "systemId": "e8320af7601ed8ef520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e8320af7601ed8ef520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "環境・農学, 環境・農学, 人文・社会",
+      "name": "有賀 健高",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授有賀 健高環境・農学, 環境・農学, 人文・社会",
+      "systemId": "a73c1cb4989335bd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a73c1cb4989335bd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "飯泉 健司",
+      "preview": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科教授飯泉 健司人文・社会",
+      "systemId": "791ac7e5dc6962b3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=791ac7e5dc6962b3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科講師",
+      "fields": "人文・社会",
+      "name": "五十嵐 英梨香",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科講師五十嵐 英梨香人文・社会",
+      "systemId": "2718b49d43edb5a4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2718b49d43edb5a4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "",
+      "name": "五十嵐 善哉",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教五十嵐 善哉",
+      "systemId": "97fa9599c7de5721520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=97fa9599c7de5721520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "池上 尚",
+      "preview": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科准教授池上 尚人文・社会",
+      "systemId": "65ece87d68589ee8520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=65ece87d68589ee8520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "",
+      "name": "池野 順一",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授池野 順一",
+      "systemId": "9ea1a8f999945f42520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9ea1a8f999945f42520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）, 所長",
+      "fields": "",
+      "name": "伊佐 俊紀",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）, 所長伊佐 俊紀",
+      "systemId": "8b1c08a6e6b1e837520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8b1c08a6e6b1e837520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "name": "石川 寿樹",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授石川 寿樹ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "systemId": "ec72d3d439b57ec0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ec72d3d439b57ec0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科教授",
+      "fields": "",
+      "name": "石川 泰成",
+      "preview": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科教授石川 泰成",
+      "systemId": "68a8ddb9f93185ca520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=68a8ddb9f93185ca520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "石川 良",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授石川 良ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "998c5b40cf15ee76520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=998c5b40cf15ee76520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 基盤教育研究センター, 教育機構 キャリアセンター教授, センター長",
+      "fields": "人文・社会",
+      "name": "石阪 督規",
+      "preview": "教育機構 基盤教育研究センター, 教育機構 キャリアセンター教授, センター長石阪 督規人文・社会",
+      "systemId": "6cd87b994d00123b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6cd87b994d00123b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科助教",
+      "fields": "自然科学一般",
+      "name": "石関 彩",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科助教石関 彩自然科学一般",
+      "systemId": "dad7719c7f212f52520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=dad7719c7f212f52520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科助教",
+      "fields": "",
+      "name": "石原 日出一",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科助教石原 日出一",
+      "systemId": "9fc3fa5b744635e4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9fc3fa5b744635e4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ナノテク・材料",
+      "name": "石丸 雄大",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授石丸 雄大ナノテク・材料",
+      "systemId": "9b153c4c0c07b0fa520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9b153c4c0c07b0fa520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "磯田 三津子",
+      "preview": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科教授磯田 三津子人文・社会",
+      "systemId": "90bb42fbff374e8d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=90bb42fbff374e8d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科, 教育機構 日本語教育センター准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "市江 愛",
+      "preview": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科, 教育機構 日本語教育センター准教授市江 愛人文・社会, 人文・社会",
+      "systemId": "f4a600b97e2d999b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f4a600b97e2d999b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "市川 泰吾",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）市川 泰吾",
+      "systemId": "530ba34f37c185c2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=530ba34f37c185c2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "市川 康夫",
+      "preview": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科准教授市川 康夫人文・社会",
+      "systemId": "455dcefc84299a06520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=455dcefc84299a06520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 基盤教育研究センター教授",
+      "fields": "情報通信, 情報通信, 情報通信",
+      "name": "市川 裕介",
+      "preview": "教育機構 基盤教育研究センター教授市川 裕介情報通信, 情報通信, 情報通信",
+      "systemId": "f24614c07109742c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f24614c07109742c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "一ノ瀬 俊也",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授一ノ瀬 俊也人文・社会",
+      "systemId": "8d3450de792d9e93520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8d3450de792d9e93520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "市橋 秀夫",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授市橋 秀夫人文・社会",
+      "systemId": "0838e379df1f0a73520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0838e379df1f0a73520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科, 副学長教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "伊藤 和人",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科, 副学長教授伊藤 和人ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "5bb5447005dc5e2a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5bb5447005dc5e2a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "稲田 優貴",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授稲田 優貴ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "4ad7271c18d7db15520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4ad7271c18d7db15520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "井上 和樹",
+      "preview": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科准教授井上 和樹人文・社会",
+      "systemId": "cfc886a5a809b995520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cfc886a5a809b995520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "井上 一道",
+      "preview": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科准教授井上 一道ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "34ad300f716e5395520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=34ad300f716e5395520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "name": "井上 晋一郎",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科准教授井上 晋一郎ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "systemId": "8338a87aa9b64e21520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8338a87aa9b64e21520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "井上 智勝",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授井上 智勝人文・社会, 人文・社会",
+      "systemId": "e5a4a95ee9f4d38b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e5a4a95ee9f4d38b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "井上 史",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科准教授井上 史人文・社会, 人文・社会, 人文・社会",
+      "systemId": "a36a3e8af5fa3f6d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a36a3e8af5fa3f6d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "井口 欣也",
+      "preview": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科教授井口 欣也人文・社会, 人文・社会",
+      "systemId": "8d497b37baff5ce8520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8d497b37baff5ce8520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 商学研究領域, 副学長, 国際本部, 経済学部 経済学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "井原 基",
+      "preview": "人文社会科学研究科 商学研究領域, 副学長, 国際本部, 経済学部 経済学科教授井原 基人文・社会, 人文・社会",
+      "systemId": "d5d1938409dc26a3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d5d1938409dc26a3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科助教",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "今井 裕紀子",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科助教今井 裕紀子ライフサイエンス, ライフサイエンス",
+      "systemId": "7dbd73412ae8c13e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7dbd73412ae8c13e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "今井 陽子",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）今井 陽子",
+      "systemId": "75001ab7ab620bfb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=75001ab7ab620bfb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教",
+      "fields": "",
+      "name": "入山 太嗣",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教入山 太嗣",
+      "systemId": "7aa022736f50f12e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7aa022736f50f12e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科教授",
+      "fields": "",
+      "name": "石上 城行",
+      "preview": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科教授石上 城行",
+      "systemId": "d99c379b67f69de1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d99c379b67f69de1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科助教",
+      "fields": "",
+      "name": "岩木 雅宏",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科助教岩木 雅宏",
+      "systemId": "f1ae5216c72f8637520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f1ae5216c72f8637520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "情報通信, 情報通信, 情報通信",
+      "name": "岩崎 慶",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授岩崎 慶情報通信, 情報通信, 情報通信",
+      "systemId": "fbd25c2299293387520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=fbd25c2299293387520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 英語教育開発センターセンター長",
+      "fields": "人文・社会",
+      "name": "STACEY LOUISE VYE",
+      "preview": "教育機構 英語教育開発センターセンター長STACEY LOUISE VYE人文・社会",
+      "systemId": "f2a21cd07c75aeec520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f2a21cd07c75aeec520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "name": "上野 啓司",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科教授上野 啓司ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "systemId": "b0f2a84a210e07c3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b0f2a84a210e07c3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科准教授",
+      "fields": "その他, 環境・農学, ライフサイエンス",
+      "name": "上野 茂昭",
+      "preview": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科准教授上野 茂昭その他, 環境・農学, ライフサイエンス",
+      "systemId": "cb22c9f42a34b527520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cb22c9f42a34b527520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科教授",
+      "fields": "",
+      "name": "宇佐見 香代",
+      "preview": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科教授宇佐見 香代",
+      "systemId": "c8b5210e62901851520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c8b5210e62901851520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "宇田川 元一",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授宇田川 元一人文・社会",
+      "systemId": "25757f3118890b46520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=25757f3118890b46520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 附属教育実践総合センター, 教育学研究科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "内河 水穂子",
+      "preview": "教育学部 附属教育実践総合センター, 教育学研究科教授内河 水穂子人文・社会, 人文・社会",
+      "systemId": "05545cabe69cd5ba520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=05545cabe69cd5ba520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "ナノテク・材料, 情報通信, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "内田 淳史",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授内田 淳史ナノテク・材料, 情報通信, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "ca7ceaa1e80498ea520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ca7ceaa1e80498ea520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 経済学部 経済学科教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "内田 奈芳美",
+      "preview": "人文社会科学研究科 社会学研究領域, 経済学部 経済学科教授内田 奈芳美社会基盤（土木・建築・防災）",
+      "systemId": "9ccf147a8289356e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9ccf147a8289356e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科, 情報メディア基盤センター教授, センター長",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "内田 秀和",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科, 情報メディア基盤センター教授, センター長内田 秀和ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "a05986f9f42de655520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a05986f9f42de655520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "内田 裕子",
+      "preview": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科教授内田 裕子人文・社会",
+      "systemId": "c46bdfbb39cf18ba520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c46bdfbb39cf18ba520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 学生相談・特別支援センター 学生相談室助教",
+      "fields": "人文・社会",
+      "name": "内田 亮",
+      "preview": "教育機構 学生相談・特別支援センター 学生相談室助教内田 亮人文・社会",
+      "systemId": "3825281c8515bef6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3825281c8515bef6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "name": "内村 太郎",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授内村 太郎社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "systemId": "379a01028563c815520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=379a01028563c815520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科助教",
+      "fields": "",
+      "name": "江頭 信二",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科助教江頭 信二",
+      "systemId": "7794c16442d9bf52520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7794c16442d9bf52520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 法学研究領域, 経済学部 経済学科, ALL SAITAMAミライ機構 企画推進室教授",
+      "fields": "人文・社会",
+      "name": "江口 幸治",
+      "preview": "人文社会科学研究科 法学研究領域, 経済学部 経済学科, ALL SAITAMAミライ機構 企画推進室教授江口 幸治人文・社会",
+      "systemId": "fd97e6e866c1ac15520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=fd97e6e866c1ac15520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科准教授",
+      "fields": "自然科学一般",
+      "name": "江幡 修一郎",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科准教授江幡 修一郎自然科学一般",
+      "systemId": "b908b0c660911cec520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b908b0c660911cec520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授（特定プロジェクト教員）",
+      "fields": "ライフサイエンス",
+      "name": "海老根 一生",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授（特定プロジェクト教員）海老根 一生ライフサイエンス",
+      "systemId": "c546efcc9856c6a1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c546efcc9856c6a1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科准教授",
+      "fields": "自然科学一般",
+      "name": "海老原 円",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科准教授海老原 円自然科学一般",
+      "systemId": "c9c0f93456194ce7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c9c0f93456194ce7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "及川 賢",
+      "preview": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科教授及川 賢人文・社会",
+      "systemId": "19cbd1f2d85d49d7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=19cbd1f2d85d49d7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 保健センター, 教育機構 学生相談・特別支援センター 学生相談室教授, 室長",
+      "fields": "ライフサイエンス",
+      "name": "近江 翼",
+      "preview": "教育機構 保健センター, 教育機構 学生相談・特別支援センター 学生相談室教授, 室長近江 翼ライフサイエンス",
+      "systemId": "79255c29383fde6a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=79255c29383fde6a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科准教授",
+      "fields": "自然科学一般, 人文・社会, 人文・社会, 人文・社会",
+      "name": "大朝 由美子",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科准教授大朝 由美子自然科学一般, 人文・社会, 人文・社会, 人文・社会",
+      "systemId": "4fa963a7cf2aa656520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4fa963a7cf2aa656520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "大石 直樹",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授大石 直樹人文・社会",
+      "systemId": "f0cd0b2273436750520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f0cd0b2273436750520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "情報通信, 自然科学一般, 自然科学一般, 情報通信",
+      "name": "大久保 潤",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授大久保 潤情報通信, 自然科学一般, 自然科学一般, 情報通信",
+      "systemId": "e8f25dcb99e49a30520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e8f25dcb99e49a30520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "情報通信",
+      "name": "大澤 優輔",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教大澤 優輔情報通信",
+      "systemId": "550e9cfee465667c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=550e9cfee465667c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "太田 絵梨子",
+      "preview": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授太田 絵梨子人文・社会",
+      "systemId": "9ba34a0e81301b21520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9ba34a0e81301b21520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科助教",
+      "fields": "ナノテク・材料, ナノテク・材料",
+      "name": "太田 圭",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科助教太田 圭ナノテク・材料, ナノテク・材料",
+      "systemId": "7c611385b73033a6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7c611385b73033a6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "大津 唯",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授大津 唯人文・社会",
+      "systemId": "94535c9aa83389c6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=94535c9aa83389c6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "name": "大塚 裕一",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授大塚 裕一ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "systemId": "c74f0aa123e88b8e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c74f0aa123e88b8e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "大仲 千華",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授大仲 千華人文・社会",
+      "systemId": "e8c3cf082ef52ad4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e8c3cf082ef52ad4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 アドミッションセンター准教授",
+      "fields": "人文・社会",
+      "name": "大野 真理子",
+      "preview": "教育機構 アドミッションセンター准教授大野 真理子人文・社会",
+      "systemId": "bfce0e2c8e640a43520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bfce0e2c8e640a43520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授",
+      "fields": "",
+      "name": "大向 隆三",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授大向 隆三",
+      "systemId": "5f766448eb4e11da520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5f766448eb4e11da520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授",
+      "fields": "",
+      "name": "大茂矢 由佳",
+      "preview": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授大茂矢 由佳",
+      "systemId": "a67f10c8f2cac89f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a67f10c8f2cac89f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会, 人文・社会, 環境・農学",
+      "name": "岡部 正義",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授岡部 正義人文・社会, 人文・社会, 人文・社会, 人文・社会, 環境・農学",
+      "systemId": "2f1c285f25ef9a66520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2f1c285f25ef9a66520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "ダイバーシティ推進センター, 人文社会科学研究科准教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "岡村 利恵",
+      "preview": "ダイバーシティ推進センター, 人文社会科学研究科准教授（特定プロジェクト教員）岡村 利恵",
+      "systemId": "bd9e8ee4cbf9f37a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bd9e8ee4cbf9f37a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授",
+      "fields": "自然科学一般",
+      "name": "岡本 和明",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授岡本 和明自然科学一般",
+      "systemId": "ade3ca5a35ff542d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ade3ca5a35ff542d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授（特定プロジェクト教員）",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, 環境・農学",
+      "name": "小川 哲史",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授（特定プロジェクト教員）小川 哲史ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, 環境・農学",
+      "systemId": "39e5237061ef7022520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=39e5237061ef7022520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "荻原 仁志",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科教授荻原 仁志ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "6a1218528dc29031520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6a1218528dc29031520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "奥住 桂",
+      "preview": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科准教授奥住 桂人文・社会, 人文・社会, 人文・社会",
+      "systemId": "23d25fb274cd21ff520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=23d25fb274cd21ff520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "小倉 康",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授小倉 康人文・社会",
+      "systemId": "4ed9be1463aed4b5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4ed9be1463aed4b5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "",
+      "name": "長田 健",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授長田 健",
+      "systemId": "c2696da12dc6fe9d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c2696da12dc6fe9d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科, 研究機構 総合技術支援センター教授, センター長",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "長田 昌彦",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科, 研究機構 総合技術支援センター教授, センター長長田 昌彦社会基盤（土木・建築・防災）",
+      "systemId": "27d176c33f3b90cb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=27d176c33f3b90cb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 乳幼児教育講座, 教育学研究科教授",
+      "fields": "",
+      "name": "小田倉 泉",
+      "preview": "教育学部 学校教育教員養成課程 乳幼児教育講座, 教育学研究科教授小田倉 泉",
+      "systemId": "c8332179a17b9445520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c8332179a17b9445520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "国際本部准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "越智 貴子",
+      "preview": "国際本部准教授越智 貴子人文・社会, 人文・社会",
+      "systemId": "6ed796885fc5b52d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6ed796885fc5b52d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 保健センター教授, センター長",
+      "fields": "ライフサイエンス",
+      "name": "落合 洋士",
+      "preview": "教育機構 保健センター教授, センター長落合 洋士ライフサイエンス",
+      "systemId": "fd44e42d7e04ee39520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=fd44e42d7e04ee39520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "自然科学一般",
+      "name": "乙須 拓洋",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授乙須 拓洋自然科学一般",
+      "systemId": "5c785272bfd82e71520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5c785272bfd82e71520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授",
+      "fields": "",
+      "name": "小貫 篤",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授小貫 篤",
+      "systemId": "745b22a4b0c58fe5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=745b22a4b0c58fe5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科教授",
+      "fields": "",
+      "name": "小野 和彦",
+      "preview": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科教授小野 和彦",
+      "systemId": "1115dd111e62f46e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1115dd111e62f46e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科, 教育機構 基盤教育研究センター教授, センター長",
+      "fields": "",
+      "name": "小原 哲郎",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科, 教育機構 基盤教育研究センター教授, センター長小原 哲郎",
+      "systemId": "a9ff123ebbc7d99e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a9ff123ebbc7d99e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "情報通信, 情報通信, 情報通信, 社会基盤（土木・建築・防災）, 情報通信",
+      "name": "楓 和憲",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授楓 和憲情報通信, 情報通信, 情報通信, 社会基盤（土木・建築・防災）, 情報通信",
+      "systemId": "4af71b0607f51025520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4af71b0607f51025520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "",
+      "name": "柿崎 浩一",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授柿崎 浩一",
+      "systemId": "dbae8239a545bdb2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=dbae8239a545bdb2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "垣花 真一郎",
+      "preview": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授垣花 真一郎人文・社会, 人文・社会",
+      "systemId": "297626eaf6243585520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=297626eaf6243585520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, 環境・農学, 環境・農学, 環境・農学",
+      "name": "蔭山 健介",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授蔭山 健介ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, 環境・農学, 環境・農学, 環境・農学",
+      "systemId": "b465b0b2bfcc6fd3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b465b0b2bfcc6fd3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "梶川 萌",
+      "preview": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科准教授梶川 萌人文・社会",
+      "systemId": "8e05c3a917907401520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8e05c3a917907401520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科准教授",
+      "fields": "自然科学一般",
+      "name": "勝田 哲",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科准教授勝田 哲自然科学一般",
+      "systemId": "cec17e945d22c5d3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cec17e945d22c5d3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "金井 郁",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授金井 郁人文・社会",
+      "systemId": "65eeaef5a9889a5d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=65eeaef5a9889a5d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科, 教育機構 日本語教育センター教授",
+      "fields": "人文・社会",
+      "name": "金井 勇人",
+      "preview": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科, 教育機構 日本語教育センター教授金井 勇人人文・社会",
+      "systemId": "43f5b8fb89487c98520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=43f5b8fb89487c98520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 研究推進室助教",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "金谷 萌子",
+      "preview": "研究機構 研究推進室助教金谷 萌子ライフサイエンス, ライフサイエンス",
+      "systemId": "2029517003643265520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2029517003643265520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "",
+      "name": "金子 順一",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授金子 順一",
+      "systemId": "5447b296f50161c2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5447b296f50161c2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授, 学部長",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "金子 裕良",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授, 学部長金子 裕良ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "5cf2a95dfd443f1d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5cf2a95dfd443f1d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "鏑木 肇",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）鏑木 肇",
+      "systemId": "8ef2784aa72243b7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8ef2784aa72243b7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "ナノテク・材料",
+      "name": "神島 謙二",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授神島 謙二ナノテク・材料",
+      "systemId": "0ce5a87d9e4d4bc4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0ce5a87d9e4d4bc4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "禿 あや美",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授禿 あや美人文・社会",
+      "systemId": "1af2618a9456469d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1af2618a9456469d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "亀﨑 美苗",
+      "preview": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科教授亀﨑 美苗人文・社会",
+      "systemId": "f03f60b35b32d518520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f03f60b35b32d518520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 技術・情報講座講師",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "亀谷 恭子",
+      "preview": "教育学部 学校教育教員養成課程 技術・情報講座講師亀谷 恭子ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "af21713fd71a14e6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=af21713fd71a14e6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科, 副学長教授",
+      "fields": "ライフサイエンス",
+      "name": "川合 真紀",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科, 副学長教授川合 真紀ライフサイエンス",
+      "systemId": "efc867bb477afe76520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=efc867bb477afe76520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "川島 彬",
+      "preview": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科准教授川島 彬人文・社会",
+      "systemId": "7b78021b0553c9b3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7b78021b0553c9b3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科助教",
+      "fields": "ライフサイエンス",
+      "name": "川出 健介",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科助教川出 健介ライフサイエンス",
+      "systemId": "6e21131dffa46f13520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6e21131dffa46f13520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "川野 靖子",
+      "preview": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科教授川野 靖子人文・社会",
+      "systemId": "f409191b18ce828c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f409191b18ce828c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 商学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "川端 庸子",
+      "preview": "人文社会科学研究科 商学研究領域, 経済学部 経済学科准教授川端 庸子人文・社会, 人文・社会",
+      "systemId": "73060dab08ec2c4e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=73060dab08ec2c4e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 科学分析支援センター准教授",
+      "fields": "ライフサイエンス",
+      "name": "川村 哲規",
+      "preview": "研究機構 科学分析支援センター准教授川村 哲規ライフサイエンス",
+      "systemId": "f08e5ead44aa24ce520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f08e5ead44aa24ce520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授",
+      "fields": "ナノテク・材料",
+      "name": "川村 隆三",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授川村 隆三ナノテク・材料",
+      "systemId": "059ad137284429d3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=059ad137284429d3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "環境・農学, 自然科学一般, 社会基盤（土木・建築・防災）, 環境・農学",
+      "name": "川本 健",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授川本 健環境・農学, 自然科学一般, 社会基盤（土木・建築・防災）, 環境・農学",
+      "systemId": "732d9a1ceb7c36c1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=732d9a1ceb7c36c1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "姜 東赫",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授姜 東赫ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "72682731ff139dfd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=72682731ff139dfd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, 情報通信",
+      "name": "菅野 円隆",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授菅野 円隆情報通信, 情報通信",
+      "systemId": "2a7766858b6868e0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2a7766858b6868e0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授",
+      "fields": "",
+      "name": "菊地 宏樹",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授菊地 宏樹",
+      "systemId": "ce240cbfeff76428520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ce240cbfeff76428520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "菊池 雅彦",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授菊池 雅彦社会基盤（土木・建築・防災）",
+      "systemId": "9a7ecb6309bcb316520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9a7ecb6309bcb316520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科准教授",
+      "fields": "",
+      "name": "菊原 伸郎",
+      "preview": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科准教授菊原 伸郎",
+      "systemId": "4ac1c7468b6ce532520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4ac1c7468b6ce532520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科教授",
+      "fields": "",
+      "name": "岸本 崇",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科教授岸本 崇",
+      "systemId": "1c37f885e64af3c0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1c37f885e64af3c0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科, 教養学部 教養学科, ダイバーシティ推進センター教授, センター長",
+      "fields": "人文・社会",
+      "name": "北田 佳子",
+      "preview": "人文社会科学研究科, 教養学部 教養学科, ダイバーシティ推進センター教授, センター長北田 佳子人文・社会",
+      "systemId": "4d4e2309367a409c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4d4e2309367a409c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "",
+      "name": "Kittilaksanawong Wiboon",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授Kittilaksanawong Wiboon",
+      "systemId": "6e4a195dcb6b71da520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6e4a195dcb6b71da520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "name": "木下 英典",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授木下 英典ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "systemId": "68843f0caecc83c0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=68843f0caecc83c0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "",
+      "name": "木村 雄一",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授木村 雄一",
+      "systemId": "fc92795ebf83a533520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=fc92795ebf83a533520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "木山 景仁",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授木山 景仁ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "b700ab345792fe55520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b700ab345792fe55520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "桐谷 正信",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科教授桐谷 正信人文・社会",
+      "systemId": "f020fe6081964ae4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f020fe6081964ae4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "エネルギー",
+      "name": "桐山 恵理子",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授桐山 恵理子エネルギー",
+      "systemId": "96804763dfea24cd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=96804763dfea24cd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教",
+      "fields": "",
+      "name": "金城 佳世",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教金城 佳世",
+      "systemId": "287cd903cd8501d4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=287cd903cd8501d4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "Kiener Johannes",
+      "preview": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科教授Kiener Johannes人文・社会, 人文・社会",
+      "systemId": "a77a62077d84a180520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a77a62077d84a180520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 政治学研究領域, 教養学部 教養学科研究科長, 教授",
+      "fields": "人文・社会",
+      "name": "草野 大希",
+      "preview": "人文社会科学研究科 政治学研究領域, 教養学部 教養学科研究科長, 教授草野 大希人文・社会",
+      "systemId": "ccfd84656bc19576520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ccfd84656bc19576520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教",
+      "fields": "情報通信, 情報通信, 情報通信",
+      "name": "沓澤 京",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教沓澤 京情報通信, 情報通信, 情報通信",
+      "systemId": "83476c80fb7a09a9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=83476c80fb7a09a9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教",
+      "fields": "",
+      "name": "國岡 春乃",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教國岡 春乃",
+      "systemId": "3e6b7f9a61de2135520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3e6b7f9a61de2135520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "久保 茉莉子",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科准教授久保 茉莉子人文・社会",
+      "systemId": "d5736dbadee830bc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d5736dbadee830bc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科助教",
+      "fields": "",
+      "name": "久保田 絢子",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科助教久保田 絢子",
+      "systemId": "0e6705da4857c416520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0e6705da4857c416520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "熊野 直子",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授熊野 直子社会基盤（土木・建築・防災）",
+      "systemId": "d2a6ba841d44ae10520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d2a6ba841d44ae10520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "人文・社会, 人文・社会, ライフサイエンス, 情報通信, 情報通信",
+      "name": "栗木 一郎",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授栗木 一郎人文・社会, 人文・社会, ライフサイエンス, 情報通信, 情報通信",
+      "systemId": "dc92751ad01c62c3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=dc92751ad01c62c3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 附属教育実践総合センター, 教育学研究科教授",
+      "fields": "",
+      "name": "栗原 孝子",
+      "preview": "教育学部 附属教育実践総合センター, 教育学研究科教授栗原 孝子",
+      "systemId": "c1a9e8eb2cdeced3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c1a9e8eb2cdeced3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "栗山 雅央",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授栗山 雅央人文・社会, 人文・社会",
+      "systemId": "d79179e9fdad366f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d79179e9fdad366f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 多文化共修センター准教授",
+      "fields": "",
+      "name": "KRUG PAUL NATHAN",
+      "preview": "教育機構 多文化共修センター准教授KRUG PAUL NATHAN",
+      "systemId": "55e279c9e0ff267d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=55e279c9e0ff267d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程准教授",
+      "fields": "",
+      "name": "神月 朋子",
+      "preview": "教育学部 学校教育教員養成課程准教授神月 朋子",
+      "systemId": "0ef35ad47fa78341520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0ef35ad47fa78341520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科講師",
+      "fields": "人文・社会, 人文・社会, 人文・社会, 人文・社会, 人文・社会, 人文・社会",
+      "name": "木暮 美菜",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科講師木暮 美菜人文・社会, 人文・社会, 人文・社会, 人文・社会, 人文・社会, 人文・社会",
+      "systemId": "f2a1f4d68c6e9269520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f2a1f4d68c6e9269520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科教授",
+      "fields": "自然科学一般",
+      "name": "小坂 昌史",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科教授小坂 昌史自然科学一般",
+      "systemId": "c04262532c10f23f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c04262532c10f23f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "",
+      "name": "小嶋 文",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授小嶋 文",
+      "systemId": "92739598ba1c1c1b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=92739598ba1c1c1b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "小島 朋久",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授小島 朋久ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "bfb65e066ac2b49d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bfb65e066ac2b49d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "小杉 亮子",
+      "preview": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授小杉 亮子人文・社会",
+      "systemId": "d14b2a9b34c759fb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d14b2a9b34c759fb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科教授",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "小竹 敬久",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科教授小竹 敬久ライフサイエンス, ライフサイエンス",
+      "systemId": "418fdb992ff2959a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=418fdb992ff2959a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ライフサイエンス, ナノテク・材料",
+      "name": "小玉 康一",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授小玉 康一ライフサイエンス, ナノテク・材料",
+      "systemId": "822c46eb82ff3226520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=822c46eb82ff3226520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科助教",
+      "fields": "ナノテク・材料, ナノテク・材料, ナノテク・材料, エネルギー",
+      "name": "小玉 翔平",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科助教小玉 翔平ナノテク・材料, ナノテク・材料, ナノテク・材料, エネルギー",
+      "systemId": "17b66e0c191276d7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=17b66e0c191276d7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "琴坂 信哉",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授琴坂 信哉ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "2f43ae93bb9f53f0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2f43ae93bb9f53f0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 研究推進室教授",
+      "fields": "",
+      "name": "小中 鉄雄",
+      "preview": "研究機構 研究推進室教授小中 鉄雄",
+      "systemId": "82b18cd79bc4226c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=82b18cd79bc4226c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "小林 健一郎",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授小林 健一郎社会基盤（土木・建築・防災）",
+      "systemId": "453d881bb9e2f37c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=453d881bb9e2f37c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "情報通信, 情報通信",
+      "name": "小林 貴訓",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授小林 貴訓情報通信, 情報通信",
+      "systemId": "ca5cb41cc70bb963520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ca5cb41cc70bb963520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "情報通信, 情報通信",
+      "name": "小室 孝",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授小室 孝情報通信, 情報通信",
+      "systemId": "18cbfab8445f9960520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=18cbfab8445f9960520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科講師",
+      "fields": "ライフサイエンス",
+      "name": "是枝 晋",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科講師是枝 晋ライフサイエンス",
+      "systemId": "ddc772a9a97b19b7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ddc772a9a97b19b7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 政治学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "近藤 久洋",
+      "preview": "人文社会科学研究科 政治学研究領域, 教養学部 教養学科教授近藤 久洋人文・社会, 人文・社会, 人文・社会",
+      "systemId": "3d14d0df348f440d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3d14d0df348f440d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "Goit Chandra Shekhar",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授Goit Chandra Shekhar社会基盤（土木・建築・防災）",
+      "systemId": "0d36f3b0071684f8520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0d36f3b0071684f8520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, 情報通信",
+      "name": "後藤 祐一",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授後藤 祐一情報通信, 情報通信",
+      "systemId": "49c7cb485a9176d4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=49c7cb485a9176d4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科教授",
+      "fields": "ナノテク・材料",
+      "name": "齋藤 伸吾",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科教授齋藤 伸吾ナノテク・材料",
+      "systemId": "341055abd107fb15520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=341055abd107fb15520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科教授",
+      "fields": "ライフサイエンス, 人文・社会",
+      "name": "齋藤 千景",
+      "preview": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科教授齋藤 千景ライフサイエンス, 人文・社会",
+      "systemId": "e411acf2e4df64a6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e411acf2e4df64a6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科講師",
+      "fields": "ナノテク・材料, ナノテク・材料",
+      "name": "齋藤 英樹",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科講師齋藤 英樹ナノテク・材料, ナノテク・材料",
+      "systemId": "0b8e70f3caff4206520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0b8e70f3caff4206520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科教授",
+      "fields": "ナノテク・材料, ナノテク・材料",
+      "name": "斎藤 雅一",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科教授斎藤 雅一ナノテク・材料, ナノテク・材料",
+      "systemId": "c30ed7586ee35233520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c30ed7586ee35233520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "齊藤 正人",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授齊藤 正人社会基盤（土木・建築・防災）",
+      "systemId": "28ae31fa005f41d9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=28ae31fa005f41d9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "坂井 建宣",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授坂井 建宣ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "122bc743fa6b2cd9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=122bc743fa6b2cd9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科助教",
+      "fields": "自然科学一般",
+      "name": "坂口 美幸",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科助教坂口 美幸自然科学一般",
+      "systemId": "ac992222678fa504520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ac992222678fa504520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科教授",
+      "fields": "ライフサイエンス",
+      "name": "坂田 一郎",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科教授坂田 一郎ライフサイエンス",
+      "systemId": "7987b5c91592a5ba520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7987b5c91592a5ba520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "坂田 桂一",
+      "preview": "教育学部 学校教育教員養成課程 技術・情報講座, 教育学研究科准教授坂田 桂一人文・社会, 人文・社会",
+      "systemId": "601766544ee2788d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=601766544ee2788d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科准教授",
+      "fields": "自然科学一般",
+      "name": "櫻井 陽平",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科准教授櫻井 陽平自然科学一般",
+      "systemId": "bb4368c8949490d9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bb4368c8949490d9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科准教授",
+      "fields": "その他",
+      "name": "桜井 龍",
+      "preview": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科准教授桜井 龍その他",
+      "systemId": "efa552bc59859cff520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=efa552bc59859cff520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会, 人文・社会, 環境・農学",
+      "name": "定松 淳",
+      "preview": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授定松 淳人文・社会, 人文・社会, 環境・農学",
+      "systemId": "ae98301dbd5e63de520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ae98301dbd5e63de520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科講師",
+      "fields": "ナノテク・材料",
+      "name": "佐藤 大",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科講師佐藤 大ナノテク・材料",
+      "systemId": "60572a223e4db19a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=60572a223e4db19a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 法学研究領域, 経済学部 経済学科講師",
+      "fields": "",
+      "name": "佐藤 太樹",
+      "preview": "人文社会科学研究科 法学研究領域, 経済学部 経済学科講師佐藤 太樹",
+      "systemId": "3384cf734a09a135520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3384cf734a09a135520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "佐藤 雅浩",
+      "preview": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科教授佐藤 雅浩人文・社会",
+      "systemId": "423fdcf6458f5301520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=423fdcf6458f5301520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "佐藤 雄一",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）佐藤 雄一",
+      "systemId": "33e54cb0d964900a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=33e54cb0d964900a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科教授",
+      "fields": "自然科学一般",
+      "name": "佐藤 洋平",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科教授佐藤 洋平自然科学一般",
+      "systemId": "21ebb1faa886477c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=21ebb1faa886477c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科助教",
+      "fields": "自然科学一般",
+      "name": "佐藤 芳樹",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科助教佐藤 芳樹自然科学一般",
+      "systemId": "ac462ab2b7801845520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ac462ab2b7801845520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "SAMRETH Sovannroeun",
+      "preview": "人文社会科学研究科 経済学研究領域, 教養学部 教養学科教授SAMRETH Sovannroeun人文・社会",
+      "systemId": "22ca3a9d2e4959a4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=22ca3a9d2e4959a4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "澤井 康毅",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授澤井 康毅人文・社会",
+      "systemId": "a4f55ea9c77faf4a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a4f55ea9c77faf4a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "",
+      "name": "Zafar Usama",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教Zafar Usama",
+      "systemId": "0d5f593fc7f7b1bc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0d5f593fc7f7b1bc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科准教授",
+      "fields": "",
+      "name": "ZARA-PAPP Zilia",
+      "preview": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科准教授ZARA-PAPP Zilia",
+      "systemId": "8dc7cdfabffc9609520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8dc7cdfabffc9609520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 家庭科講座講師",
+      "fields": "人文・社会",
+      "name": "椎谷 千秋",
+      "preview": "教育学部 学校教育教員養成課程 家庭科講座講師椎谷 千秋人文・社会",
+      "systemId": "25d8f3aba333e8bb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=25d8f3aba333e8bb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "塩田 達俊",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授塩田 達俊ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "f859f7c6d69ff9bd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f859f7c6d69ff9bd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "重川 純子",
+      "preview": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科教授重川 純子人文・社会",
+      "systemId": "11739ca9d4ec6a8d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=11739ca9d4ec6a8d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "役員, 理工学研究科 数理電子情報部門学長",
+      "fields": "情報通信, 自然科学一般, 自然科学一般, 自然科学一般",
+      "name": "重原 孝臣",
+      "preview": "役員, 理工学研究科 数理電子情報部門学長重原 孝臣情報通信, 自然科学一般, 自然科学一般, 自然科学一般",
+      "systemId": "affea8cfadc58639520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=affea8cfadc58639520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 基盤教育研究センター准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "七田 麻美子",
+      "preview": "教育機構 基盤教育研究センター准教授七田 麻美子人文・社会, 人文・社会, 人文・社会",
+      "systemId": "1f896b88d8ccad6a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1f896b88d8ccad6a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科教授",
+      "fields": "自然科学一般",
+      "name": "品岡 寛",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科教授品岡 寛自然科学一般",
+      "systemId": "db40833341e8bf6c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=db40833341e8bf6c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 法学研究領域, 経済学部 経済学科准教授",
+      "fields": "",
+      "name": "芝 園子",
+      "preview": "人文社会科学研究科 法学研究領域, 経済学部 経済学科准教授芝 園子",
+      "systemId": "b98f098c23c248c0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b98f098c23c248c0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, 情報通信",
+      "name": "島田 裕",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授島田 裕情報通信, 情報通信",
+      "systemId": "bf0605430ebc7e2b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bf0605430ebc7e2b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授",
+      "fields": "",
+      "name": "島田 佳憲",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授島田 佳憲",
+      "systemId": "0720ff1fc5e918dd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0720ff1fc5e918dd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授",
+      "fields": "",
+      "name": "島村 徹也",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科教授島村 徹也",
+      "systemId": "4c29acd2039bfb48520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4c29acd2039bfb48520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "清水 紀枝",
+      "preview": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科准教授清水 紀枝人文・社会",
+      "systemId": "085e233eb8ba3328520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=085e233eb8ba3328520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教",
+      "fields": "",
+      "name": "清水 麻希",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教清水 麻希",
+      "systemId": "be546348d2c41fd5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=be546348d2c41fd5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "清水 亮",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科教授清水 亮人文・社会",
+      "systemId": "7fbd68e156a0fcdf520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7fbd68e156a0fcdf520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科准教授",
+      "fields": "ライフサイエンス",
+      "name": "下野 純平",
+      "preview": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科准教授下野 純平ライフサイエンス",
+      "systemId": "83477acf6e050692520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=83477acf6e050692520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科助教",
+      "fields": "ライフサイエンス",
+      "name": "神保 晴彦",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科助教神保 晴彦ライフサイエンス",
+      "systemId": "6d3d36daeee178f5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6d3d36daeee178f5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "情報通信",
+      "name": "末田 美和",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教末田 美和情報通信",
+      "systemId": "e7acfab8038d9098520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e7acfab8038d9098520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "末松 栄一郎",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授末松 栄一郎人文・社会",
+      "systemId": "81de7debb5e1f3a5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=81de7debb5e1f3a5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "須ヶ間 淳",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教須ヶ間 淳社会基盤（土木・建築・防災）",
+      "systemId": "36235d0a1f3ee03b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=36235d0a1f3ee03b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "杉浦 晋",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授杉浦 晋人文・社会",
+      "systemId": "f73056908a5d2683520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f73056908a5d2683520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 法学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "杉崎 弘",
+      "preview": "人文社会科学研究科 法学研究領域, 経済学部 経済学科准教授杉崎 弘人文・社会",
+      "systemId": "47f34b57d4e5a182520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=47f34b57d4e5a182520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授",
+      "fields": "",
+      "name": "杉原 儀昭",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授杉原 儀昭",
+      "systemId": "68df4b0ae2ed128f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=68df4b0ae2ed128f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科助教",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "鈴木 崇哲",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科助教鈴木 崇哲ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "410470df39d01c02520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=410470df39d01c02520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ライフサイエンス",
+      "name": "鈴木 美穂",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授鈴木 美穂ライフサイエンス",
+      "systemId": "4c09a8791a3cb9ed520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4c09a8791a3cb9ed520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科助教",
+      "fields": "ナノテク・材料",
+      "name": "鈴木 陽太",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科助教鈴木 陽太ナノテク・材料",
+      "systemId": "f9df2a639b9682b3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f9df2a639b9682b3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教",
+      "fields": "",
+      "name": "鈴木 亮太",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教鈴木 亮太",
+      "systemId": "5668f6cd96a716ed520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5668f6cd96a716ed520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科助教",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "須田 啓",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科助教須田 啓ライフサイエンス, ライフサイエンス",
+      "systemId": "f6d702296eb02de1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f6d702296eb02de1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 商学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "石 瑾",
+      "preview": "人文社会科学研究科 商学研究領域, 経済学部 経済学科教授石 瑾人文・社会",
+      "systemId": "5f19cb94d2c81ebb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5f19cb94d2c81ebb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科教授",
+      "fields": "ライフサイエンス",
+      "name": "関 由起子",
+      "preview": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科教授関 由起子ライフサイエンス",
+      "systemId": "a2590dcbb9410f4e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a2590dcbb9410f4e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "関 陽子",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教関 陽子ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "61d0600a2882c85f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=61d0600a2882c85f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科教授",
+      "fields": "環境・農学, 環境・農学",
+      "name": "関口 和彦",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科教授関口 和彦環境・農学, 環境・農学",
+      "systemId": "3d8159fc07b94f6e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3d8159fc07b94f6e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "Senavirathna M.D.H Jayasanka",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教Senavirathna M.D.H Jayasanka社会基盤（土木・建築・防災）",
+      "systemId": "88348b2141daa032520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=88348b2141daa032520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "ダイバーシティ推進センター, 人文社会科学研究科准教授（特定プロジェクト教員）",
+      "fields": "人文・社会",
+      "name": "瀬山 紀子",
+      "preview": "ダイバーシティ推進センター, 人文社会科学研究科准教授（特定プロジェクト教員）瀬山 紀子人文・社会",
+      "systemId": "84430380423fe222520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=84430380423fe222520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科, 教育機構 日本語教育センター教授, センター長",
+      "fields": "人文・社会, 人文・社会",
+      "name": "鮮于 媚",
+      "preview": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科, 教育機構 日本語教育センター教授, センター長鮮于 媚人文・社会, 人文・社会",
+      "systemId": "6ae9516e078e175f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6ae9516e078e175f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "田井野 徹",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授田井野 徹ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "9d21b47a08eb02cb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9d21b47a08eb02cb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科, 教育機構 アドミッションセンター教授, センター長",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, 情報通信",
+      "name": "髙﨑 正也",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科, 教育機構 アドミッションセンター教授, センター長髙﨑 正也ものづくり技術（機械・電気電子・化学工学）, 情報通信",
+      "systemId": "b7d9fd42fe296217520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b7d9fd42fe296217520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "髙橋 克也",
+      "preview": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科教授髙橋 克也人文・社会",
+      "systemId": "957f5fb3ed53e6c9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=957f5fb3ed53e6c9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "高橋 大輔",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授高橋 大輔ライフサイエンス, ライフサイエンス",
+      "systemId": "55a28e035e845c59520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=55a28e035e845c59520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "name": "高橋 朋子",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授高橋 朋子ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "systemId": "486b68460230bac4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=486b68460230bac4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科助教",
+      "fields": "ライフサイエンス",
+      "name": "髙橋 拓子",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科助教髙橋 拓子ライフサイエンス",
+      "systemId": "6b9a1ed2561ef6dc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6b9a1ed2561ef6dc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "高橋 雅也",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科教授高橋 雅也人文・社会",
+      "systemId": "9a1e71e22cb6bf8d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9a1e71e22cb6bf8d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "高端 正幸",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授高端 正幸人文・社会",
+      "systemId": "4a43c5624c2c4b4c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4a43c5624c2c4b4c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "高橋 美登梨",
+      "preview": "教育学部 学校教育教員養成課程 家庭科講座, 教育学研究科准教授高橋 美登梨人文・社会",
+      "systemId": "462fa48142bef793520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=462fa48142bef793520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科准教授",
+      "fields": "",
+      "name": "高橋 悠樹",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科准教授高橋 悠樹",
+      "systemId": "82d69045f5068431520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=82d69045f5068431520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "髙畑 悠介",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授髙畑 悠介人文・社会",
+      "systemId": "5ec62a9697749932520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5ec62a9697749932520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "髙濵 絵里子",
+      "preview": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科准教授髙濵 絵里子人文・社会",
+      "systemId": "40c1e70a0b704922520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=40c1e70a0b704922520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科准教授",
+      "fields": "自然科学一般",
+      "name": "髙松 哲平",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科准教授髙松 哲平自然科学一般",
+      "systemId": "8a35d35344aaa48c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8a35d35344aaa48c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会, 人文・社会, 情報通信, 情報通信",
+      "name": "髙松 亮",
+      "preview": "人文社会科学研究科 言語学研究領域, 経済学部 経済学科准教授髙松 亮人文・社会, 人文・社会, 情報通信, 情報通信",
+      "systemId": "7122d27e2d3e072e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7122d27e2d3e072e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科教授",
+      "fields": "自然科学一般",
+      "name": "高柳 敏幸",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科教授高柳 敏幸自然科学一般",
+      "systemId": "2ed73644ddaedd72520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2ed73644ddaedd72520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "武石 桐生",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教武石 桐生ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "d486e038fcc8ef52520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d486e038fcc8ef52520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "竹澤 栄祐",
+      "preview": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科教授竹澤 栄祐人文・社会",
+      "systemId": "4fc78b33c5cfdc48520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4fc78b33c5cfdc48520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科教授",
+      "fields": "ライフサイエンス",
+      "name": "竹澤 大輔",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科教授竹澤 大輔ライフサイエンス",
+      "systemId": "d8762f6377753f20520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d8762f6377753f20520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科助教（特定プロジェクト教員）",
+      "fields": "ライフサイエンス, 環境・農学",
+      "name": "竹島 亮馬",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科助教（特定プロジェクト教員）竹島 亮馬ライフサイエンス, 環境・農学",
+      "systemId": "d337bac7420b402d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d337bac7420b402d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "武田 ちあき",
+      "preview": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科教授武田 ちあき人文・社会",
+      "systemId": "501752d0c646a656520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=501752d0c646a656520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科教授",
+      "fields": "ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "name": "武田 博明",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科教授武田 博明ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "systemId": "e9646b7725136c0e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e9646b7725136c0e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授（特定プロジェクト教員）",
+      "fields": "ライフサイエンス",
+      "name": "竹田 弘法",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授（特定プロジェクト教員）竹田 弘法ライフサイエンス",
+      "systemId": "ef702cf0b44cea8c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ef702cf0b44cea8c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "田子内 健介",
+      "preview": "教育学部 学校教育教員養成課程 英語講座, 教育学研究科教授田子内 健介人文・社会",
+      "systemId": "3951e846cad4beae520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3951e846cad4beae520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科, 理工学研究科教授, 研究科長",
+      "fields": "自然科学一般",
+      "name": "田代 信",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科, 理工学研究科教授, 研究科長田代 信自然科学一般",
+      "systemId": "aaf91757ce1a1f1e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=aaf91757ce1a1f1e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "ダイバーシティ推進センター, 人文社会科学研究科, 副学長教授",
+      "fields": "人文・社会",
+      "name": "田代 美江子",
+      "preview": "ダイバーシティ推進センター, 人文社会科学研究科, 副学長教授田代 美江子人文・社会",
+      "systemId": "a98a646d75ec8428520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a98a646d75ec8428520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科講師",
+      "fields": "",
+      "name": "太刀川 達也",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科講師太刀川 達也",
+      "systemId": "7f5fddcc8945e509520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7f5fddcc8945e509520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "舘野 文昭",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授舘野 文昭人文・社会",
+      "systemId": "23d833223853abcc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=23d833223853abcc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "田所 千治",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授田所 千治ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "017fcce0069ffd0a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=017fcce0069ffd0a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科教授, 学部長",
+      "fields": "ライフサイエンス",
+      "name": "田中 秀逸",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科教授, 学部長田中 秀逸ライフサイエンス",
+      "systemId": "9b6e043d93b4a136520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9b6e043d93b4a136520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "name": "田中 規夫",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授田中 規夫社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "systemId": "8573de69874c4d48520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8573de69874c4d48520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科教授",
+      "fields": "自然科学一般",
+      "name": "谷口 弘三",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科教授谷口 弘三自然科学一般",
+      "systemId": "0cbc0033f161a073520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0cbc0033f161a073520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "谷山 尚",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授谷山 尚社会基盤（土木・建築・防災）",
+      "systemId": "44ca491e3b8d8865520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=44ca491e3b8d8865520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科講師",
+      "fields": "人文・社会",
+      "name": "張 益民",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科講師張 益民人文・社会",
+      "systemId": "985b17e3eab18113520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=985b17e3eab18113520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 多文化共修センター准教授（特定プロジェクト教員）",
+      "fields": "人文・社会, 人文・社会",
+      "name": "趙 丹寧",
+      "preview": "教育機構 多文化共修センター准教授（特定プロジェクト教員）趙 丹寧人文・社会, 人文・社会",
+      "systemId": "5c7184c0f8694e10520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5c7184c0f8694e10520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科教授",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "塚原 伸治",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科教授塚原 伸治ライフサイエンス, ライフサイエンス",
+      "systemId": "f40760c2af966fa0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f40760c2af966fa0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "ダイバーシティ推進センター, 人文社会科学研究科准教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "對馬 果莉",
+      "preview": "ダイバーシティ推進センター, 人文社会科学研究科准教授（特定プロジェクト教員）對馬 果莉",
+      "systemId": "2253a50d6324bd1b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2253a50d6324bd1b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "辻 絵理子",
+      "preview": "人文社会科学研究科 哲学・芸術学研究領域, 教養学部 教養学科教授辻 絵理子人文・社会",
+      "systemId": "ad0eb0f2e94eda28520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ad0eb0f2e94eda28520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "情報通信, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, 情報通信, 情報通信",
+      "name": "辻 俊明",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授辻 俊明情報通信, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, 情報通信, 情報通信",
+      "systemId": "19b796c295e399dc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=19b796c295e399dc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "辻田 祐子",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授辻田 祐子人文・社会",
+      "systemId": "600c7dbfd47153b9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=600c7dbfd47153b9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "name": "津田 佐知子",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科准教授津田 佐知子ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "systemId": "60900350a955ac02520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=60900350a955ac02520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "土屋 佑介",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授土屋 佑介人文・社会, 人文・社会, 人文・社会",
+      "systemId": "9520f77cc2c97933520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9520f77cc2c97933520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "頭士 奈加子",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科准教授頭士 奈加子人文・社会",
+      "systemId": "9eeeb8e8ab1afcc0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9eeeb8e8ab1afcc0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "",
+      "name": "鄭 穎",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教鄭 穎",
+      "systemId": "950bb47f3492701d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=950bb47f3492701d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 乳幼児教育講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "寺薗 さおり",
+      "preview": "教育学部 学校教育教員養成課程 乳幼児教育講座, 教育学研究科教授寺薗 さおり人文・社会",
+      "systemId": "b90f1ff0502e1afb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b90f1ff0502e1afb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科教授",
+      "fields": "自然科学一般, 自然科学一般",
+      "name": "寺田 幸功",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科教授寺田 幸功自然科学一般, 自然科学一般",
+      "systemId": "b0e649b1c888d0bb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b0e649b1c888d0bb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "党 紀",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授党 紀社会基盤（土木・建築・防災）",
+      "systemId": "6551a6a23b51a891520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6551a6a23b51a891520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "富樫 陽太",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授富樫 陽太社会基盤（土木・建築・防災）",
+      "systemId": "98592cfd088685c3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=98592cfd088685c3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "役員, 研究機構, ALL SAITAMAミライ機構, 理工学研究科 生命科学部門理事・副学長, 研究機構長, 機構長, 教授",
+      "fields": "ライフサイエンス",
+      "name": "戸澤 譲",
+      "preview": "役員, 研究機構, ALL SAITAMAミライ機構, 理工学研究科 生命科学部門理事・副学長, 研究機構長, 機構長, 教授戸澤 譲ライフサイエンス",
+      "systemId": "d9f1b1ce3ca5d31d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d9f1b1ce3ca5d31d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "役員, 教育機構, 教育学部理事・副学長, 教育機構長, 教授",
+      "fields": "人文・社会",
+      "name": "戸部 秀之",
+      "preview": "役員, 教育機構, 教育学部理事・副学長, 教育機構長, 教授戸部 秀之人文・社会",
+      "systemId": "7390d5a936ce8981520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7390d5a936ce8981520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授",
+      "fields": "",
+      "name": "冨岡 寛顕",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授冨岡 寛顕",
+      "systemId": "250e227f2d476e81520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=250e227f2d476e81520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "環境・農学, 社会基盤（土木・建築・防災）, 環境・農学, 情報通信",
+      "name": "友部 遼",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教友部 遼環境・農学, 社会基盤（土木・建築・防災）, 環境・農学, 情報通信",
+      "systemId": "252df3c21c897f8e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=252df3c21c897f8e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科教授",
+      "fields": "ライフサイエンス",
+      "name": "豊田 正嗣",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科教授豊田 正嗣ライフサイエンス",
+      "systemId": "065dcbb1f9dae6b2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=065dcbb1f9dae6b2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "中井 大介",
+      "preview": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授中井 大介人文・社会",
+      "systemId": "f44c931d335fd750520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f44c931d335fd750520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授, 学部長",
+      "fields": "人文・社会",
+      "name": "中川 忍",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授, 学部長中川 忍人文・社会",
+      "systemId": "d4c6bc9511b075f4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d4c6bc9511b075f4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "中川 律",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授中川 律人文・社会",
+      "systemId": "a462efa8f0339839520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a462efa8f0339839520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "中島 雅子",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授中島 雅子人文・社会",
+      "systemId": "093c26777b181004520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=093c26777b181004520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科教授",
+      "fields": "ナノテク・材料, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "name": "中田 憲男",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科教授中田 憲男ナノテク・材料, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "systemId": "3323172b65feff50520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3323172b65feff50520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 社会変革研究センター助教（特定プロジェクト教員）",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "仲泊 明徒",
+      "preview": "研究機構 社会変革研究センター助教（特定プロジェクト教員）仲泊 明徒ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "4c95a44de2492ec5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4c95a44de2492ec5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "社会基盤（土木・建築・防災）, 自然科学一般, 社会基盤（土木・建築・防災）",
+      "name": "中村 謙吾",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教中村 謙吾社会基盤（土木・建築・防災）, 自然科学一般, 社会基盤（土木・建築・防災）",
+      "systemId": "d1f6f156ad97f41e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d1f6f156ad97f41e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会",
+      "name": "中村 大介",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授中村 大介人文・社会",
+      "systemId": "5d950b0a005078c8520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5d950b0a005078c8520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科教授（特定プロジェクト教員）",
+      "fields": "ライフサイエンス",
+      "name": "中村 匡良",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科教授（特定プロジェクト教員）中村 匡良ライフサイエンス",
+      "systemId": "deb6a77b919f561a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=deb6a77b919f561a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 研究推進室准教授",
+      "fields": "エネルギー, 自然科学一般",
+      "name": "長江 大輔",
+      "preview": "研究機構 研究推進室准教授長江 大輔エネルギー, 自然科学一般",
+      "systemId": "020fe3a6296477b0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=020fe3a6296477b0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科, 国際本部教授",
+      "fields": "人文・社会",
+      "name": "長沢 誠",
+      "preview": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科, 国際本部教授長沢 誠人文・社会",
+      "systemId": "849535ac877c6435520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=849535ac877c6435520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科助教",
+      "fields": "ナノテク・材料",
+      "name": "長嶋 宏樹",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科助教長嶋 宏樹ナノテク・材料",
+      "systemId": "214899814f87dd82520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=214899814f87dd82520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "長島 雄毅",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授長島 雄毅人文・社会",
+      "systemId": "c6790b5de3388c62520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c6790b5de3388c62520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "長嶺 宏作",
+      "preview": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科准教授長嶺 宏作人文・社会",
+      "systemId": "4bcec310476b270e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4bcec310476b270e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "",
+      "name": "長嶺 拓夫",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授長嶺 拓夫",
+      "systemId": "60bbc05c85696c75520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=60bbc05c85696c75520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "名越 斉子",
+      "preview": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科教授名越 斉子人文・社会",
+      "systemId": "0a82cf0a958d30d4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0a82cf0a958d30d4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "七木田 文彦",
+      "preview": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科教授七木田 文彦人文・社会",
+      "systemId": "a4620aa9891990bb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a4620aa9891990bb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "",
+      "name": "成澤 慶宜",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教成澤 慶宜",
+      "systemId": "4f0ba98595e7fe9b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4f0ba98595e7fe9b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "成川 輝真",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授成川 輝真ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "d4ebddab106b0dc2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d4ebddab106b0dc2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, 自然科学一般",
+      "name": "成瀬 雅人",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授成瀬 雅人ものづくり技術（機械・電気電子・化学工学）, 自然科学一般",
+      "systemId": "fe6bdf07799b7059520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=fe6bdf07799b7059520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科助教",
+      "fields": "ライフサイエンス",
+      "name": "西 宏起",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科助教西 宏起ライフサイエンス",
+      "systemId": "61fa9fc0bb1d32ce520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=61fa9fc0bb1d32ce520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "西尾 尚美",
+      "preview": "教育学部 養護教諭養成課程 学校保健学講座, 教育学研究科准教授西尾 尚美ライフサイエンス, ライフサイエンス",
+      "systemId": "1a3cd3da126ecc97520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1a3cd3da126ecc97520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科准教授",
+      "fields": "自然科学一般, 自然科学一般, 自然科学一般",
+      "name": "西澤 由輔",
+      "preview": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科准教授西澤 由輔自然科学一般, 自然科学一般, 自然科学一般",
+      "systemId": "f342c77a1ce2ad37520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f342c77a1ce2ad37520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "西山 尚志",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授西山 尚志人文・社会, 人文・社会",
+      "systemId": "c6207a5e00d2ffe6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c6207a5e00d2ffe6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科教授",
+      "fields": "ライフサイエンス",
+      "name": "西山 佳孝",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科教授西山 佳孝ライフサイエンス",
+      "systemId": "50aa7df92614dc7c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=50aa7df92614dc7c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "二宮 裕之",
+      "preview": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科教授二宮 裕之人文・社会, 人文・社会",
+      "systemId": "2f463cb6f920c62a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2f463cb6f920c62a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "",
+      "name": "二羽 秀和",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授二羽 秀和",
+      "systemId": "1cf90965a84387b5520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1cf90965a84387b5520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 臨床教育実践学講座講師",
+      "fields": "",
+      "name": "野津 吉宏",
+      "preview": "教育学部 学校教育教員養成課程 臨床教育実践学講座講師野津 吉宏",
+      "systemId": "ad0690de752ac50c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ad0690de752ac50c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科, 教育機構 多文化共修センター教授, センター長",
+      "fields": "人文・社会",
+      "name": "野中 進",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科, 教育機構 多文化共修センター教授, センター長野中 進人文・社会",
+      "systemId": "357d35596ea644ed520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=357d35596ea644ed520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科准教授",
+      "fields": "",
+      "name": "野村 泰朗",
+      "preview": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科准教授野村 泰朗",
+      "systemId": "080adbbe5f69d165520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=080adbbe5f69d165520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科准教授",
+      "fields": "",
+      "name": "野村 奈央",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科准教授野村 奈央",
+      "systemId": "a635233c23277221520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a635233c23277221520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "葉石 光一",
+      "preview": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科教授葉石 光一人文・社会, 人文・社会",
+      "systemId": "65c251be890fd7b7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=65c251be890fd7b7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科, 教養学部 教養学科教授",
+      "fields": "",
+      "name": "萩生田 伸子",
+      "preview": "人文社会科学研究科, 教養学部 教養学科教授萩生田 伸子",
+      "systemId": "feebd8f72fe61acd520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=feebd8f72fe61acd520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, 情報通信, ナノテク・材料",
+      "name": "長谷川 圭介",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授長谷川 圭介ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, 情報通信, ナノテク・材料",
+      "systemId": "541ab17feb2efe10520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=541ab17feb2efe10520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科, 国際本部 国際企画室准教授, 室長",
+      "fields": "ナノテク・材料",
+      "name": "長谷川 靖洋",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科, 国際本部 国際企画室准教授, 室長長谷川 靖洋ナノテク・材料",
+      "systemId": "e46b2133444f8df7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e46b2133444f8df7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "長谷川 有貴",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授長谷川 有貴ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "94cc6d5881e0bce9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=94cc6d5881e0bce9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科准教授",
+      "fields": "ライフサイエンス",
+      "name": "畠山 晋",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科准教授畠山 晋ライフサイエンス",
+      "systemId": "45df04f0ecdc9596520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=45df04f0ecdc9596520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ナノテク・材料",
+      "name": "幡野 健",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授幡野 健ナノテク・材料",
+      "systemId": "5f43fb46996b4bbb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5f43fb46996b4bbb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "情報通信, 情報通信",
+      "name": "原 正之",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授原 正之情報通信, 情報通信",
+      "systemId": "9d28d6cb77788efc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9d28d6cb77788efc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, 情報通信",
+      "name": "原田 智広",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授原田 智広情報通信, 情報通信",
+      "systemId": "724e04e443345814520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=724e04e443345814520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 多文化共修センター准教授（特定プロジェクト教員）",
+      "fields": "人文・社会",
+      "name": "韓 敬愛",
+      "preview": "教育機構 多文化共修センター准教授（特定プロジェクト教員）韓 敬愛人文・社会",
+      "systemId": "6bf2ef1753390b28520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6bf2ef1753390b28520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ナノテク・材料",
+      "name": "半田 友衣子",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授半田 友衣子ナノテク・材料",
+      "systemId": "baf4f337b08a3985520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=baf4f337b08a3985520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "朴 英元",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授朴 英元人文・社会",
+      "systemId": "fd3caafbb85b6b51520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=fd3caafbb85b6b51520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授",
+      "fields": "環境・農学, 人文・社会, 人文・社会, 人文・社会",
+      "name": "東 智美",
+      "preview": "人文社会科学研究科 社会学研究領域, 教養学部 教養学科准教授東 智美環境・農学, 人文・社会, 人文・社会, 人文・社会",
+      "systemId": "beaee70559541175520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=beaee70559541175520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "東浦 亜希子",
+      "preview": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科准教授東浦 亜希子人文・社会",
+      "systemId": "bc7be737b9a7e74d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bc7be737b9a7e74d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "name": "土方 泰斗",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授土方 泰斗ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "systemId": "ab0de36f4526599b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ab0de36f4526599b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科教授",
+      "fields": "自然科学一般",
+      "name": "飛田 明彦",
+      "preview": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科教授飛田 明彦自然科学一般",
+      "systemId": "21c617be37a80dde520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=21c617be37a80dde520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科, 研究機構 科学分析支援センター教授, センター長",
+      "fields": "ライフサイエンス",
+      "name": "日原 由香子",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科, 研究機構 科学分析支援センター教授, センター長日原 由香子ライフサイエンス",
+      "systemId": "f70a3827846bb805520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f70a3827846bb805520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科准教授",
+      "fields": "ライフサイエンス, 人文・社会",
+      "name": "日比野 拓",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科准教授日比野 拓ライフサイエンス, 人文・社会",
+      "systemId": "af187f2c556e7264520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=af187f2c556e7264520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 英語教育開発センター准教授",
+      "fields": "人文・社会",
+      "name": "HUGHES LEANDER STEVEN",
+      "preview": "教育機構 英語教育開発センター准教授HUGHES LEANDER STEVEN人文・社会",
+      "systemId": "3ebcf04b353f145c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3ebcf04b353f145c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 附属教育実践総合センター, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "日吉 亨",
+      "preview": "教育学部 附属教育実践総合センター, 教育学研究科教授日吉 亨人文・社会",
+      "systemId": "1c9baab0dd131e36520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1c9baab0dd131e36520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "平野 英史",
+      "preview": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科准教授平野 英史人文・社会, 人文・社会",
+      "systemId": "54172c6b94e6e76e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=54172c6b94e6e76e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授",
+      "fields": "情報通信, 情報通信",
+      "name": "平松 薫",
+      "preview": "理工学研究科 イノベーション人材育成部門教授平松 薫情報通信, 情報通信",
+      "systemId": "12eeb68740818f47520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=12eeb68740818f47520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授",
+      "fields": "",
+      "name": "BJOERK TOVE JOHANNA",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授BJOERK TOVE JOHANNA",
+      "systemId": "b5b787ab55957ba9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b5b787ab55957ba9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "深堀 清隆",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授深堀 清隆社会基盤（土木・建築・防災）",
+      "systemId": "98154901e891795f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=98154901e891795f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "福島 賢二",
+      "preview": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科准教授福島 賢二人文・社会",
+      "systemId": "c064306e0bdc6cd6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c064306e0bdc6cd6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 法学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会",
+      "name": "藤井 まなみ",
+      "preview": "人文社会科学研究科 法学研究領域, 経済学部 経済学科准教授藤井 まなみ人文・社会",
+      "systemId": "c25a4c3f3f024e44520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c25a4c3f3f024e44520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "藤川 紗千恵",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授藤川 紗千恵ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "7c51f622b4aff925520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7c51f622b4aff925520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科教授",
+      "fields": "ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, ナノテク・材料, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "name": "藤城 貴史",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科教授藤城 貴史ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, ライフサイエンス, ナノテク・材料, ナノテク・材料, ナノテク・材料, ナノテク・材料",
+      "systemId": "0fb1e213b6af9289520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0fb1e213b6af9289520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 政治学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "藤田 泰昌",
+      "preview": "人文社会科学研究科 政治学研究領域, 教養学部 教養学科准教授藤田 泰昌人文・社会",
+      "systemId": "c15f379e4593a6ae520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c15f379e4593a6ae520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "",
+      "name": "藤野 毅",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授藤野 毅",
+      "systemId": "e8e413e90e983023520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e8e413e90e983023520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 科学分析支援センター准教授",
+      "fields": "ナノテク・材料",
+      "name": "藤原 隆司",
+      "preview": "研究機構 科学分析支援センター准教授藤原 隆司ナノテク・材料",
+      "systemId": "53077bc4d0f52585520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=53077bc4d0f52585520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教",
+      "fields": "ナノテク・材料, 自然科学一般",
+      "name": "藤本 純治",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教藤本 純治ナノテク・材料, 自然科学一般",
+      "systemId": "2adbb6048665ba2a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2adbb6048665ba2a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "藤原 翔",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授藤原 翔ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "b6c18ac33a37f81d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b6c18ac33a37f81d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科助教",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "name": "古川 俊輔",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科助教古川 俊輔ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "systemId": "30f53d3b8ab114c8520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=30f53d3b8ab114c8520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, 環境・農学, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料",
+      "name": "古川 雄一",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）古川 雄一ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, 環境・農学, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料",
+      "systemId": "0c59bb206ca8d704520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0c59bb206ca8d704520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科准教授",
+      "fields": "",
+      "name": "古田 久",
+      "preview": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科准教授古田 久",
+      "systemId": "10e8040c11caae73520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=10e8040c11caae73520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科助教",
+      "fields": "ライフサイエンス",
+      "name": "古舘 宏之",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科助教古舘 宏之ライフサイエンス",
+      "systemId": "6b85cddc87a07dfc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6b85cddc87a07dfc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "古橋 香",
+      "preview": "教育学部 学校教育教員養成課程 図画工作・美術講座, 教育学研究科准教授古橋 香人文・社会",
+      "systemId": "6c41b0760bf7ed31520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6c41b0760bf7ed31520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, ものづくり技術（機械・電気電子・化学工学）, 情報通信",
+      "name": "PUNPONGSANON PARINYA",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授PUNPONGSANON PARINYA情報通信, ものづくり技術（機械・電気電子・化学工学）, 情報通信",
+      "systemId": "a166407bdf319c38520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a166407bdf319c38520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科, 教育機構 教員養成支援センター教授, センター長",
+      "fields": "その他",
+      "name": "細川 江利子",
+      "preview": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科, 教育機構 教員養成支援センター教授, センター長細川 江利子その他",
+      "systemId": "2559d5d669e25d43520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2559d5d669e25d43520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "",
+      "name": "程島 竜一",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授程島 竜一",
+      "systemId": "f413154f99625c8f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f413154f99625c8f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "自然科学一般",
+      "name": "本多 善太郎",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授本多 善太郎自然科学一般",
+      "systemId": "ddb861e00cf990b2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ddb861e00cf990b2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "ALL SAITAMAミライ機構 オープンイノベーションセンターセンター長",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, エネルギー, その他",
+      "name": "本間 俊司",
+      "preview": "ALL SAITAMAミライ機構 オープンイノベーションセンターセンター長本間 俊司ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）, エネルギー, その他",
+      "systemId": "498da1bfbd175dd3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=498da1bfbd175dd3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "",
+      "name": "BOLT Timothy Barry",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授BOLT Timothy Barry",
+      "systemId": "faa767bbf1301df6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=faa767bbf1301df6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "",
+      "name": "馬 哲旺",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授馬 哲旺",
+      "systemId": "3fb6058fb4b5681d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3fb6058fb4b5681d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授",
+      "fields": "ライフサイエンス, ナノテク・材料, 自然科学一般",
+      "name": "前田 公憲",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授前田 公憲ライフサイエンス, ナノテク・材料, 自然科学一般",
+      "systemId": "93e91f0aacd178db520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=93e91f0aacd178db520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "フロンティア（航空・船舶）, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "前田 慎市",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授前田 慎市フロンティア（航空・船舶）, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "2b78581fe16018e1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2b78581fe16018e1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "牧 剛史",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科教授牧 剛史社会基盤（土木・建築・防災）",
+      "systemId": "57e9f84a32601567520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=57e9f84a32601567520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科准教授",
+      "fields": "",
+      "name": "増田 有紀",
+      "preview": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科准教授増田 有紀",
+      "systemId": "9ad97dbb913bd932520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9ad97dbb913bd932520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科教授",
+      "fields": "",
+      "name": "町原 秀二",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科教授町原 秀二",
+      "systemId": "de1d65fcc8ded8f6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=de1d65fcc8ded8f6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授",
+      "fields": "自然科学一般",
+      "name": "松岡 圭介",
+      "preview": "教育学部 学校教育教員養成課程 理科講座, 教育学研究科教授松岡 圭介自然科学一般",
+      "systemId": "cf443ac03a269971520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cf443ac03a269971520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 研究機構 研究推進室, 工学部 応用化学科教授, 室長",
+      "fields": "ライフサイエンス, ナノテク・材料, ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "name": "松岡 浩司",
+      "preview": "理工学研究科 物質科学部門, 研究機構 研究推進室, 工学部 応用化学科教授, 室長松岡 浩司ライフサイエンス, ナノテク・材料, ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "systemId": "49873d6192f4ca67520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=49873d6192f4ca67520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "松岡 聡",
+      "preview": "理工学研究科 生命科学部門, 理学部 分子生物学科准教授松岡 聡ライフサイエンス, ライフサイエンス",
+      "systemId": "1148fa5a035f86c0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1148fa5a035f86c0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "松川 博亮",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授松川 博亮ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "dbac14e172eac95b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=dbac14e172eac95b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "松嵜 昭雄",
+      "preview": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科教授松嵜 昭雄人文・社会",
+      "systemId": "cebc4a1d94efe3e4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cebc4a1d94efe3e4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科助教",
+      "fields": "ナノテク・材料, ナノテク・材料, ナノテク・材料, 自然科学一般, ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "name": "松下 隆彦",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科助教松下 隆彦ナノテク・材料, ナノテク・材料, ナノテク・材料, 自然科学一般, ライフサイエンス, ライフサイエンス, ライフサイエンス",
+      "systemId": "72278e667cb67551520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=72278e667cb67551520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "情報メディア基盤センター准教授",
+      "fields": "情報通信",
+      "name": "松田 哲直",
+      "preview": "情報メディア基盤センター准教授松田 哲直情報通信",
+      "systemId": "bf57745f99b8b2e8520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=bf57745f99b8b2e8520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 政治学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "松谷 昇蔵",
+      "preview": "人文社会科学研究科 政治学研究領域, 経済学部 経済学科准教授松谷 昇蔵人文・社会, 人文・社会, 人文・社会",
+      "systemId": "945be13b7cdf5d05520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=945be13b7cdf5d05520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, ライフサイエンス",
+      "name": "松永 康佑",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授松永 康佑情報通信, ライフサイエンス",
+      "systemId": "7962d6799b83b473520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7962d6799b83b473520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科准教授",
+      "fields": "自然科学一般",
+      "name": "松原 和樹",
+      "preview": "教育学部 学校教育教員養成課程 算数・数学講座, 教育学研究科准教授松原 和樹自然科学一般",
+      "systemId": "68af48c817b31e7f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=68af48c817b31e7f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授",
+      "fields": "",
+      "name": "松原 良輔",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科教授松原 良輔",
+      "systemId": "47c7e7e921156bc4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=47c7e7e921156bc4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "松宮 邑子",
+      "preview": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科准教授松宮 邑子人文・社会",
+      "systemId": "b6c28bb44dc8f88b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b6c28bb44dc8f88b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 附属教育実践総合センター, 教育学研究科准教授",
+      "fields": "",
+      "name": "松村 愛",
+      "preview": "教育学部 附属教育実践総合センター, 教育学研究科准教授松村 愛",
+      "systemId": "ee9710782d930c7d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ee9710782d930c7d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科教授",
+      "fields": "",
+      "name": "松本 真",
+      "preview": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科教授松本 真",
+      "systemId": "b39103dcc4aa66a9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b39103dcc4aa66a9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科, 副学長教授",
+      "fields": "社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "name": "松本 泰尚",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科, 副学長教授松本 泰尚社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "systemId": "c4aaefc07ee6f279520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c4aaefc07ee6f279520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "情報メディア基盤センター准教授",
+      "fields": "情報通信",
+      "name": "間邊 哲也",
+      "preview": "情報メディア基盤センター准教授間邊 哲也情報通信",
+      "systemId": "926ebbc0cbb755d2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=926ebbc0cbb755d2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "自然科学一般",
+      "name": "丸茂 幸平",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授丸茂 幸平自然科学一般",
+      "systemId": "2e4b2e8e1e48ff57520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2e4b2e8e1e48ff57520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "三浦 敦",
+      "preview": "人文社会科学研究科 人類学・地理学研究領域, 教養学部 教養学科教授三浦 敦人文・社会, 人文・社会",
+      "systemId": "b252c45db9586365520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b252c45db9586365520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科教授",
+      "fields": "ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "name": "三浦 勝清",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科教授三浦 勝清ナノテク・材料, ライフサイエンス, ナノテク・材料",
+      "systemId": "e5576e8d00b2f20d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e5576e8d00b2f20d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 附属教育実践総合センター, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "三浦 直行",
+      "preview": "教育学部 附属教育実践総合センター, 教育学研究科准教授三浦 直行人文・社会",
+      "systemId": "f5a57e36d95d4a7b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f5a57e36d95d4a7b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "水上 香織",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授水上 香織人文・社会",
+      "systemId": "114a6268b57c274c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=114a6268b57c274c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授",
+      "fields": "自然科学一般",
+      "name": "水口 信",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科准教授水口 信自然科学一般",
+      "systemId": "2f20134b58a89027520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2f20134b58a89027520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "水村 典弘",
+      "preview": "人文社会科学研究科 経営学研究領域, 経済学部 経済学科教授水村 典弘人文・社会, 人文・社会, 人文・社会",
+      "systemId": "f5acfe9942fbca69520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f5acfe9942fbca69520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科助教",
+      "fields": "自然科学一般, 自然科学一般, 自然科学一般, 自然科学一般",
+      "name": "道下 佳寛",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科助教道下 佳寛自然科学一般, 自然科学一般, 自然科学一般, 自然科学一般",
+      "systemId": "06bce46aa1180cf7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=06bce46aa1180cf7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科准教授",
+      "fields": "自然科学一般",
+      "name": "道村 真司",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科准教授道村 真司自然科学一般",
+      "systemId": "0bf872ecccf07c00520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0bf872ecccf07c00520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 乳幼児教育講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "三橋 さゆり",
+      "preview": "教育学部 学校教育教員養成課程 乳幼児教育講座, 教育学研究科准教授三橋 さゆり人文・社会",
+      "systemId": "7e09122a878eb063520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7e09122a878eb063520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "三橋 翔太",
+      "preview": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科准教授三橋 翔太人文・社会, 人文・社会",
+      "systemId": "2246ad1cbb74cd13520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2246ad1cbb74cd13520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "都田 海人",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科助教都田 海人ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "977916a53b9c0dc6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=977916a53b9c0dc6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "宮崎 文典",
+      "preview": "教育学部 学校教育教員養成課程 社会講座, 教育学研究科准教授宮崎 文典人文・社会",
+      "systemId": "e73a26e9b1bc686d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e73a26e9b1bc686d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "宮﨑 雅人",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授宮﨑 雅人人文・社会",
+      "systemId": "f25762a0a34f8d1d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f25762a0a34f8d1d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授, 学部長",
+      "fields": "人文・社会, 人文・社会",
+      "name": "宮田 伊知郎",
+      "preview": "人文社会科学研究科 史学研究領域, 教養学部 教養学科教授, 学部長宮田 伊知郎人文・社会, 人文・社会",
+      "systemId": "f87d556c109aec6d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f87d556c109aec6d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科教授",
+      "fields": "ナノテク・材料",
+      "name": "宮寺 哲彦",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科教授宮寺 哲彦ナノテク・材料",
+      "systemId": "302f64c3bb8a2981520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=302f64c3bb8a2981520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "明連 広昭",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授明連 広昭ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "66f793a6297fe36d520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=66f793a6297fe36d520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科教授",
+      "fields": "",
+      "name": "MILNE ALAN George",
+      "preview": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科教授MILNE ALAN George",
+      "systemId": "4b588d4c352be5d7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4b588d4c352be5d7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 社会変革研究センター准教授（特定プロジェクト教員）",
+      "fields": "環境・農学, 社会基盤（土木・建築・防災）, 人文・社会, 人文・社会, 社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "name": "持木 克之",
+      "preview": "研究機構 社会変革研究センター准教授（特定プロジェクト教員）持木 克之環境・農学, 社会基盤（土木・建築・防災）, 人文・社会, 人文・社会, 社会基盤（土木・建築・防災）, 社会基盤（土木・建築・防災）",
+      "systemId": "aca69037d0fd5529520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=aca69037d0fd5529520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "本橋 幸康",
+      "preview": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科教授本橋 幸康人文・社会",
+      "systemId": "e6175365f9878647520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e6175365f9878647520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "森 薫",
+      "preview": "教育学部 学校教育教員養成課程 音楽講座, 教育学研究科准教授森 薫人文・社会",
+      "systemId": "7c772c2c868c57da520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7c772c2c868c57da520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "森田 哲史",
+      "preview": "教育学部 学校教育教員養成課程 保健体育講座, 教育学研究科准教授森田 哲史人文・社会, 人文・社会",
+      "systemId": "b60c2082e35f7996520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b60c2082e35f7996520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授",
+      "fields": "自然科学一般, ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "八木 修平",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科准教授八木 修平自然科学一般, ナノテク・材料, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "7b2d637bd64612d9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7b2d637bd64612d9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授",
+      "fields": "社会基盤（土木・建築・防災）",
+      "name": "八木澤 順治",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科准教授八木澤 順治社会基盤（土木・建築・防災）",
+      "systemId": "41dd22abcab24a84520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=41dd22abcab24a84520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, 自然科学一般",
+      "name": "矢口 裕之",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授矢口 裕之ものづくり技術（機械・電気電子・化学工学）, ナノテク・材料, ナノテク・材料, 自然科学一般",
+      "systemId": "15a3eb77f9014168520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=15a3eb77f9014168520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授",
+      "fields": "自然科学一般",
+      "name": "矢後 友暁",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科准教授矢後 友暁自然科学一般",
+      "systemId": "3ce63e01a0aaf454520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3ce63e01a0aaf454520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科, 研究機構 科学分析支援センター講師",
+      "fields": "ナノテク・材料",
+      "name": "安武 幹雄",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科, 研究機構 科学分析支援センター講師安武 幹雄ナノテク・材料",
+      "systemId": "be479ec4cd305e5c520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=be479ec4cd305e5c520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 学生相談・特別支援センター 障がい学生支援室准教授, 室長",
+      "fields": "",
+      "name": "谷津 修一",
+      "preview": "教育機構 学生相談・特別支援センター 障がい学生支援室准教授, 室長谷津 修一",
+      "systemId": "dba1b0b1d23304bb520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=dba1b0b1d23304bb520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授",
+      "fields": "人文・社会",
+      "name": "柳川 陽介",
+      "preview": "人文社会科学研究科 文学研究領域, 教養学部 教養学科准教授柳川 陽介人文・社会",
+      "systemId": "2834faf94afaa730520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=2834faf94afaa730520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "柳澤 哲哉",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授柳澤 哲哉人文・社会",
+      "systemId": "66c3dde76fc7f8b1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=66c3dde76fc7f8b1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ナノテク・材料",
+      "name": "栁瀬 郁夫",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授栁瀬 郁夫ナノテク・材料",
+      "systemId": "f3b3d57830669770520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f3b3d57830669770520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教",
+      "fields": "",
+      "name": "山上 智輝",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科助教山上 智輝",
+      "systemId": "f0da1c7d9c8457e4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f0da1c7d9c8457e4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 政治学研究領域, 経済学部 経済学科准教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "山口 晃人",
+      "preview": "人文社会科学研究科 政治学研究領域, 経済学部 経済学科准教授山口 晃人人文・社会, 人文・社会",
+      "systemId": "6b98716e04b4470f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=6b98716e04b4470f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科教授",
+      "fields": "ナノテク・材料, ナノテク・材料, 自然科学一般, 自然科学一般",
+      "name": "山口 祥一",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科教授山口 祥一ナノテク・材料, ナノテク・材料, 自然科学一般, 自然科学一般",
+      "systemId": "d3b2c166c5ba132b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d3b2c166c5ba132b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科教授",
+      "fields": "エネルギー, 自然科学一般",
+      "name": "山口 貴之",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科教授山口 貴之エネルギー, 自然科学一般",
+      "systemId": "dec52db2bc6f9ed9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=dec52db2bc6f9ed9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 工学部 応用化学科准教授",
+      "fields": "ライフサイエンス",
+      "name": "山口 雅利",
+      "preview": "理工学研究科 物質科学部門, 工学部 応用化学科准教授山口 雅利ライフサイエンス",
+      "systemId": "224aea6062814370520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=224aea6062814370520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "山田 文",
+      "preview": "教育学部 学校教育教員養成課程 心理発達支援講座, 教育学研究科准教授山田 文人文・社会",
+      "systemId": "1379c40518da3517520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=1379c40518da3517520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "山田 恵吾",
+      "preview": "教育学部 学校教育教員養成課程 教育学講座, 教育学研究科教授山田 恵吾人文・社会",
+      "systemId": "d272d62b792d33c7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d272d62b792d33c7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "",
+      "name": "山田 敏規",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授山田 敏規",
+      "systemId": "a3a91b3b375d91a0520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=a3a91b3b375d91a0520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 基盤教育研究センター准教授",
+      "fields": "人文・社会, 人文・社会, 人文・社会",
+      "name": "山田 真弓",
+      "preview": "教育機構 基盤教育研究センター准教授山田 真弓人文・社会, 人文・社会, 人文・社会",
+      "systemId": "e0358f07d3877a37520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e0358f07d3877a37520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "山田 洋平",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科准教授山田 洋平ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "288584d04e8e6ef6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=288584d04e8e6ef6520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "山中 冴子",
+      "preview": "教育学部 学校教育教員養成課程 特別支援教育講座, 教育学研究科准教授山中 冴子人文・社会",
+      "systemId": "5e79e8eb6da5ec05520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5e79e8eb6da5ec05520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "山根 敏",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授山根 敏ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "292ad76ae353e9f3520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=292ad76ae353e9f3520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授",
+      "fields": "ものづくり技術（機械・電気電子・化学工学）",
+      "name": "山納 康",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科教授山納 康ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "c082691f127749c2520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c082691f127749c2520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "情報通信, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "山本 浩",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授山本 浩情報通信, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "f8ed753af656db5e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=f8ed753af656db5e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科教授",
+      "fields": "人文・社会",
+      "name": "山本 良",
+      "preview": "教育学部 学校教育教員養成課程 国語講座, 教育学研究科教授山本 良人文・社会",
+      "systemId": "c05bb3a8616f995e520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=c05bb3a8616f995e520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "結城 剛志",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授結城 剛志人文・社会, 人文・社会",
+      "systemId": "26cd7249f7049b28520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=26cd7249f7049b28520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育機構 英語教育開発センター教授",
+      "fields": "人文・社会, 人文・社会, ライフサイエンス, 人文・社会",
+      "name": "横山 悟",
+      "preview": "教育機構 英語教育開発センター教授横山 悟人文・社会, 人文・社会, ライフサイエンス, 人文・社会",
+      "systemId": "5fbd3f53a2e2d029520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=5fbd3f53a2e2d029520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 理学部 数学科教授",
+      "fields": "自然科学一般",
+      "name": "横山 知郎",
+      "preview": "理工学研究科 数理電子情報部門, 理学部 数学科教授横山 知郎自然科学一般",
+      "systemId": "d49f484eb3b814e7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d49f484eb3b814e7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科准教授",
+      "fields": "人文・社会",
+      "name": "横山 愛",
+      "preview": "教育学部 学校教育教員養成課程 臨床教育実践学講座, 教育学研究科准教授横山 愛人文・社会",
+      "systemId": "0b5545e5f3856129520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0b5545e5f3856129520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科, 情報メディア基盤センター教授",
+      "fields": "情報通信, 情報通信, 情報通信",
+      "name": "吉浦 紀晃",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科, 情報メディア基盤センター教授吉浦 紀晃情報通信, 情報通信, 情報通信",
+      "systemId": "d41d07f0617aef48520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=d41d07f0617aef48520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "教育学部 学校教育教員養成課程 家庭科講座, 教育学部, 教育学研究科教授, 学部長, 研究科長",
+      "fields": "人文・社会",
+      "name": "吉川 はる奈",
+      "preview": "教育学部 学校教育教員養成課程 家庭科講座, 教育学部, 教育学研究科教授, 学部長, 研究科長吉川 はる奈人文・社会",
+      "systemId": "8c716d0d37ae32cc520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8c716d0d37ae32cc520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教",
+      "fields": "",
+      "name": "吉住 年弘",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 電気電子物理工学科助教吉住 年弘",
+      "systemId": "4a9f6025e3b7954f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=4a9f6025e3b7954f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 物理学科准教授",
+      "fields": "自然科学一般",
+      "name": "吉田 健太郎",
+      "preview": "理工学研究科 物質科学部門, 理学部 物理学科准教授吉田 健太郎自然科学一般",
+      "systemId": "7e3e5b2d009279ef520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=7e3e5b2d009279ef520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 生命科学部門, 理学部 生体制御学科助教",
+      "fields": "ライフサイエンス, ライフサイエンス, 環境・農学, 環境・農学",
+      "name": "吉原 亮平",
+      "preview": "理工学研究科 生命科学部門, 理学部 生体制御学科助教吉原 亮平ライフサイエンス, ライフサイエンス, 環境・農学, 環境・農学",
+      "systemId": "3ac569f5132570a1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=3ac569f5132570a1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "研究機構 研究推進室准教授",
+      "fields": "ライフサイエンス, ライフサイエンス",
+      "name": "米山 香織",
+      "preview": "研究機構 研究推進室准教授米山 香織ライフサイエンス, ライフサイエンス",
+      "systemId": "23f1b85a6ae916f7520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=23f1b85a6ae916f7520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科助教",
+      "fields": "ナノテク・材料, ナノテク・材料",
+      "name": "Lim Hong En",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科助教Lim Hong Enナノテク・材料, ナノテク・材料",
+      "systemId": "248fe425885bacf1520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=248fe425885bacf1520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科教授",
+      "fields": "人文・社会, 人文・社会",
+      "name": "劉 志偉",
+      "preview": "人文社会科学研究科 言語学研究領域, 教養学部 教養学科教授劉 志偉人文・社会, 人文・社会",
+      "systemId": "06f3b5414abc217b520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=06f3b5414abc217b520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授",
+      "fields": "人文・社会",
+      "name": "李 潔",
+      "preview": "人文社会科学研究科 経済学研究領域, 経済学部 経済学科教授李 潔人文・社会",
+      "systemId": "cade0c8a12afd28f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cade0c8a12afd28f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教",
+      "fields": "",
+      "name": "LUAN YAO",
+      "preview": "理工学研究科 環境社会基盤部門, 工学部 環境社会デザイン学科助教LUAN YAO",
+      "systemId": "8443c533096a13c4520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=8443c533096a13c4520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 物質科学部門, 理学部 基礎化学科教授, 学部長",
+      "fields": "自然科学一般",
+      "name": "若狭 雅信",
+      "preview": "理工学研究科 物質科学部門, 理学部 基礎化学科教授, 学部長若狭 雅信自然科学一般",
+      "systemId": "0cb96f4edaafbcb9520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=0cb96f4edaafbcb9520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "人文社会科学研究科 社会学研究領域, 経済学部 経済学科助教",
+      "fields": "人文・社会",
+      "name": "渡辺 志津子",
+      "preview": "人文社会科学研究科 社会学研究領域, 経済学部 経済学科助教渡辺 志津子人文・社会",
+      "systemId": "b8101464ccbae31a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=b8101464ccbae31a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "ダイバーシティ推進センター, 教育機構 学生相談・特別支援センター ピアサポートルーム, 人文社会科学研究科教授, 室長",
+      "fields": "人文・社会",
+      "name": "渡辺 大輔",
+      "preview": "ダイバーシティ推進センター, 教育機構 学生相談・特別支援センター ピアサポートルーム, 人文社会科学研究科教授, 室長渡辺 大輔人文・社会",
+      "systemId": "cfc19ad080c04e65520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=cfc19ad080c04e65520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授",
+      "fields": "",
+      "name": "渡邉 鉄也",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科教授渡邉 鉄也",
+      "systemId": "ef5cf1ce234e1f4a520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=ef5cf1ce234e1f4a520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）",
+      "fields": "",
+      "name": "渡邉 陽一郎",
+      "preview": "理工学研究科 イノベーション人材育成部門教授（特定プロジェクト教員）渡邉 陽一郎",
+      "systemId": "e86f717a126adc33520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=e86f717a126adc33520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科, 研究機構 先端産業国際ラボラトリー教授, 所長",
+      "fields": "情報通信, 情報通信, 情報通信, 情報通信, 情報通信, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "name": "綿貫 啓一",
+      "preview": "理工学研究科 機械科学部門, 工学部 機械工学・システムデザイン学科, 研究機構 先端産業国際ラボラトリー教授, 所長綿貫 啓一情報通信, 情報通信, 情報通信, 情報通信, 情報通信, ものづくり技術（機械・電気電子・化学工学）, ものづくり技術（機械・電気電子・化学工学）",
+      "systemId": "9004a5575f75ca9f520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=9004a5575f75ca9f520e17560c007669&lang=ja"
+    },
+    {
+      "affiliationPosition": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授",
+      "fields": "情報通信, 情報通信, 情報通信",
+      "name": "渡部 康平",
+      "preview": "理工学研究科 数理電子情報部門, 工学部 情報工学科准教授渡部 康平情報通信, 情報通信, 情報通信",
+      "systemId": "284f48cbb50184d6520e17560c007669",
+      "url": "https://rdb.eva.saitama-u.ac.jp/search/detail?systemId=284f48cbb50184d6520e17560c007669&lang=ja"
+    }
+  ]
+}

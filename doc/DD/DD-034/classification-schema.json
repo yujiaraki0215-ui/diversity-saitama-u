@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1-draft",
+  "note": "副学長定義に基づくダイバーシティ科学分類スキーマ。スコア式は暫定(v0)、副学長レビューで確定する。仕様本文: diversity-science-taxonomy.md",
+  "definition": "人・社会・自然に存在する多様性を尊重するだけでなく、それらの相互作用を通じて生じる課題を分析し、公正で持続可能な社会の実現を目指す学際的研究領域。",
+  "inclusion_principle": "単に『多様性』等の語を含むだけでは該当としない。多様性・差異・不平等・包摂・人権・社会参加・公正・アクセシビリティ・ケア・エージェンシー等の社会課題を対象とし、その解決や社会実装を目指す研究を該当とする。",
+  "layers": {
+    "human": {
+      "label": "人の多様性 Human Diversity",
+      "subtags": ["ジェンダー", "セクシュアリティ", "障害", "年齢", "文化", "言語", "国籍", "宗教", "家族", "社会経済状況"]
+    },
+    "social": {
+      "label": "社会の多様性 Social Diversity",
+      "subtags": ["地域", "コミュニティ", "学校", "組織", "働き方", "制度", "政策", "ガバナンス", "包摂", "公正"]
+    },
+    "ecological": {
+      "label": "地球・自然の多様性 Ecological Diversity",
+      "subtags": ["生物多様性", "ネイチャーポジティブ", "生態系", "環境", "気候変動", "防災", "サステナビリティ", "循環型社会"]
+    }
+  },
+  "relation_axes": {
+    "human_rights": "人権",
+    "inclusion": "包摂",
+    "justice": "公正",
+    "sustainability": "持続可能性",
+    "resilience": "レジリエンス",
+    "wellbeing": "ウェルビーイング",
+    "social_implementation": "社会実装",
+    "regional_collaboration": "地域連携"
+  },
+  "relation_score_levels": {
+    "0": "無関係",
+    "1": "言及・関連（周辺的に扱う）",
+    "2": "中核（研究の主目的として扱う）"
+  },
+  "cross_concepts": ["共生 Coexistence", "公正 Justice", "持続可能性 Sustainability"],
+  "scoring_v0": {
+    "layer_score": "該当する層の数 (0-3)",
+    "relation_sum": "関係軸8種スコアの合計 (0-16)",
+    "diversity_science_score": "round( layer_score/3*40 + relation_sum/16*60 ) の0-100値",
+    "membership_rule": "副学長方針(広め設定): diversity_science_score>=15 かつ layers>=1 かつ relation_sum>=1 のとき該当(is_ds=true)。rdb_classify.ps1 の -ScoreMin/-RelMin で調整可。",
+    "adopted_policy_2026_07_03": "閾値=広く(15/1)、境界事例=含める(自然層可)、重み=学際40%+社会課題60%を維持、対象=全434名、公開=学内限定、多様性属性=機械推定しない。該当178名。",
+    "caveat": "辞書ベースの一次近似。個人単位はLLM精読で要確認。偽陽性(例:語のみ一致)は次段階で調整。"
+  }
+}

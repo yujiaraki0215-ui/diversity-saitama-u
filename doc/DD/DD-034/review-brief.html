@@ -1,0 +1,199 @@
+<style>
+  :root{
+    --human:#7c4dff; --social:#2196f3; --eco:#3f9d4a; --gold:#e0a400;
+    --accent:#5b3bd6; --accent-soft:#efeafc;
+    --ink:#1b1f2e; --sub:#5a6172; --faint:#8b93a4;
+    --line:#e6e3f0; --bg:#ffffff; --panel:#faf9fd;
+  }
+  *{box-sizing:border-box}
+  .brief{
+    font-family:"Hiragino Kaku Gothic ProN","Yu Gothic Medium","Noto Sans JP",Meiryo,sans-serif;
+    color:var(--ink); background:var(--bg); line-height:1.75;
+    max-width:1120px; margin:0 auto; padding:0 28px 88px;
+    font-size:15px; -webkit-font-smoothing:antialiased;
+    font-feature-settings:"palt";
+  }
+  .brief section{max-width:820px}
+  .wide{max-width:1064px}
+  /* header */
+  .top{border-bottom:2px solid var(--ink); padding:40px 0 22px; margin-bottom:40px}
+  .eyebrow{font-size:12px; letter-spacing:.18em; color:var(--accent); font-weight:700; margin:0 0 14px}
+  h1{font-size:31px; line-height:1.3; margin:0 0 16px; font-weight:800; letter-spacing:.01em; text-wrap:balance; max-width:20em}
+  .lede{font-size:16px; color:var(--sub); margin:0; max-width:44em}
+  .meta{display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:24px; padding-top:18px; border-top:1px solid var(--line);
+        font-size:12.5px; color:var(--faint); font-variant-numeric:tabular-nums}
+  .meta b{color:var(--ink); font-weight:700}
+  /* sections */
+  h2{font-size:13px; letter-spacing:.14em; color:var(--accent); font-weight:800; margin:52px 0 4px; text-transform:none}
+  h2 + .h2sub{font-size:22px; font-weight:800; margin:0 0 18px; letter-spacing:.01em; color:var(--ink); text-wrap:balance}
+  p{margin:0 0 16px}
+  .quote{border-left:4px solid var(--accent); background:var(--accent-soft); padding:20px 24px;
+         border-radius:0 10px 10px 0; font-size:16.5px; line-height:1.85; color:#2a2350; font-weight:600; margin:8px 0 4px}
+  /* approach cards */
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:20px 0 8px}
+  .card{border:1px solid var(--line); border-radius:12px; padding:18px 18px 20px; background:var(--panel)}
+  .card .k{font-size:11.5px; letter-spacing:.1em; color:var(--faint); font-weight:700; margin:0 0 8px}
+  .card .v{font-size:15px; line-height:1.6; margin:0}
+  .card .v b{color:var(--accent)}
+  /* figure */
+  figure{margin:24px 0 8px}
+  .figframe{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff;
+            box-shadow:0 1px 3px rgba(27,31,46,.05),0 8px 28px rgba(27,31,46,.06)}
+  .figframe img{display:block; width:100%; height:auto}
+  figcaption{font-size:12.5px; color:var(--faint); margin-top:10px; line-height:1.6}
+  /* legend chips */
+  .chips{display:flex; flex-wrap:wrap; gap:8px 14px; margin:14px 0 2px; font-size:13px}
+  .chip{display:inline-flex; align-items:center; gap:7px; color:var(--sub)}
+  .sw{width:12px; height:12px; border-radius:50%; flex:none}
+  /* findings list */
+  .find{list-style:none; padding:0; margin:16px 0 4px; display:grid; gap:11px}
+  .find li{display:flex; gap:12px; align-items:flex-start; font-size:15px}
+  .find .mk{flex:none; width:22px; height:22px; border-radius:50%; background:var(--eco); color:#fff;
+            font-size:13px; font-weight:800; display:flex; align-items:center; justify-content:center; margin-top:2px}
+  .find b{font-weight:700}
+  /* table */
+  .tablewrap{overflow-x:auto; margin:18px 0 6px; border:1px solid var(--line); border-radius:12px}
+  table{border-collapse:collapse; width:100%; font-size:13.5px; min-width:560px}
+  th,td{text-align:left; padding:11px 14px; border-bottom:1px solid var(--line)}
+  thead th{background:var(--panel); font-size:11.5px; letter-spacing:.06em; color:var(--sub); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:none}
+  td.num{text-align:right; font-variant-numeric:tabular-nums; font-weight:700}
+  .tag{display:inline-block; padding:2px 9px; border-radius:100px; font-size:11.5px; font-weight:700}
+  .tag.y{background:#e7f4e9; color:#2f7a3a}
+  .tag.n{background:#f1eef4; color:#8a8397}
+  .tag.b{background:#fff4d6; color:#9a7400}
+  .lyr{font-size:11px; font-weight:700; letter-spacing:.03em}
+  /* decision box */
+  .decisions{border:2px solid var(--accent); border-radius:16px; padding:8px 26px 26px; margin:22px 0 8px; background:linear-gradient(180deg,#fbfaff, #fff)}
+  .decisions .dh{display:flex; align-items:center; gap:10px; margin:20px 0 6px}
+  .decisions .dh .n{flex:none; width:26px; height:26px; border-radius:7px; background:var(--accent); color:#fff;
+                    font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center; font-variant-numeric:tabular-nums}
+  .decisions .dh h3{font-size:16px; margin:0; font-weight:800}
+  .decisions .dbody{margin:0 0 6px 36px; color:var(--sub); font-size:14px}
+  .decisions .dbody .cur{color:var(--ink); font-weight:700}
+  .divide{height:1px; background:var(--line); margin:18px 0 0 36px}
+  /* callout */
+  .callout{border:1px dashed var(--faint); border-radius:12px; padding:16px 20px; background:var(--panel); font-size:14px; color:var(--sub); margin:18px 0}
+  .callout b{color:var(--ink)}
+  a.src{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--accent-soft)}
+  @media(max-width:720px){ .cards{grid-template-columns:1fr} h1{font-size:25px} .brief{padding:0 18px 60px} }
+</style>
+
+<div class="brief">
+
+  <header class="top">
+    <p class="eyebrow">埼玉大学 DEI ／ 研究者ネットワーク可視化</p>
+    <h1>ダイバーシティ科学マップ<br>― 領域の線引きに関する方針レビュー</h1>
+    <p class="lede">「本学には多様性・公正・包摂という社会課題に多様な専門知が存在し、それらを結び付けることで新領域が形成される」というビジョンを、研究者総覧の全434名のデータから可視化しました。本書は、辞書ベースで広く一次抽出したのち、<b>該当候補を1名ずつ精読して精度を高めた最新版</b>です（該当81名・全教員対象・学内限定）。</p>
+    <div class="meta">
+      <span>対象 <b>DEI担当副学長</b></span>
+      <span>データ <b>埼玉大RDB 全434名</b></span>
+      <span>DS該当 <b>81名（19%）</b></span>
+      <span>公開範囲 <b>学内限定</b></span>
+      <span>作成 <b>2026-07-03</b></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>この試作は何か</h2>
+    <div class="h2sub">まず、めざす領域の定義</div>
+    <p class="quote">ダイバーシティ科学とは、人・社会・自然に存在する多様性を尊重するだけでなく、それらの相互作用を通じて生じる課題を分析し、公正で持続可能な社会の実現を目指す学際的研究領域である。</p>
+    <p style="margin-top:18px">この定義を <b>操作可能な分類スキーマ</b> に落とし込み、研究者総覧の業績データ（研究キーワード・分野・論文・科研費）から自動で該当研究者を抽出・可視化しました。単に「多様性」等の語を含むだけでは該当とせず、社会課題としての取り組みを評価します。</p>
+  </section>
+
+  <section>
+    <h2>アプローチ</h2>
+    <div class="h2sub">3層 × 関係軸8種 で研究を評価し、2系統でつなぐ</div>
+    <div class="cards">
+      <div class="card"><p class="k">母集団</p><p class="v">研究者総覧の<b>全434名</b>の業績を取得。氏名・所属欠損ゼロ、論文平均41件・科研費まで構造化。</p></div>
+      <div class="card"><p class="k">分類（3層）</p><p class="v"><b>人／社会／自然</b>の多様性のいずれに該当するかを判定。複数該当＝学際性の指標。</p></div>
+      <div class="card"><p class="k">関係軸（8種）</p><p class="v">人権・包摂・公正・持続可能性・レジリエンス・ウェルビーイング・社会実装・地域連携との関係を<b>0–2で採点</b>。</p></div>
+    </div>
+    <div class="chips">
+      <span class="chip"><span class="sw" style="background:var(--human)"></span>人の多様性</span>
+      <span class="chip"><span class="sw" style="background:var(--social)"></span>社会の多様性</span>
+      <span class="chip"><span class="sw" style="background:var(--eco)"></span>自然の多様性</span>
+      <span class="chip"><span class="sw" style="background:#fff;border:2px solid var(--gold)"></span>三層横断（学際）</span>
+      <span class="chip">── 実結合（共著・科研費）</span>
+      <span class="chip">‑‑‑ 概念結合（関係軸が近い）</span>
+    </div>
+  </section>
+
+  <section class="wide">
+    <h2>検証：スキーマは機能するか</h2>
+    <div class="h2sub">陽性・境界・偽陽性・陰性を混ぜた14名で確かめた</div>
+    <p>全434名にかける前に、判定が信頼できるかを14名で検証しました。結果、スキーマは狙いどおり <b>DEI研究を捕捉し、紛らわしい非該当を除外</b> しています。</p>
+    <figure>
+      <div class="figframe"><img src="__IMG_POC__" alt="PoC 14名のダイバーシティ科学マップ"></div>
+      <figcaption>検証用14名のマップ。中央のクラスタ＝該当10名。周縁に浮く灰色ノード＝非該当（エッジ無し）。オレンジ実線は実際の共同研究。</figcaption>
+    </figure>
+    <ul class="find">
+      <li><span class="mk">✓</span><span>ジェンダー・障害・多文化・移民など <b>DEIテーマの研究者を全員捕捉</b></span></li>
+      <li><span class="mk">✓</span><span><b>学際（三層横断）ほど高評価</b>（越智81・東74）＝「専門知を結び付ける」ビジョンと整合</span></li>
+      <li><span class="mk">✓</span><span><b>偽陽性を除外</b>：機械工学の「生物のアコースティック計測」は語が一致しても非該当と判定</span></li>
+      <li><span class="mk">✓</span><span>純粋な理工（物性・化学・機械）を正しく除外</span></li>
+    </ul>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>研究者</th><th>層</th><th class="num">該当度</th><th>判定</th><th>備考</th></tr></thead>
+        <tbody>
+          <tr><td>越智 貴子</td><td><span class="lyr">人・社会・自然</span></td><td class="num">81</td><td><span class="tag y">該当</span></td><td>移民×防災、三層横断</td></tr>
+          <tr><td>東 智美</td><td><span class="lyr">人・社会・自然</span></td><td class="num">74</td><td><span class="tag y">該当</span></td><td>資源管理×家族農業</td></tr>
+          <tr><td>田代 美江子</td><td><span class="lyr">人・社会</span></td><td class="num">64</td><td><span class="tag y">該当</span></td><td>ジェンダー／包括的性教育</td></tr>
+          <tr><td>荒木 祐二</td><td><span class="lyr">自然</span></td><td class="num">32</td><td><span class="tag b">境界</span></td><td>保全生態のみ・社会正義軸が低い</td></tr>
+          <tr><td>蔭山 健介</td><td><span class="lyr" style="color:var(--faint)">―</span></td><td class="num">4</td><td><span class="tag n">非該当</span></td><td>「生物のAE」＝語一致のみ→除外</td></tr>
+          <tr><td>田所 千治 ほか理工3名</td><td><span class="lyr" style="color:var(--faint)">―</span></td><td class="num">0</td><td><span class="tag n">非該当</span></td><td>機械・物理・化学</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wide">
+    <h2>全体像</h2>
+    <div class="h2sub">全434名のうち81名がダイバーシティ科学に該当</div>
+    <p>辞書ベースで広く一次抽出（178名）したのち、該当候補を1名ずつ精読し、純工学・一般教科教育など「多様性・公正・包摂を扱わない」研究を除いて81名に精査しました。大学全体に散在する専門知が関係軸の近さで緩やかに結ばれ、一部は実際の共同研究で固く繋がっています。</p>
+    <figure>
+      <div class="figframe"><img src="__IMG_FULL__" alt="全434名のダイバーシティ科学マップ（該当81名）"></div>
+      <figcaption>該当81名（社会34・人32・自然15、三層横断18名）。実線＝実結合27本（共著・科研費共同、英語論文のローマ字共著も検出）。既定では共同研究ネットワークのみ表示し、概念結合54本はチェックで重ねられる。環境×多様性教育（荒木ら）・養護（関由起子ら）・性教育（田代ら）などの共同研究クラスタが明瞭。</figcaption>
+    </figure>
+    <ul class="find">
+      <li><span class="mk">＋</span><span><b>荒木・山中・磯田・藤野・葉石</b> … 学部長裁量「多様性と包摂の多面的理解」（生態×特別支援×多文化×教育）</span></li>
+      <li><span class="mk">＋</span><span><b>田代・渡辺・北田</b> … 包括的性教育の共同研究群</span></li>
+      <li><span class="mk">＋</span><span><b>関 由起子</b> 系 … 養護・健康教育のクラスタ</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 style="color:var(--accent)">採用した方針</h2>
+    <div class="h2sub">「領域は広めに取る」で確定</div>
+    <div class="decisions">
+      <div class="dh"><span class="n">1</span><h3>抽出の方針 ― <span style="color:var(--accent)">広く拾って精読</span></h3></div>
+      <p class="dbody">辞書ベースで広く一次抽出（178名）→ <span class="cur">1名ずつ精読</span>し、純工学・一般教科教育など枠外を除いて <span class="cur">81名</span>に精査。取りこぼしより拾い漏れを避ける方針。</p>
+      <div class="divide"></div>
+      <div class="dh"><span class="n">2</span><h3>境界事例 ― <span style="color:var(--accent)">含める</span></h3></div>
+      <p class="dbody">自然層（生物多様性・環境・気候・防災）も対象に含め、保全生態などの周辺も広く採用。</p>
+      <div class="divide"></div>
+      <div class="dh"><span class="n">3</span><h3>評価の重み ― <span style="color:var(--accent)">維持</span></h3></div>
+      <p class="dbody">学際性40% ＋ 社会課題軸60%。学際（三層横断）ほど高評価になる配分を維持。</p>
+      <div class="divide"></div>
+      <div class="dh"><span class="n">4</span><h3>対象範囲 ― <span style="color:var(--accent)">全教員</span></h3></div>
+      <p class="dbody">研究者総覧の全434名を対象。</p>
+      <div class="divide"></div>
+      <div class="dh"><span class="n">5</span><h3>公開範囲 ― <span style="color:var(--accent)">学内限定</span></h3></div>
+      <p class="dbody">当面は非公開（学内限定）で運用する。</p>
+      <div class="divide"></div>
+      <div class="dh"><span class="n">6</span><h3>多様性属性 ― <span style="color:var(--accent)">機械推定しない</span></h3></div>
+      <p class="dbody">性別等は自己申告が無い限り機械推定しない（DEIの趣旨・誤判定回避）。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>限界と次の一手</h2>
+    <div class="h2sub">精読で精度を高めたが、なお確認いただきたい点</div>
+    <div class="callout">
+      <b>現版の位置づけ：</b>該当81名は1名ずつの精読で判定しました。ただし <b>層タグ・関係軸スコアの数値</b> は辞書ベースの値を踏襲しており（ノードの色・大きさに反映）、境界事例の扱いには判断の余地があります。また <b>見落とし（キーワード未記載などで一次抽出に載らなかった該当者）</b> は今後の確認課題です。
+    </div>
+    <p>次は、確定した81名の<b>層・関係軸を精読値で微修正</b>し、正式なマップ（インタラクティブWebアプリ）へ発展させます。名簿・分類のご確認や、含める／外すのご指示をいただければ反映します。</p>
+  </section>
+
+</div>

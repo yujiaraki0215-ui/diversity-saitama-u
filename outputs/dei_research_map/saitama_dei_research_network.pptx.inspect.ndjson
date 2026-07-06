@@ -1,0 +1,136 @@
+{"kind":"deck","id":"pr/n3rd1v","name":"Deck"}
+{"kind":"layout","layoutId":"77540fcc-26e2-4b59-aedc-b040d985fe85","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"983199e3-4bee-45b2-ac8e-f72b6349beaf","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/dvxv8a","slide":1,"title":"埼玉大学ダイバーシティ科学研究ネットワーク","textShapes":11}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":1,"text":"埼玉大学ダイバーシティ科学研究ネットワーク","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク","textChars":21,"textLines":1,"bbox":[42,68,1080,135]}
+{"kind":"textbox","id":"sh/83itgfml","slide":1,"text":"研究者総覧を起点に、全学教員の関連性を探索する暫定マップ","textPreview":"研究者総覧を起点に、全学教員の関連性を探索する暫定マップ","textChars":28,"textLines":1,"bbox":[46,220,980,42]}
+{"kind":"shape","id":"sh/xobm58z2","slide":1,"bbox":[62,358,310,116]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":1,"text":"195","textPreview":"195","textChars":3,"textLines":1,"bbox":[92,375,140,58]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":1,"text":"重複統合後候補者数","textPreview":"重複統合後候補者数","textChars":9,"textLines":1,"bbox":[94,435,235,28]}
+{"kind":"shape","id":"sh/4fu18jqh","slide":1,"bbox":[430,358,310,116]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":1,"text":"28","textPreview":"28","textChars":2,"textLines":1,"bbox":[460,375,140,58]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":1,"text":"検索語数","textPreview":"検索語数","textChars":4,"textLines":1,"bbox":[462,435,235,28]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":1,"bbox":[798,358,310,116]}
+{"kind":"textbox","id":"sh/vixczed8","slide":1,"text":"40","textPreview":"40","textChars":2,"textLines":1,"bbox":[828,375,140,58]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":1,"text":"詳細取得","textPreview":"詳細取得","textChars":4,"textLines":1,"bbox":[830,435,235,28]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":1,"text":"公開・配布前に、各教員への掲載確認と研究テーマ確認が必要。","textPreview":"公開・配布前に、各教員への掲載確認と研究テーマ確認が必要。","textChars":29,"textLines":1,"bbox":[130,560,980,34]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":1,"text":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textChars":25,"textLines":1,"bbox":[42,672,720,22]}
+{"kind":"textbox","id":"sh/val87ed8","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1190,672,50,22]}
+{"kind":"notes","id":"nt/dvxv8a","slide":1,"text":""}
+{"kind":"slide","id":"sl/el68tb","slide":2,"title":"全学候補は6つのDEIテーマで仮分類できる","textShapes":21}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":2,"text":"全学候補は6つのDEIテーマで仮分類できる","textPreview":"全学候補は6つのDEIテーマで仮分類できる","textChars":21,"textLines":1,"bbox":[42,42,1120,68]}
+{"kind":"shape","id":"sh/yxobm58z","slide":2,"bbox":[42,132,1196,1]}
+{"kind":"shape","id":"sh/nih4byhg","slide":2,"bbox":[58,180,340,145]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":2,"text":"DEI基盤・推進","textPreview":"DEI基盤・推進","textChars":8,"textLines":1,"bbox":[80,200,280,32]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":2,"text":"43名","textPreview":"43名","textChars":3,"textLines":1,"bbox":[80,242,100,40]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":2,"text":"ダイバーシティ、男女共同参画、公正、公平","textPreview":"ダイバーシティ、男女共同参画、公正、公平","textChars":20,"textLines":1,"bbox":[176,242,190,60]}
+{"kind":"shape","id":"sh/r65wjudg","slide":2,"bbox":[450,180,340,145]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":2,"text":"ジェンダー・セクシュアリティ","textPreview":"ジェンダー・セクシュアリティ","textChars":14,"textLines":1,"bbox":[472,200,280,32]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":2,"text":"60名","textPreview":"60名","textChars":3,"textLines":1,"bbox":[472,242,100,40]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":2,"text":"ジェンダー、性差、女性、LGBTQ、セクシュアリティ","textPreview":"ジェンダー、性差、女性、LGBTQ、セクシュアリティ","textChars":26,"textLines":1,"bbox":[568,242,190,60]}
+{"kind":"shape","id":"sh/wra5gbq1","slide":2,"bbox":[842,180,340,145]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":2,"text":"障がい・アクセシビリティ","textPreview":"障がい・アクセシビリティ","textChars":12,"textLines":1,"bbox":[864,200,280,32]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":2,"text":"56名","textPreview":"56名","textChars":3,"textLines":1,"bbox":[864,242,100,40]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":2,"text":"障害、障がい、アクセシビリティ、発達障害、ニューロダイバーシティ、ユニバーサルデザイン","textPreview":"障害、障がい、アクセシビリティ、発達障害、ニューロダイバーシティ、ユニバーサルデザイン","textChars":43,"textLines":1,"bbox":[960,242,190,60]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":2,"bbox":[58,370,340,145]}
+{"kind":"textbox","id":"sh/7u54zido","slide":2,"text":"多文化・共生","textPreview":"多文化・共生","textChars":6,"textLines":1,"bbox":[80,390,280,32]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":2,"text":"57名","textPreview":"57名","textChars":3,"textLines":1,"bbox":[80,432,100,40]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":2,"text":"多文化、外国人、外国ルーツ、マイノリティ、共生","textPreview":"多文化、外国人、外国ルーツ、マイノリティ、共生","textChars":23,"textLines":1,"bbox":[176,432,190,60]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":2,"bbox":[450,370,340,145]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":2,"text":"自然・環境の多様性","textPreview":"自然・環境の多様性","textChars":9,"textLines":1,"bbox":[472,390,280,32]}
+{"kind":"textbox","id":"sh/lwval87e","slide":2,"text":"5名","textPreview":"5名","textChars":2,"textLines":1,"bbox":[472,432,100,40]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":2,"text":"生物多様性、ジオダイバーシティ","textPreview":"生物多様性、ジオダイバーシティ","textChars":15,"textLines":1,"bbox":[568,432,190,60]}
+{"kind":"shape","id":"sh/3q5o7qpg","slide":2,"bbox":[842,370,340,145]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":2,"text":"技術・制度・バイアス","textPreview":"技術・制度・バイアス","textChars":10,"textLines":1,"bbox":[864,390,280,32]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":2,"text":"55名","textPreview":"55名","textChars":3,"textLines":1,"bbox":[864,432,100,40]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":2,"text":"AI バイアス、バイアス、包摂、インクルージョン、格差","textPreview":"AI バイアス、バイアス、包摂、インクルージョン、格差","textChars":27,"textLines":1,"bbox":[960,432,190,60]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":2,"text":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textChars":25,"textLines":1,"bbox":[42,672,720,22]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1190,672,50,22]}
+{"kind":"notes","id":"nt/el68tb","slide":2,"text":""}
+{"kind":"slide","id":"sl/ehit1f","slide":3,"title":"組織を越えて候補者が広がる","textShapes":16}
+{"kind":"textbox","id":"sh/vu9knih4","slide":3,"text":"組織を越えて候補者が広がる","textPreview":"組織を越えて候補者が広がる","textChars":13,"textLines":1,"bbox":[42,42,1120,68]}
+{"kind":"shape","id":"sh/kf6dcbul","slide":3,"bbox":[42,132,1196,1]}
+{"kind":"shape","id":"sh/d0z61032","slide":3,"bbox":[80,479,120,56]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":3,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[98,492,85,36]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":3,"text":"ダイバーシティ推進センター","textPreview":"ダイバーシティ推進センター","textChars":13,"textLines":1,"bbox":[60,560,160,48]}
+{"kind":"shape","id":"sh/knih4byh","slide":3,"bbox":[270,342.5,120,192.5]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":3,"text":"45","textPreview":"45","textChars":2,"textLines":1,"bbox":[288,355.5,85,36]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":3,"text":"教育","textPreview":"教育","textChars":2,"textLines":1,"bbox":[250,560,160,48]}
+{"kind":"shape","id":"sh/val87ed8","slide":3,"bbox":[460,300.5,120,234.5]}
+{"kind":"textbox","id":"sh/judg7ads","slide":3,"text":"57","textPreview":"57","textChars":2,"textLines":1,"bbox":[478,313.5,85,36]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":3,"text":"人文社会・経済","textPreview":"人文社会・経済","textChars":7,"textLines":1,"bbox":[440,560,160,48]}
+{"kind":"shape","id":"sh/1032lszq","slide":3,"bbox":[650,458,120,77]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":3,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[668,471,85,36]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":3,"text":"教育機構・支援","textPreview":"教育機構・支援","textChars":7,"textLines":1,"bbox":[630,560,160,48]}
+{"kind":"shape","id":"sh/u18jqh0f","slide":3,"bbox":[840,262,120,273]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":3,"text":"68","textPreview":"68","textChars":2,"textLines":1,"bbox":[858,275,85,36]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":3,"text":"理工","textPreview":"理工","textChars":2,"textLines":1,"bbox":[820,560,160,48]}
+{"kind":"shape","id":"sh/nap4r65w","slide":3,"bbox":[1030,475.5,120,59.5]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":3,"text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1048,488.5,85,36]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":3,"text":"その他","textPreview":"その他","textChars":3,"textLines":1,"bbox":[1010,560,160,48]}
+{"kind":"textbox","id":"sh/val87ed8","slide":3,"text":"理工系はAI・設計・支援技術などの追加語でさらに掘れる可能性がある。","textPreview":"理工系はAI・設計・支援技術などの追加語でさらに掘れる可能性がある。","textChars":34,"textLines":1,"bbox":[120,620,980,34]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":3,"text":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textChars":25,"textLines":1,"bbox":[42,672,720,22]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1190,672,50,22]}
+{"kind":"notes","id":"nt/ehit1f","slide":3,"text":""}
+{"kind":"slide","id":"sl/mk59d7","slide":4,"title":"ネットワークの中心は複数テーマにまたがる教員","textShapes":24}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":4,"text":"ネットワークの中心は複数テーマにまたがる教員","textPreview":"ネットワークの中心は複数テーマにまたがる教員","textChars":22,"textLines":1,"bbox":[42,42,1080,68]}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":4,"bbox":[42,132,1196,1]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":4,"text":"1. 瀬山 紀子","textPreview":"1. 瀬山 紀子","textChars":8,"textLines":1,"bbox":[70,168,240,30]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":4,"text":"11語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"11語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":29,"textLines":1,"bbox":[325,170,300,28]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":4,"text":"2. 渡辺 大輔","textPreview":"2. 渡辺 大輔","textChars":8,"textLines":1,"bbox":[70,256,240,30]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":4,"text":"11語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"11語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":29,"textLines":1,"bbox":[325,258,300,28]}
+{"kind":"textbox","id":"sh/9knih4by","slide":4,"text":"3. 磯田 三津子","textPreview":"3. 磯田 三津子","textChars":9,"textLines":1,"bbox":[70,344,240,30]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":4,"text":"10語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"10語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":29,"textLines":1,"bbox":[325,346,300,28]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":4,"text":"4. 荒木 祐二","textPreview":"4. 荒木 祐二","textChars":8,"textLines":1,"bbox":[70,432,240,30]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":4,"text":"9語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"9語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":28,"textLines":1,"bbox":[325,434,300,28]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":4,"text":"5. 山中 冴子","textPreview":"5. 山中 冴子","textChars":8,"textLines":1,"bbox":[70,520,240,30]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":4,"text":"9語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"9語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":28,"textLines":1,"bbox":[325,522,300,28]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":4,"text":"6. 田代 美江子","textPreview":"6. 田代 美江子","textChars":9,"textLines":1,"bbox":[670,168,240,30]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":4,"text":"9語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"9語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":28,"textLines":1,"bbox":[925,170,300,28]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":4,"text":"7. 宮田 伊知郎","textPreview":"7. 宮田 伊知郎","textChars":9,"textLines":1,"bbox":[670,256,240,30]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":4,"text":"7語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"7語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":28,"textLines":1,"bbox":[925,258,300,28]}
+{"kind":"textbox","id":"sh/sji5snel","slide":4,"text":"8. 市川 裕介","textPreview":"8. 市川 裕介","textChars":8,"textLines":1,"bbox":[670,344,240,30]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":4,"text":"7語 | ジェンダー・セクシュアリティ、障がい・アクセシビリティ","textPreview":"7語 | ジェンダー・セクシュアリティ、障がい・アクセシビリティ","textChars":32,"textLines":1,"bbox":[925,346,300,28]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":4,"text":"9. 北田 佳子","textPreview":"9. 北田 佳子","textChars":8,"textLines":1,"bbox":[670,432,240,30]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":4,"text":"7語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"7語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":28,"textLines":1,"bbox":[925,434,300,28]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":4,"text":"10. 桐谷 正信","textPreview":"10. 桐谷 正信","textChars":9,"textLines":1,"bbox":[670,520,240,30]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":4,"text":"6語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textPreview":"6語 | DEI基盤・推進、ジェンダー・セクシュアリティ","textChars":28,"textLines":1,"bbox":[925,522,300,28]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":4,"text":"上位者は推進・教育支援・ジェンダー・多文化・自然環境を横断する。","textPreview":"上位者は推進・教育支援・ジェンダー・多文化・自然環境を横断する。","textChars":32,"textLines":1,"bbox":[110,610,1020,48]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":4,"text":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textChars":25,"textLines":1,"bbox":[42,672,720,22]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1190,672,50,22]}
+{"kind":"notes","id":"nt/mk59d7","slide":4,"text":""}
+{"kind":"slide","id":"sl/qyllk1","slide":5,"title":"教員間の線は共有キーワードと共有テーマから引く","textShapes":13}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":5,"text":"教員間の線は共有キーワードと共有テーマから引く","textPreview":"教員間の線は共有キーワードと共有テーマから引く","textChars":23,"textLines":1,"bbox":[42,42,1080,68]}
+{"kind":"shape","id":"sh/b6xkf6dc","slide":5,"bbox":[42,132,1196,1]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":5,"bbox":[72,178,315,300]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[98,206,60,48]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":5,"text":"キーワード類似","textPreview":"キーワード類似","textChars":7,"textLines":1,"bbox":[165,215,190,30]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":5,"text":"同じ検索語でヒットした教員同士を接続。","textPreview":"同じ検索語でヒットした教員同士を接続。","textChars":19,"textLines":1,"bbox":[98,292,245,95]}
+{"kind":"shape","id":"sh/idonyd0z","slide":5,"bbox":[482,178,315,300]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":5,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[508,206,60,48]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":5,"text":"テーマ共有","textPreview":"テーマ共有","textChars":5,"textLines":1,"bbox":[575,215,190,30]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":5,"text":"6つのDEIテーマに同時に入る教員同士を接続。","textPreview":"6つのDEIテーマに同時に入る教員同士を接続。","textChars":23,"textLines":1,"bbox":[508,292,245,95]}
+{"kind":"shape","id":"sh/7ed8bat4","slide":5,"bbox":[892,178,315,300]}
+{"kind":"textbox","id":"sh/0z61032l","slide":5,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[918,206,60,48]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":5,"text":"次の精緻化","textPreview":"次の精緻化","textChars":5,"textLines":1,"bbox":[985,215,190,30]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":5,"text":"researchmap、共著、KAKEN、本人確認を追加する。","textPreview":"researchmap、共著、KAKEN、本人確認を追加する。","textChars":31,"textLines":1,"bbox":[918,292,245,95]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":5,"text":"今回の暫定エッジ数：688件（上位40名内）","textPreview":"今回の暫定エッジ数：688件（上位40名内）","textChars":22,"textLines":1,"bbox":[355,560,620,42]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":5,"text":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textChars":25,"textLines":1,"bbox":[42,672,720,22]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1190,672,50,22]}
+{"kind":"notes","id":"nt/qyllk1","slide":5,"text":""}
+{"kind":"slide","id":"sl/x0v3ez","slide":6,"title":"次は候補者確認と企画化に接続する","textShapes":13}
+{"kind":"textbox","id":"sh/ed8bat47","slide":6,"text":"次は候補者確認と企画化に接続する","textPreview":"次は候補者確認と企画化に接続する","textChars":16,"textLines":1,"bbox":[42,42,1080,68]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":6,"bbox":[42,132,1196,1]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[90,175,60,54]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":6,"text":"候補者確認","textPreview":"候補者確認","textChars":5,"textLines":1,"bbox":[172,181,260,34]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":6,"text":"掲載可否、研究テーマ、連携可能性、researchmap URLを本人確認する。","textPreview":"掲載可否、研究テーマ、連携可能性、researchmap URLを本人確認する。","textChars":40,"textLines":1,"bbox":[440,183,670,55]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":6,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[90,310,60,54]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":6,"text":"マップ精緻化","textPreview":"マップ精緻化","textChars":6,"textLines":1,"bbox":[172,316,260,34]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":6,"text":"共著・KAKEN・研究キーワードを加え、関係性の根拠を強くする。","textPreview":"共著・KAKEN・研究キーワードを加え、関係性の根拠を強くする。","textChars":32,"textLines":1,"bbox":[440,318,670,55]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":6,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[90,445,60,54]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":6,"text":"企画化","textPreview":"企画化","textChars":3,"textLines":1,"bbox":[172,451,260,34]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":6,"text":"生物多様性を入口に、自然・社会・教育をつなぐシンポジウム案へ展開する。","textPreview":"生物多様性を入口に、自然・社会・教育をつなぐシンポジウム案へ展開する。","textChars":35,"textLines":1,"bbox":[440,453,670,55]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":6,"text":"年度内の到達点は「完成版」ではなく、全学的な対話を始めるための探索地図。","textPreview":"年度内の到達点は「完成版」ではなく、全学的な対話を始めるための探索地図。","textChars":36,"textLines":1,"bbox":[112,610,1000,42]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":6,"text":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textPreview":"埼玉大学ダイバーシティ科学研究ネットワーク（暫定）","textChars":25,"textLines":1,"bbox":[42,672,720,22]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1190,672,50,22]}
+{"kind":"notes","id":"nt/x0v3ez","slide":6,"text":""}

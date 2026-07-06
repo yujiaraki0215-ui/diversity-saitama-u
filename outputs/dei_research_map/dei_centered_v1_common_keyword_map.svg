@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="100%" height="100%" fill="#f4f4f2"/>
+<rect x="18" y="14" width="1364" height="836" fill="#fffefa" stroke="#d4d4d0"/>
+<text x="52" y="55" font-size="25" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#20242c">埼玉大学 ダイバーシティ科学 共通キーワード共起マップ Ver.1</text>
+<text x="52" y="82" font-size="13" font-family="Arial, Meiryo, sans-serif" fill="#60646f">研究者間ネットワークの根拠になった共通概念を可視化。ノード＝概念、線＝同じ教員群の中で一緒に現れた強さ。</text>
+<g opacity="0.25">
+<path d="M669.2,469.3 Q659.2,471.8 649.3,475.0" fill="none" stroke="#8e63ce" stroke-width="5.55"/>
+<path d="M678.3,448.9 Q663.4,461.5 649.3,475.0" fill="none" stroke="#4f79d8" stroke-width="4.86"/>
+<path d="M649.3,475.0 Q669.9,471.5 690.2,466.6" fill="none" stroke="#2aa876" stroke-width="3.51"/>
+<path d="M678.3,448.9 Q673.4,458.9 669.2,469.3" fill="none" stroke="#4f79d8" stroke-width="3.40"/>
+<path d="M669.2,469.3 Q679.7,468.3 690.2,466.6" fill="none" stroke="#8e63ce" stroke-width="2.79"/>
+<path d="M649.3,475.0 Q653.0,464.2 655.8,453.1" fill="none" stroke="#2aa876" stroke-width="2.75"/>
+<path d="M649.3,475.0 Q661.0,489.3 673.6,502.7" fill="none" stroke="#2aa876" stroke-width="2.67"/>
+<path d="M678.3,448.9 Q683.9,458.0 690.2,466.6" fill="none" stroke="#4f79d8" stroke-width="2.56"/>
+<path d="M649.3,475.0 Q650.2,491.1 652.2,507.0" fill="none" stroke="#2aa876" stroke-width="2.49"/>
+<path d="M669.2,469.3 Q670.8,486.0 673.6,502.7" fill="none" stroke="#8e63ce" stroke-width="2.37"/>
+<path d="M649.3,475.0 Q657.0,481.2 665.2,486.9" fill="none" stroke="#2aa876" stroke-width="2.24"/>
+<path d="M688.8,484.5 Q669.2,479.1 649.3,475.0" fill="none" stroke="#8e63ce" stroke-width="1.99"/>
+<path d="M669.2,469.3 Q662.8,460.9 655.8,453.1" fill="none" stroke="#8e63ce" stroke-width="1.97"/>
+<path d="M669.2,469.3 Q660.0,487.8 652.2,507.0" fill="none" stroke="#8e63ce" stroke-width="1.92"/>
+<path d="M669.2,469.3 Q666.9,478.0 665.2,486.9" fill="none" stroke="#8e63ce" stroke-width="1.89"/>
+<path d="M669.2,469.3 Q678.7,477.2 688.8,484.5" fill="none" stroke="#8e63ce" stroke-width="1.78"/>
+<path d="M636.1,498.4 Q643.1,487.0 649.3,475.0" fill="none" stroke="#2aa876" stroke-width="1.77"/>
+<path d="M678.3,448.9 Q667.0,450.6 655.8,453.1" fill="none" stroke="#4f79d8" stroke-width="1.69"/>
+<path d="M636.3,462.5 Q642.6,469.0 649.3,475.0" fill="none" stroke="#d84f57" stroke-width="1.69"/>
+<path d="M718.7,473.3 Q699.0,460.4 678.3,448.9" fill="none" stroke="#d9a32f" stroke-width="1.64"/>
+<path d="M673.6,502.7 Q682.5,484.9 690.2,466.6" fill="none" stroke="#8e63ce" stroke-width="1.60"/>
+<path d="M665.2,486.9 Q669.1,494.9 673.6,502.7" fill="none" stroke="#8e63ce" stroke-width="1.56"/>
+<path d="M678.3,448.9 Q664.2,477.5 652.2,507.0" fill="none" stroke="#4f79d8" stroke-width="1.51"/>
+<path d="M718.7,473.3 Q684.0,472.9 649.3,475.0" fill="none" stroke="#d9a32f" stroke-width="1.50"/>
+<path d="M636.3,462.5 Q652.6,466.5 669.2,469.3" fill="none" stroke="#d84f57" stroke-width="1.47"/>
+<path d="M688.8,484.5 Q680.9,493.3 673.6,502.7" fill="none" stroke="#8e63ce" stroke-width="1.45"/>
+<path d="M649.3,475.0 Q671.6,491.6 695.1,506.5" fill="none" stroke="#2aa876" stroke-width="1.40"/>
+<path d="M678.3,448.9 Q675.0,475.7 673.6,502.7" fill="none" stroke="#4f79d8" stroke-width="1.38"/>
+<path d="M669.2,469.3 Q652.1,483.2 636.1,498.4" fill="none" stroke="#8e63ce" stroke-width="1.37"/>
+<path d="M690.2,466.6 Q670.5,486.1 652.2,507.0" fill="none" stroke="#8e63ce" stroke-width="1.36"/>
+<path d="M655.8,453.1 Q672.8,460.5 690.2,466.6" fill="none" stroke="#d84f57" stroke-width="1.36"/>
+<path d="M678.3,448.9 Q671.1,467.7 665.2,486.9" fill="none" stroke="#4f79d8" stroke-width="1.35"/>
+<path d="M665.2,486.9 Q678.0,477.2 690.2,466.6" fill="none" stroke="#8e63ce" stroke-width="1.33"/>
+<path d="M678.3,448.9 Q656.3,472.9 636.1,498.4" fill="none" stroke="#4f79d8" stroke-width="1.31"/>
+<path d="M718.7,473.3 Q694.0,470.4 669.2,469.3" fill="none" stroke="#d9a32f" stroke-width="1.27"/>
+<path d="M649.3,475.0 Q682.3,419.6 711.2,361.9" fill="none" stroke="#2aa876" stroke-width="1.22"/>
+<path d="M718.7,473.3 Q704.6,469.5 690.2,466.6" fill="none" stroke="#d9a32f" stroke-width="1.21"/>
+<path d="M649.3,475.0 Q659.6,450.5 668.1,425.4" fill="none" stroke="#2aa876" stroke-width="1.21"/>
+<path d="M678.3,448.9 Q682.9,466.9 688.8,484.5" fill="none" stroke="#4f79d8" stroke-width="1.20"/>
+<path d="M665.2,486.9 Q658.3,496.7 652.2,507.0" fill="none" stroke="#8e63ce" stroke-width="1.20"/>
+<path d="M688.8,484.5 Q677.0,485.3 665.2,486.9" fill="none" stroke="#8e63ce" stroke-width="1.19"/>
+<path d="M673.6,502.7 Q662.8,504.5 652.2,507.0" fill="none" stroke="#8e63ce" stroke-width="1.19"/>
+<path d="M637.1,554.5 Q644.6,515.0 649.3,475.0" fill="none" stroke="#70ad47" stroke-width="1.16"/>
+<path d="M669.2,469.3 Q681.5,488.4 695.1,506.5" fill="none" stroke="#8e63ce" stroke-width="1.16"/>
+<path d="M688.8,484.5 Q689.8,475.6 690.2,466.6" fill="none" stroke="#8e63ce" stroke-width="1.16"/>
+<path d="M649.3,475.0 Q652.4,503.8 657.4,532.3" fill="none" stroke="#2aa876" stroke-width="1.16"/>
+<path d="M665.2,486.9 Q661.1,469.8 655.8,453.1" fill="none" stroke="#8e63ce" stroke-width="1.16"/>
+<path d="M695.1,506.5 Q684.4,504.2 673.6,502.7" fill="none" stroke="#8e63ce" stroke-width="1.16"/>
+<path d="M623.4,479.4 Q636.4,477.7 649.3,475.0" fill="none" stroke="#d84f57" stroke-width="1.11"/>
+<path d="M655.8,453.1 Q663.8,478.2 673.6,502.7" fill="none" stroke="#d84f57" stroke-width="1.07"/>
+<path d="M678.3,448.9 Q657.0,455.0 636.3,462.5" fill="none" stroke="#4f79d8" stroke-width="1.07"/>
+<path d="M636.3,462.5 Q662.1,474.5 688.8,484.5" fill="none" stroke="#d84f57" stroke-width="1.04"/>
+<path d="M636.3,462.5 Q654.2,483.3 673.6,502.7" fill="none" stroke="#d84f57" stroke-width="1.04"/>
+<path d="M678.3,448.9 Q696.3,406.0 711.2,361.9" fill="none" stroke="#4f79d8" stroke-width="1.02"/>
+<path d="M688.8,484.5 Q670.1,495.1 652.2,507.0" fill="none" stroke="#8e63ce" stroke-width="1.01"/>
+<path d="M636.1,498.4 Q663.7,483.5 690.2,466.6" fill="none" stroke="#2aa876" stroke-width="1.01"/>
+<path d="M655.8,453.1 Q662.5,439.5 668.1,425.4" fill="none" stroke="#d84f57" stroke-width="1.00"/>
+<path d="M655.8,453.1 Q653.0,480.0 652.2,507.0" fill="none" stroke="#d84f57" stroke-width="0.98"/>
+<path d="M636.1,498.4 Q650.8,493.2 665.2,486.9" fill="none" stroke="#2aa876" stroke-width="0.94"/>
+<path d="M636.3,462.5 Q663.1,465.5 690.2,466.6" fill="none" stroke="#d84f57" stroke-width="0.94"/>
+<path d="M695.1,506.5 Q676.4,479.1 655.8,453.1" fill="none" stroke="#8e63ce" stroke-width="0.92"/>
+<path d="M636.1,498.4 Q654.7,501.2 673.6,502.7" fill="none" stroke="#2aa876" stroke-width="0.92"/>
+<path d="M669.2,469.3 Q646.1,473.5 623.4,479.4" fill="none" stroke="#8e63ce" stroke-width="0.92"/>
+<path d="M678.3,448.9 Q650.3,463.2 623.4,479.4" fill="none" stroke="#4f79d8" stroke-width="0.91"/>
+<path d="M669.2,469.3 Q662.2,500.6 657.4,532.3" fill="none" stroke="#8e63ce" stroke-width="0.91"/>
+<path d="M637.1,554.5 Q654.7,512.5 669.2,469.3" fill="none" stroke="#70ad47" stroke-width="0.90"/>
+<path d="M637.1,554.5 Q665.2,511.5 690.2,466.6" fill="none" stroke="#70ad47" stroke-width="0.90"/>
+<path d="M657.4,532.3 Q666.0,517.8 673.6,502.7" fill="none" stroke="#70ad47" stroke-width="0.90"/>
+<path d="M636.3,462.5 Q650.3,475.2 665.2,486.9" fill="none" stroke="#d84f57" stroke-width="0.90"/>
+<path d="M580.1,493.3 Q615.0,485.4 649.3,475.0" fill="none" stroke="#2aa876" stroke-width="0.89"/>
+<path d="M695.1,506.5 Q693.4,486.5 690.2,466.6" fill="none" stroke="#8e63ce" stroke-width="0.89"/>
+<path d="M678.3,448.9 Q685.7,478.0 695.1,506.5" fill="none" stroke="#4f79d8" stroke-width="0.89"/>
+<path d="M657.4,532.3 Q675.0,500.0 690.2,466.6" fill="none" stroke="#70ad47" stroke-width="0.88"/>
+<path d="M665.2,486.9 Q660.5,509.4 657.4,532.3" fill="none" stroke="#8e63ce" stroke-width="0.87"/>
+<path d="M665.2,486.9 Q679.8,497.2 695.1,506.5" fill="none" stroke="#8e63ce" stroke-width="0.87"/>
+<path d="M688.8,484.5 Q672.9,468.2 655.8,453.1" fill="none" stroke="#8e63ce" stroke-width="0.86"/>
+<path d="M669.2,469.3 Q669.4,447.3 668.1,425.4" fill="none" stroke="#8e63ce" stroke-width="0.86"/>
+<path d="M688.8,484.5 Q691.6,495.6 695.1,506.5" fill="none" stroke="#8e63ce" stroke-width="0.86"/>
+<path d="M649.3,475.0 Q636.1,459.9 621.8,445.7" fill="none" stroke="#2aa876" stroke-width="0.86"/>
+<path d="M678.3,448.9 Q673.6,437.0 668.1,425.4" fill="none" stroke="#4f79d8" stroke-width="0.86"/>
+<path d="M637.1,554.5 Q645.5,531.1 652.2,507.0" fill="none" stroke="#70ad47" stroke-width="0.84"/>
+<path d="M636.1,498.4 Q646.7,476.1 655.8,453.1" fill="none" stroke="#2aa876" stroke-width="0.84"/>
+<path d="M718.7,473.3 Q695.6,487.2 673.6,502.7" fill="none" stroke="#d9a32f" stroke-width="0.84"/>
+<path d="M636.1,498.4 Q644.0,503.0 652.2,507.0" fill="none" stroke="#2aa876" stroke-width="0.83"/>
+<path d="M633.1,412.5 Q640.1,444.1 649.3,475.0" fill="none" stroke="#d84f57" stroke-width="0.83"/>
+<path d="M636.3,462.5 Q664.9,485.6 695.1,506.5" fill="none" stroke="#d84f57" stroke-width="0.82"/>
+<path d="M669.2,469.3 Q645.9,456.6 621.8,445.7" fill="none" stroke="#8e63ce" stroke-width="0.82"/>
+<path d="M657.4,532.3 Q655.3,519.6 652.2,507.0" fill="none" stroke="#70ad47" stroke-width="0.82"/>
+<path d="M649.3,475.0 Q675.1,453.2 699.3,429.6" fill="none" stroke="#2aa876" stroke-width="0.81"/>
+<path d="M678.3,448.9 Q628.4,469.3 580.1,493.3" fill="none" stroke="#4f79d8" stroke-width="0.80"/>
+<path d="M669.2,469.3 Q692.1,416.3 711.2,361.9" fill="none" stroke="#8e63ce" stroke-width="0.79"/>
+<path d="M688.8,484.5 Q662.2,490.5 636.1,498.4" fill="none" stroke="#8e63ce" stroke-width="0.79"/>
+<path d="M695.1,506.5 Q673.6,506.0 652.2,507.0" fill="none" stroke="#8e63ce" stroke-width="0.78"/>
+<path d="M649.3,475.0 Q695.0,438.2 738.0,398.2" fill="none" stroke="#2aa876" stroke-width="0.78"/>
+<path d="M636.3,462.5 Q643.4,485.1 652.2,507.0" fill="none" stroke="#d84f57" stroke-width="0.76"/>
+<path d="M678.3,448.9 Q655.8,501.0 637.1,554.5" fill="none" stroke="#4f79d8" stroke-width="0.76"/>
+<path d="M678.3,448.9 Q666.4,490.2 657.4,532.3" fill="none" stroke="#4f79d8" stroke-width="0.76"/>
+<path d="M633.1,412.5 Q650.1,441.5 669.2,469.3" fill="none" stroke="#d84f57" stroke-width="0.75"/>
+<path d="M678.4,390.1 Q662.3,432.1 649.3,475.0" fill="none" stroke="#4f79d8" stroke-width="0.74"/>
+<path d="M678.3,448.9 Q719.4,456.9 761.0,461.8" fill="none" stroke="#4f79d8" stroke-width="0.73"/>
+<path d="M623.4,479.4 Q657.0,474.2 690.2,466.6" fill="none" stroke="#d84f57" stroke-width="0.72"/>
+<path d="M623.4,479.4 Q640.1,466.8 655.8,453.1" fill="none" stroke="#d84f57" stroke-width="0.72"/>
+<path d="M649.3,475.0 Q705.4,470.4 761.0,461.8" fill="none" stroke="#2aa876" stroke-width="0.72"/>
+<path d="M718.7,473.3 Q703.6,478.4 688.8,484.5" fill="none" stroke="#d9a32f" stroke-width="0.71"/>
+<path d="M718.7,473.3 Q687.6,462.1 655.8,453.1" fill="none" stroke="#d9a32f" stroke-width="0.70"/>
+<path d="M678.3,448.9 Q709.1,424.6 738.0,398.2" fill="none" stroke="#4f79d8" stroke-width="0.70"/>
+<path d="M636.3,462.5 Q646.2,458.2 655.8,453.1" fill="none" stroke="#d84f57" stroke-width="0.69"/>
+<path d="M636.3,462.5 Q635.5,480.5 636.1,498.4" fill="none" stroke="#d84f57" stroke-width="0.69"/>
+<path d="M718.7,473.3 Q691.7,479.2 665.2,486.9" fill="none" stroke="#d9a32f" stroke-width="0.68"/>
+<path d="M699.3,429.6 Q677.1,440.6 655.8,453.1" fill="none" stroke="#4f79d8" stroke-width="0.67"/>
+<path d="M711.2,361.9 Q698.8,413.9 690.2,466.6" fill="none" stroke="#4f79d8" stroke-width="0.67"/>
+<path d="M649.3,475.0 Q635.2,544.7 626.1,615.3" fill="none" stroke="#2aa876" stroke-width="0.67"/>
+<path d="M633.1,412.5 Q651.7,458.3 673.6,502.7" fill="none" stroke="#d84f57" stroke-width="0.67"/>
+<path d="M580.1,493.3 Q625.1,482.9 669.2,469.3" fill="none" stroke="#2aa876" stroke-width="0.67"/>
+<path d="M621.8,445.7 Q635.9,476.9 652.2,507.0" fill="none" stroke="#d84f57" stroke-width="0.67"/>
+<path d="M623.4,479.4 Q644.1,483.9 665.2,486.9" fill="none" stroke="#d84f57" stroke-width="0.66"/>
+<path d="M669.2,469.3 Q685.0,450.0 699.3,429.6" fill="none" stroke="#8e63ce" stroke-width="0.66"/>
+<path d="M718.7,473.3 Q684.9,489.0 652.2,507.0" fill="none" stroke="#d9a32f" stroke-width="0.66"/>
+<path d="M636.3,462.5 Q629.5,470.7 623.4,479.4" fill="none" stroke="#d84f57" stroke-width="0.66"/>
+<path d="M690.2,466.6 Q679.9,445.6 668.1,425.4" fill="none" stroke="#8e63ce" stroke-width="0.66"/>
+<path d="M718.7,473.3 Q740.1,468.4 761.0,461.8" fill="none" stroke="#d9a32f" stroke-width="0.65"/>
+<path d="M669.2,469.3 Q704.9,435.0 738.0,398.2" fill="none" stroke="#8e63ce" stroke-width="0.65"/>
+<path d="M586.7,433.5 Q617.3,455.4 649.3,475.0" fill="none" stroke="#d84f57" stroke-width="0.65"/>
+<path d="M718.7,473.3 Q770.5,459.7 821.2,442.3" fill="none" stroke="#d9a32f" stroke-width="0.64"/>
+<path d="M623.4,479.4 Q648.1,491.9 673.6,502.7" fill="none" stroke="#d84f57" stroke-width="0.64"/>
+<path d="M665.2,486.9 Q644.2,465.5 621.8,445.7" fill="none" stroke="#8e63ce" stroke-width="0.64"/>
+<path d="M678.4,390.1 Q677.3,419.5 678.3,448.9" fill="none" stroke="#4f79d8" stroke-width="0.63"/>
+<path d="M633.1,412.5 Q660.7,440.6 690.2,466.6" fill="none" stroke="#d84f57" stroke-width="0.63"/>
+<path d="M688.8,484.5 Q695.1,457.2 699.3,429.6" fill="none" stroke="#8e63ce" stroke-width="0.63"/>
+<path d="M678.3,448.9 Q650.1,446.3 621.8,445.7" fill="none" stroke="#4f79d8" stroke-width="0.63"/>
+<path d="M678.3,448.9 Q749.9,448.2 821.2,442.3" fill="none" stroke="#4f79d8" stroke-width="0.63"/>
+<path d="M636.1,498.4 Q630.1,488.7 623.4,479.4" fill="none" stroke="#2aa876" stroke-width="0.63"/>
+<path d="M688.8,484.5 Q679.5,454.6 668.1,425.4" fill="none" stroke="#8e63ce" stroke-width="0.62"/>
+<path d="M621.8,445.7 Q646.7,475.1 673.6,502.7" fill="none" stroke="#d84f57" stroke-width="0.62"/>
+<path d="M548.0,392.1 Q608.8,449.6 673.6,502.7" fill="none" stroke="#d84f57" stroke-width="0.62"/>
+<path d="M636.3,462.5 Q629.3,453.9 621.8,445.7" fill="none" stroke="#d84f57" stroke-width="0.61"/>
+<path d="M678.3,448.9 Q689.2,439.6 699.3,429.6" fill="none" stroke="#4f79d8" stroke-width="0.61"/>
+<path d="M665.2,486.9 Q667.7,456.2 668.1,425.4" fill="none" stroke="#8e63ce" stroke-width="0.61"/>
+<path d="M649.3,475.0 Q608.2,567.2 573.8,662.1" fill="none" stroke="#2aa876" stroke-width="0.61"/>
+<path d="M718.7,473.3 Q676.9,484.4 636.1,498.4" fill="none" stroke="#d9a32f" stroke-width="0.61"/>
+<path d="M688.8,484.5 Q656.2,480.8 623.4,479.4" fill="none" stroke="#8e63ce" stroke-width="0.61"/>
+<path d="M649.3,475.0 Q735.9,461.8 821.2,442.3" fill="none" stroke="#2aa876" stroke-width="0.61"/>
+<path d="M678.3,448.9 Q632.8,439.6 586.7,433.5" fill="none" stroke="#4f79d8" stroke-width="0.60"/>
+<path d="M548.0,392.1 Q597.2,435.4 649.3,475.0" fill="none" stroke="#d84f57" stroke-width="0.60"/>
+<path d="M636.1,498.4 Q646.1,515.7 657.4,532.3" fill="none" stroke="#2aa876" stroke-width="0.60"/>
+<path d="M678.4,390.1 Q672.6,407.6 668.1,425.4" fill="none" stroke="#4f79d8" stroke-width="0.59"/>
+<path d="M678.4,390.1 Q672.4,429.5 669.2,469.3" fill="none" stroke="#4f79d8" stroke-width="0.59"/>
+<path d="M669.2,469.3 Q645.0,541.5 626.1,615.3" fill="none" stroke="#8e63ce" stroke-width="0.59"/>
+<path d="M738.0,398.2 Q712.8,431.5 690.2,466.6" fill="none" stroke="#4f79d8" stroke-width="0.59"/>
+<path d="M669.2,469.3 Q715.2,467.2 761.0,461.8" fill="none" stroke="#8e63ce" stroke-width="0.59"/>
+<path d="M636.1,498.4 Q665.4,503.5 695.1,506.5" fill="none" stroke="#2aa876" stroke-width="0.59"/>
+<path d="M637.1,554.5 Q647.7,543.8 657.4,532.3" fill="none" stroke="#70ad47" stroke-width="0.58"/>
+<path d="M586.7,433.5 Q627.3,452.9 669.2,469.3" fill="none" stroke="#d84f57" stroke-width="0.58"/>
+<path d="M623.4,479.4 Q658.8,494.3 695.1,506.5" fill="none" stroke="#d84f57" stroke-width="0.57"/>
+<path d="M761.0,461.8 Q725.5,462.9 690.2,466.6" fill="none" stroke="#d9a32f" stroke-width="0.57"/>
+<path d="M621.8,445.7 Q655.6,457.4 690.2,466.6" fill="none" stroke="#d84f57" stroke-width="0.57"/>
+<path d="M695.1,506.5 Q683.1,465.5 668.1,425.4" fill="none" stroke="#8e63ce" stroke-width="0.57"/>
+<path d="M657.4,532.3 Q658.1,492.7 655.8,453.1" fill="none" stroke="#70ad47" stroke-width="0.56"/>
+<path d="M636.3,462.5 Q612.0,447.1 586.7,433.5" fill="none" stroke="#d84f57" stroke-width="0.56"/>
+<path d="M586.7,433.5 Q620.9,444.5 655.8,453.1" fill="none" stroke="#d84f57" stroke-width="0.56"/>
+<path d="M718.7,473.3 Q677.7,466.5 636.3,462.5" fill="none" stroke="#d9a32f" stroke-width="0.56"/>
+<path d="M580.1,493.3 Q618.7,474.5 655.8,453.1" fill="none" stroke="#2aa876" stroke-width="0.56"/>
+<path d="M688.8,484.5 Q656.0,463.9 621.8,445.7" fill="none" stroke="#8e63ce" stroke-width="0.56"/>
+<path d="M633.1,412.5 Q647.8,450.3 665.2,486.9" fill="none" stroke="#d84f57" stroke-width="0.56"/>
+<path d="M623.4,479.4 Q637.3,493.7 652.2,507.0" fill="none" stroke="#d84f57" stroke-width="0.56"/>
+<path d="M669.2,469.3 Q618.1,564.0 573.8,662.1" fill="none" stroke="#8e63ce" stroke-width="0.56"/>
+<path d="M699.3,429.6 Q683.8,426.9 668.1,425.4" fill="none" stroke="#4f79d8" stroke-width="0.56"/>
+<path d="M678.4,390.1 Q682.9,428.6 690.2,466.6" fill="none" stroke="#4f79d8" stroke-width="0.55"/>
+<path d="M580.1,493.3 Q622.7,491.6 665.2,486.9" fill="none" stroke="#2aa876" stroke-width="0.55"/>
+<path d="M636.3,462.5 Q607.6,476.9 580.1,493.3" fill="none" stroke="#d84f57" stroke-width="0.55"/>
+<path d="M678.4,390.1 Q666.0,421.2 655.8,453.1" fill="none" stroke="#4f79d8" stroke-width="0.55"/>
+<path d="M633.1,412.5 Q659.7,449.5 688.8,484.5" fill="none" stroke="#d84f57" stroke-width="0.55"/>
+<path d="M586.7,433.5 Q604.2,457.1 623.4,479.4" fill="none" stroke="#d84f57" stroke-width="0.55"/>
+<path d="M626.1,615.3 Q660.8,542.1 690.2,466.6" fill="none" stroke="#70ad47" stroke-width="0.55"/>
+<path d="M636.3,462.5 Q668.4,447.2 699.3,429.6" fill="none" stroke="#d84f57" stroke-width="0.55"/>
+<path d="M633.1,412.5 Q655.0,431.5 678.3,448.9" fill="none" stroke="#d84f57" stroke-width="0.55"/>
+<path d="M669.2,469.3 Q610.0,428.5 548.0,392.1" fill="none" stroke="#8e63ce" stroke-width="0.55"/>
+<path d="M473.4,319.3 Q558.6,400.3 649.3,475.0" fill="none" stroke="#d84f57" stroke-width="0.55"/>
+<path d="M699.3,429.6 Q694.1,447.9 690.2,466.6" fill="none" stroke="#4f79d8" stroke-width="0.55"/>
+<path d="M699.3,429.6 Q681.2,457.6 665.2,486.9" fill="none" stroke="#4f79d8" stroke-width="0.54"/>
+<path d="M695.1,506.5 Q659.5,474.8 621.8,445.7" fill="none" stroke="#8e63ce" stroke-width="0.54"/>
+<path d="M580.1,493.3 Q625.3,460.9 668.1,425.4" fill="none" stroke="#2aa876" stroke-width="0.54"/>
+<path d="M636.1,498.4 Q653.4,462.5 668.1,425.4" fill="none" stroke="#2aa876" stroke-width="0.54"/>
+<path d="M573.8,662.1 Q615.8,586.0 652.2,507.0" fill="none" stroke="#70ad47" stroke-width="0.54"/>
+<path d="M1055.6,350.5 Q850.2,405.5 649.3,475.0" fill="none" stroke="#d9a32f" stroke-width="0.53"/>
+<path d="M580.1,493.3 Q608.0,496.9 636.1,498.4" fill="none" stroke="#2aa876" stroke-width="0.53"/>
+<path d="M637.1,554.5 Q648.3,504.1 655.8,453.1" fill="none" stroke="#70ad47" stroke-width="0.53"/>
+<path d="M678.3,448.9 Q578.2,380.4 473.4,319.3" fill="none" stroke="#4f79d8" stroke-width="0.53"/>
+<path d="M633.1,412.5 Q643.7,433.2 655.8,453.1" fill="none" stroke="#d84f57" stroke-width="0.53"/>
+<path d="M678.3,448.9 Q649.2,531.2 626.1,615.3" fill="none" stroke="#4f79d8" stroke-width="0.53"/>
+<path d="M636.1,498.4 Q668.9,465.2 699.3,429.6" fill="none" stroke="#2aa876" stroke-width="0.53"/>
+<path d="M699.3,429.6 Q674.4,467.5 652.2,507.0" fill="none" stroke="#4f79d8" stroke-width="0.53"/>
+<path d="M673.6,502.7 Q672.2,463.9 668.1,425.4" fill="none" stroke="#8e63ce" stroke-width="0.53"/>
+<path d="M580.1,493.3 Q635.6,481.9 690.2,466.6" fill="none" stroke="#2aa876" stroke-width="0.53"/>
+<path d="M637.1,554.5 Q652.3,521.2 665.2,486.9" fill="none" stroke="#70ad47" stroke-width="0.53"/>
+<path d="M655.8,453.1 Q685.1,408.5 711.2,361.9" fill="none" stroke="#d84f57" stroke-width="0.52"/>
+<path d="M573.8,662.1 Q635.5,566.5 690.2,466.6" fill="none" stroke="#70ad47" stroke-width="0.52"/>
+<path d="M623.4,479.4 Q662.3,455.9 699.3,429.6" fill="none" stroke="#d84f57" stroke-width="0.52"/>
+<path d="M695.1,506.5 Q675.8,518.7 657.4,532.3" fill="none" stroke="#8e63ce" stroke-width="0.52"/>
+<path d="M626.1,615.3 Q599.1,637.8 573.8,662.1" fill="none" stroke="#70ad47" stroke-width="0.52"/>
+<path d="M623.4,479.4 Q646.7,453.2 668.1,425.4" fill="none" stroke="#d84f57" stroke-width="0.52"/>
+<path d="M669.2,469.3 Q745.7,458.5 821.2,442.3" fill="none" stroke="#8e63ce" stroke-width="0.52"/>
+<path d="M580.1,493.3 Q602.0,487.1 623.4,479.4" fill="none" stroke="#2aa876" stroke-width="0.51"/>
+<path d="M669.2,469.3 Q574.0,390.7 473.4,319.3" fill="none" stroke="#8e63ce" stroke-width="0.51"/>
+<path d="M678.3,448.9 Q868.7,406.5 1055.6,350.5" fill="none" stroke="#4f79d8" stroke-width="0.51"/>
+<path d="M626.1,615.3 Q673.2,490.1 711.2,361.9" fill="none" stroke="#70ad47" stroke-width="0.51"/>
+<path d="M514.5,803.0 Q587.8,641.4 649.3,475.0" fill="none" stroke="#70ad47" stroke-width="0.51"/>
+<path d="M637.1,554.5 Q637.6,526.5 636.1,498.4" fill="none" stroke="#70ad47" stroke-width="0.51"/>
+<path d="M761.0,461.8 Q708.5,455.6 655.8,453.1" fill="none" stroke="#d9a32f" stroke-width="0.50"/>
+<path d="M637.1,554.5 Q656.2,529.3 673.6,502.7" fill="none" stroke="#70ad47" stroke-width="0.50"/>
+<path d="M688.8,484.5 Q714.9,442.2 738.0,398.2" fill="none" stroke="#8e63ce" stroke-width="0.50"/>
+<path d="M580.1,493.3 Q615.9,501.5 652.2,507.0" fill="none" stroke="#2aa876" stroke-width="0.50"/>
+<path d="M718.7,473.3 Q676.4,512.5 637.1,554.5" fill="none" stroke="#d9a32f" stroke-width="0.50"/>
+<path d="M514.5,803.0 Q546.7,733.6 573.8,662.1" fill="none" stroke="#70ad47" stroke-width="0.50"/>
+<path d="M633.1,412.5 Q633.0,455.5 636.1,498.4" fill="none" stroke="#d84f57" stroke-width="0.50"/>
+<path d="M633.1,412.5 Q662.4,460.6 695.1,506.5" fill="none" stroke="#d84f57" stroke-width="0.50"/>
+<path d="M699.3,429.6 Q695.8,468.0 695.1,506.5" fill="none" stroke="#4f79d8" stroke-width="0.49"/>
+<path d="M586.7,433.5 Q625.0,461.6 665.2,486.9" fill="none" stroke="#d84f57" stroke-width="0.49"/>
+<path d="M633.1,412.5 Q640.9,460.1 652.2,507.0" fill="none" stroke="#d84f57" stroke-width="0.49"/>
+<path d="M626.1,615.3 Q643.3,574.3 657.4,532.3" fill="none" stroke="#70ad47" stroke-width="0.49"/>
+<path d="M652.2,507.0 Q661.6,466.5 668.1,425.4" fill="none" stroke="#2aa876" stroke-width="0.49"/>
+<path d="M626.1,615.3 Q641.1,561.6 652.2,507.0" fill="none" stroke="#70ad47" stroke-width="0.49"/>
+<path d="M623.4,479.4 Q639.5,506.5 657.4,532.3" fill="none" stroke="#d84f57" stroke-width="0.49"/>
+<path d="M636.1,498.4 Q629.9,471.8 621.8,445.7" fill="none" stroke="#2aa876" stroke-width="0.48"/>
+<path d="M688.8,484.5 Q672.3,507.8 657.4,532.3" fill="none" stroke="#8e63ce" stroke-width="0.48"/>
+<path d="M586.7,433.5 Q636.9,460.9 688.8,484.5" fill="none" stroke="#d84f57" stroke-width="0.48"/>
+<path d="M718.7,473.3 Q729.7,436.1 738.0,398.2" fill="none" stroke="#d9a32f" stroke-width="0.48"/>
+<path d="M586.7,433.5 Q643.1,433.6 699.3,429.6" fill="none" stroke="#d84f57" stroke-width="0.48"/>
+<path d="M699.3,429.6 Q685.1,465.7 673.6,502.7" fill="none" stroke="#4f79d8" stroke-width="0.48"/>
+<path d="M655.8,453.1 Q638.9,448.8 621.8,445.7" fill="none" stroke="#d84f57" stroke-width="0.48"/>
+<path d="M580.1,493.3 Q626.7,499.7 673.6,502.7" fill="none" stroke="#2aa876" stroke-width="0.47"/>
+<path d="M669.2,469.3 Q585.8,633.3 514.5,803.0" fill="none" stroke="#8e63ce" stroke-width="0.47"/>
+<path d="M636.1,498.4 Q629.0,556.7 626.1,615.3" fill="none" stroke="#2aa876" stroke-width="0.47"/>
+<path d="M580.1,493.3 Q637.4,502.0 695.1,506.5" fill="none" stroke="#2aa876" stroke-width="0.47"/>
+<path d="M718.7,473.3 Q687.0,501.7 657.4,532.3" fill="none" stroke="#d9a32f" stroke-width="0.47"/>
+<path d="M665.2,486.9 Q643.3,550.4 626.1,615.3" fill="none" stroke="#8e63ce" stroke-width="0.47"/>
+<path d="M657.4,532.3 Q641.2,488.3 621.8,445.7" fill="none" stroke="#70ad47" stroke-width="0.47"/>
+<path d="M718.7,473.3 Q889.4,418.0 1055.6,350.5" fill="none" stroke="#d9a32f" stroke-width="0.47"/>
+<path d="M586.7,433.5 Q610.2,466.9 636.1,498.4" fill="none" stroke="#d84f57" stroke-width="0.47"/>
+<path d="M657.4,532.3 Q613.3,595.7 573.8,662.1" fill="none" stroke="#70ad47" stroke-width="0.47"/>
+</g>
+<circle cx="1057.4" cy="425.4" r="8.0" fill="#d9a32f" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.7"/>
+<circle cx="1055.6" cy="350.5" r="9.7" fill="#d9a32f" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="473.4" cy="319.3" r="9.8" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.7"/>
+<circle cx="514.5" cy="803.0" r="10.0" fill="#70ad47" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.0"/>
+<circle cx="548.0" cy="392.1" r="10.6" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="3.4"/>
+<circle cx="586.7" cy="433.5" r="11.0" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="3.4"/>
+<circle cx="821.2" cy="442.3" r="11.0" fill="#d9a32f" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="678.4" cy="390.1" r="11.3" fill="#4f79d8" fill-opacity="0.80" stroke="#ffffff" stroke-width="3.4"/>
+<circle cx="573.8" cy="662.1" r="11.3" fill="#70ad47" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.0"/>
+<circle cx="738.0" cy="398.2" r="11.3" fill="#4f79d8" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.7"/>
+<circle cx="626.1" cy="615.3" r="11.4" fill="#70ad47" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="580.1" cy="493.3" r="11.6" fill="#2aa876" fill-opacity="0.80" stroke="#ffffff" stroke-width="4.1"/>
+<circle cx="699.3" cy="429.6" r="11.7" fill="#4f79d8" fill-opacity="0.80" stroke="#ffffff" stroke-width="4.1"/>
+<circle cx="633.1" cy="412.5" r="11.8" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="3.8"/>
+<circle cx="761.0" cy="461.8" r="12.3" fill="#d9a32f" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="621.8" cy="445.7" r="12.8" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="4.4"/>
+<circle cx="623.4" cy="479.4" r="13.6" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="4.8"/>
+<circle cx="711.2" cy="361.9" r="14.1" fill="#4f79d8" fill-opacity="0.80" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="637.1" cy="554.5" r="14.4" fill="#70ad47" fill-opacity="0.80" stroke="#ffffff" stroke-width="3.0"/>
+<circle cx="657.4" cy="532.3" r="14.8" fill="#70ad47" fill-opacity="0.80" stroke="#ffffff" stroke-width="3.0"/>
+<circle cx="668.1" cy="425.4" r="15.0" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="5.2"/>
+<circle cx="695.1" cy="506.5" r="15.5" fill="#8e63ce" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="636.1" cy="498.4" r="16.3" fill="#2aa876" fill-opacity="0.80" stroke="#ffffff" stroke-width="5.8"/>
+<circle cx="636.3" cy="462.5" r="17.3" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="718.7" cy="473.3" r="18.0" fill="#d9a32f" fill-opacity="0.80" stroke="#ffffff" stroke-width="5.5"/>
+<circle cx="665.2" cy="486.9" r="19.1" fill="#8e63ce" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="688.8" cy="484.5" r="19.2" fill="#8e63ce" fill-opacity="0.80" stroke="#ffffff" stroke-width="6.5"/>
+<circle cx="652.2" cy="507.0" r="20.5" fill="#2aa876" fill-opacity="0.80" stroke="#ffffff" stroke-width="6.2"/>
+<circle cx="655.8" cy="453.1" r="21.9" fill="#d84f57" fill-opacity="0.80" stroke="#ffffff" stroke-width="6.9"/>
+<circle cx="673.6" cy="502.7" r="23.2" fill="#8e63ce" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="690.2" cy="466.6" r="23.6" fill="#8e63ce" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="678.3" cy="448.9" r="29.3" fill="#4f79d8" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="669.2" cy="469.3" r="30.0" fill="#8e63ce" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<circle cx="649.3" cy="475.0" r="39.0" fill="#2aa876" fill-opacity="0.80" stroke="#ffffff" stroke-width="7.0"/>
+<text x="659.3" y="465.0" font-size="24.0" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">学校・社会接続</text>
+<text x="585.8" y="459.3" font-size="19.7" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">人権・法制度</text>
+<text x="678.3" y="418.9" font-size="19.4" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">カリキュラム・教育方法</text>
+<text x="690.2" y="502.6" font-size="16.7" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">評価・制度設計</text>
+<text x="612.2" y="492.7" font-size="16.6" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">経済・金融</text>
+<text x="665.8" y="443.1" font-size="16.0" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">福祉・健康</text>
+<text x="662.2" y="526.0" font-size="15.3" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">都市・地域環境</text>
+<text x="698.8" y="474.5" font-size="14.7" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">労働・キャリア</text>
+<text x="675.2" y="476.9" font-size="14.7" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">政策・ガバナンス</text>
+<text x="728.7" y="463.3" font-size="14.2" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">AI・データ・バイアス</text>
+<text x="646.3" y="452.5" font-size="13.9" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">ジェンダー・性差</text>
+<text x="567.6" y="517.4" font-size="13.5" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">地域連携・共創</text>
+<text x="705.1" y="496.5" font-size="13.1" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">格差・貧困</text>
+<text x="634.2" y="415.4" font-size="12.9" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">障がい</text>
+<text x="667.4" y="551.3" font-size="12.8" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">気候・持続可能性</text>
+<text x="647.1" y="573.5" font-size="12.6" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">ジオ・防災</text>
+<text x="721.2" y="351.9" font-size="12.5" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">科学・技術教育</text>
+<text x="633.4" y="469.4" font-size="12.2" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">多様性</text>
+<text x="631.8" y="435.7" font-size="11.9" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">移民・外国ルーツ</text>
+<text x="771.0" y="451.8" font-size="11.7" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">支援技術・ロボティクス</text>
+<text x="573.1" y="402.5" font-size="11.5" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">DEI・公平性</text>
+<text x="709.3" y="419.6" font-size="11.4" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">学生支援</text>
+<text x="492.2" y="483.3" font-size="11.4" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">フィールドワーク・実践</text>
+<text x="636.1" y="605.3" font-size="11.3" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">森林・湿地・草原</text>
+<text x="748.0" y="388.2" font-size="11.3" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">言語・日本語教育</text>
+<text x="583.8" y="652.1" font-size="11.3" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">生態・生態系</text>
+<text x="605.4" y="380.1" font-size="11.3" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">インクルーシブ教育</text>
+<text x="831.2" y="432.3" font-size="11.2" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">情報アクセス</text>
+<text x="521.4" y="423.5" font-size="11.2" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">セクシュアリティ</text>
+<text x="558.0" y="382.1" font-size="11.0" font-family="Arial, Meiryo, sans-serif" font-weight="700" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">包摂</text>
+<text x="524.5" y="793.0" font-size="10.7" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">保全生態学</text>
+<text x="483.4" y="309.3" font-size="10.7" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">多文化・異文化</text>
+<text x="1065.6" y="340.5" font-size="10.6" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">人間中心設計・HCI</text>
+<text x="1067.4" y="415.4" font-size="10.0" font-family="Arial, Meiryo, sans-serif" font-weight="500" fill="#222" stroke="#fffefa" stroke-width="3" paint-order="stroke">アクセシビリティ</text>
+<g font-family="Arial, Meiryo, sans-serif" font-size="14" fill="#333">
+<circle cx="54" cy="708" r="7" fill="#d84f57"/><text x="71" y="713">人間・社会の多様性</text>
+<circle cx="54" cy="730" r="7" fill="#4f79d8"/><text x="71" y="735">学びの多様性</text>
+<circle cx="54" cy="752" r="7" fill="#d9a32f"/><text x="71" y="757">技術と包摂</text>
+<circle cx="54" cy="774" r="7" fill="#8e63ce"/><text x="71" y="779">制度・政策・経済</text>
+<circle cx="54" cy="796" r="7" fill="#70ad47"/><text x="71" y="801">自然・環境の多様性</text>
+<circle cx="54" cy="818" r="7" fill="#2aa876"/><text x="71" y="823">共創・実装</text>
+<text x="54" y="856" font-size="12" fill="#666">円の大きさ＝出現強度、白枠＝DEI中心研究での出現</text>
+</g>
+<text x="470.0" y="880" font-size="14" font-family="Arial, Meiryo, sans-serif" fill="#111">▲Common keyword / concept co-occurrence map behind the faculty network</text>
+</svg>

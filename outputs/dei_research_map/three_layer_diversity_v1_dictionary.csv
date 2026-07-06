@@ -1,0 +1,27 @@
+﻿concept_id,label,type,group,synonyms
+gender,ジェンダー,diversity_layer,人の多様性,gender / ジェンダー / 性差 / 女性 / feminism / フェミニ
+sexuality,セクシュアリティ,diversity_layer,人の多様性,sexuality / lgbt / lgbtq / 性的マイノリティ / セクシュアリティ
+disability,障害・アクセシビリティ,diversity_layer,人の多様性,disability / disabilities / 障害 / 障がい / 発達障害 / 特別支援 / accessibility / アクセシビリティ / ユニバーサルデザイン / バリアフリー
+age_family,年齢・家族・ライフコース,diversity_layer,人の多様性,age / aging / elderly / 年齢 / 高齢 / 老年 / 家族 / ライフコース / 子育て
+culture_language,文化・言語・国籍,diversity_layer,人の多様性,culture / cultural / language / nationality / multicultural / intercultural / 文化 / 多文化 / 異文化 / 言語 / 日本語教育 / 国籍 / 外国人 / 移民 / 外国ルーツ / 宗教
+socioeconomic,社会経済状況,diversity_layer,人の多様性,poverty / inequality / socioeconomic / 貧困 / 格差 / 階層 / 不平等 / 経済的
+region_community,地域・コミュニティ,diversity_layer,社会の多様性,region / regional / community / local / 地域 / コミュニティ / 地域社会 / まちづくり
+school_education,学校・教育,diversity_layer,社会の多様性,school / education / learning / curriculum / pedagogy / 学校 / 学校教育 / 教育 / 学習 / 授業 / カリキュラム
+organization_work,組織・働き方,diversity_layer,社会の多様性,organization / organisational / work / labor / labour / career / employment / 組織 / 働き方 / 労働 / 雇用 / キャリア / 就労
+institution_policy,制度・政策・ガバナンス,diversity_layer,社会の多様性,institution / policy / governance / law / 制度 / 政策 / ガバナンス / 行政 / 法
+social_inclusion,包摂・公正,diversity_layer,社会の多様性,inclusion / inclusive / equity / justice / fairness / 包摂 / インクルージョン / 公正 / 公平 / 参加 / 社会参加
+biodiversity,生物多様性,diversity_layer,生態系・自然の多様性,biodiversity / biological diversity / species diversity / 生物多様性 / 多様性生物学 / ネイチャーポジティブ / nature positive
+ecosystem,生態系,diversity_layer,生態系・自然の多様性,ecology / ecosystem / ecological / 生態 / 生態系 / 植生 / 保全生態学 / 保全 / 絶滅危惧
+environment_climate,環境・気候変動,diversity_layer,生態系・自然の多様性,environment / environmental / climate / 環境 / 環境マネジメント / 環境管理 / 気候 / 気候変動
+disaster_resilience,防災・レジリエンス,diversity_layer,生態系・自然の多様性,disaster / resilience / resilient / 防災 / 災害 / レジリエンス / 復興
+circular_society,サステナビリティ・循環型社会,diversity_layer,生態系・自然の多様性,sustainability / sustainable / sdgs / circular / recycling / 持続可能 / サステナ / 循環型 / 循環 / リサイクル
+human_rights,人権,connector,公正・人権,human rights / rights / 人権 / 権利
+justice_equity,公正,connector,公正・人権,justice / equity / fairness / 公正 / 公平 / 平等
+inclusion_participation,包摂,connector,包摂・参加,inclusion / inclusive / participation / agency / 包摂 / インクルージョン / 参加 / 社会参加 / エージェンシー
+access_care,アクセシビリティ・ケア,connector,包摂・参加,accessibility / accessible / care / アクセシビリティ / ケア / 支援 / 相談
+sustainability,持続可能性,connector,持続可能性,sustainability / sustainable / sdgs / 持続可能 / サステナ
+coexistence,共生,connector,共生,coexistence / symbiosis / 共生 / 共存 / 共創
+resilience,レジリエンス,connector,レジリエンス,resilience / resilient / レジリエンス / 防災 / 災害 / 復興
+wellbeing,ウェルビーイング,connector,ウェルビーイング,well-being / wellbeing / well being / quality of life / qol / ウェルビーイング / 幸福 / 健康 / 福祉
+implementation,社会実装,connector,社会実装・地域連携,implementation / social implementation / 社会実装 / 実装 / 実践研究 / アクションリサーチ
+regional_collaboration,地域連携,connector,社会実装・地域連携,regional collaboration / community collaboration / collaboration / 地域連携 / 協働 / 市民 / 地域

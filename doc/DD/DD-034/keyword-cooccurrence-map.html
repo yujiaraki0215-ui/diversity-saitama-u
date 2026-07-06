@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ダイバーシティ科学 概念共起マップ｜DD-034</title>
+<style>
+:root{--ink:#1a2233;--sub:#5b6675;--line:#e2e6ee;--bg:#f7f9fc}*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg)}
+header{padding:16px 22px 12px;border-bottom:1px solid var(--line);background:#fff}
+h1{font-size:18px;margin:0 0 4px}.def{font-size:12.5px;color:var(--sub);max-width:960px;line-height:1.6}.def b{color:var(--ink)}
+.note{font-size:11.5px;color:var(--sub);margin-top:6px}.wrap{display:flex;flex-wrap:wrap}.graph{flex:1 1 680px;min-width:320px}
+svg{width:100%;height:80vh;min-height:540px;display:block}aside{width:230px;padding:16px 18px;border-left:1px solid var(--line);background:#fff;font-size:12px}
+aside h2{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--sub);margin:0 0 8px}
+.leg{display:flex;align-items:center;gap:8px;margin:6px 0}.dot{width:13px;height:13px;border-radius:50%;flex:none}
+.edge{stroke:#c3ccd8}
+.lbl{font-size:11px;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round;pointer-events:none;font-weight:600}
+circle.node{cursor:grab;stroke:#fff;stroke-width:1.5px}
+#tip{position:fixed;pointer-events:none;background:#1a2233;color:#fff;font-size:11.5px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .1s;max-width:230px;line-height:1.5;z-index:9}
+.foot{padding:8px 22px 16px;font-size:11px;color:var(--sub);border-top:1px solid var(--line);background:#fff}
+.big{font-size:20px;font-weight:700;color:var(--ink)}
+</style></head><body>
+<header>
+<h1>ダイバーシティ科学 ― 概念共起マップ <span style="font-weight:400;color:#5b6675;font-size:13px">DD-034 / 埼玉大RDB</span></h1>
+<div class="def">研究者の業績から<b>3層タクソノミーの概念</b>（ジェンダー・障害・包摂・生物多様性・防災・持続可能性…）を検出し、<b>同一研究者が併せ持つ概念どうしを線で結んだ</b>。太い線ほど多くの研究者で共起。研究者ネットワークの土台＝<b>領域を構成するテーマの結びつき</b>を示す。</div>
+<div class="note">※ ノード＝概念（色＝層、サイズ＝出現研究者数）／エッジ＝共起（太さ＝共起研究者数）。ノードをドラッグできます。</div>
+</header>
+<div class="wrap"><div class="graph"><svg id="svg" viewBox="0 0 1360 900" preserveAspectRatio="xMidYMid meet"></svg></div>
+<aside>
+<h2>対象</h2><div><span class="big" id="mN"></span> 名の業績から抽出</div>
+<h2 style="margin-top:14px">概念の層（色）</h2>
+<div class="leg"><span class="dot" style="background:#7b4fd0"></span>人の多様性</div>
+<div class="leg"><span class="dot" style="background:#2f7fd6"></span>社会の多様性</div>
+<div class="leg"><span class="dot" style="background:#3f9d4a"></span>地球・自然の多様性</div>
+<div class="leg"><span class="dot" style="background:#e0a400"></span>3層をつなぐ概念<br><small style="color:#5b6675"></small></div>
+<h2 style="margin-top:14px">見方</h2>
+<div style="color:#5b6675;line-height:1.6">近くに集まる概念＝同じ研究者が扱うテーマ塊。層をまたぐ太い線＝学際の芽。</div>
+</aside></div>
+<div class="foot" id="foot"></div><div id="tip"></div>
+<script>
+const NODES=[{name:'ジェンダー',g:'人',f:14},{name:'セクシュアリティ',g:'人',f:5},{name:'障害・特別支援',g:'人',f:19},{name:'多文化・移民',g:'人',f:19},{name:'日本語・言語',g:'人',f:3},{name:'人種・マイノリティ',g:'人',f:12},{name:'貧困・格差',g:'人',f:17},{name:'ケア',g:'人',f:15},{name:'女性・フェミニズム',g:'人',f:12},{name:'子ども・家族',g:'人',f:39},{name:'高齢・年齢',g:'人',f:16},{name:'地域・まちづくり',g:'社会',f:53},{name:'学校・教育制度',g:'社会',f:33},{name:'労働・働き方',g:'社会',f:32},{name:'制度・政策',g:'社会',f:41},{name:'ガバナンス・行政',g:'社会',f:17},{name:'包摂',g:'社会',f:10},{name:'公正・社会正義',g:'社会',f:7},{name:'福祉・社会保障',g:'社会',f:13},{name:'市民・参加',g:'社会',f:15},{name:'社会運動',g:'社会',f:4},{name:'生物多様性・生態系',g:'自然',f:6},{name:'環境',g:'自然',f:6},{name:'気候変動',g:'自然',f:4},{name:'防災・減災',g:'自然',f:22},{name:'持続可能性',g:'自然',f:16},{name:'農業・資源',g:'自然',f:15},{name:'人権',g:'横断',f:14},{name:'レジリエンス',g:'横断',f:4},{name:'ウェルビーイング・健康',g:'横断',f:20},{name:'社会実装・実践',g:'横断',f:12},{name:'共生',g:'横断',f:11},{name:'平和・国際協力',g:'横断',f:51}];
+const EDGES=[{s:32,t:6,w:9},{s:13,t:9,w:17},{s:14,t:3,w:11},{s:15,t:14,w:14},{s:14,t:10,w:9},{s:11,t:3,w:16},{s:15,t:11,w:14},{s:7,t:9,w:8},{s:27,t:13,w:8},{s:14,t:12,w:16},{s:32,t:2,w:14},{s:9,t:2,w:16},{s:14,t:18,w:9},{s:15,t:13,w:9},{s:11,t:12,w:19},{s:27,t:12,w:8},{s:14,t:19,w:10},{s:11,t:26,w:14},{s:0,t:32,w:10},{s:14,t:25,w:10},{s:13,t:3,w:8},{s:11,t:6,w:16},{s:7,t:13,w:8},{s:32,t:26,w:9},{s:12,t:2,w:13},{s:12,t:30,w:10},{s:11,t:8,w:9},{s:11,t:19,w:13},{s:32,t:10,w:8},{s:15,t:32,w:10},{s:8,t:32,w:8},{s:14,t:8,w:8},{s:32,t:24,w:15},{s:9,t:12,w:23},{s:32,t:30,w:9},{s:5,t:32,w:11},{s:11,t:25,w:13},{s:13,t:8,w:9},{s:9,t:10,w:11},{s:11,t:18,w:10},{s:15,t:9,w:9},{s:11,t:32,w:35},{s:9,t:24,w:8},{s:14,t:32,w:23},{s:7,t:32,w:11},{s:0,t:14,w:13},{s:14,t:6,w:16},{s:9,t:19,w:9},{s:11,t:2,w:11},{s:29,t:12,w:12},{s:13,t:26,w:9},{s:13,t:18,w:8},{s:13,t:12,w:11},{s:13,t:32,w:16},{s:5,t:14,w:9},{s:14,t:16,w:8},{s:0,t:13,w:11},{s:27,t:14,w:12},{s:9,t:30,w:9},{s:11,t:9,w:25},{s:11,t:10,w:13},{s:9,t:32,w:26},{s:14,t:11,w:31},{s:11,t:24,w:18},{s:13,t:11,w:25},{s:32,t:25,w:12},{s:19,t:32,w:11},{s:29,t:2,w:11},{s:0,t:11,w:10},{s:25,t:24,w:8},{s:3,t:32,w:12},{s:8,t:9,w:8},{s:14,t:13,w:26},{s:14,t:26,w:11},{s:27,t:32,w:9},{s:12,t:19,w:8},{s:31,t:32,w:10},{s:14,t:9,w:19},{s:29,t:32,w:15},{s:27,t:9,w:8},{s:5,t:11,w:8},{s:15,t:26,w:8},{s:29,t:11,w:14},{s:7,t:2,w:8},{s:9,t:18,w:10},{s:13,t:6,w:15},{s:29,t:9,w:15},{s:12,t:32,w:24},{s:7,t:11,w:11},{s:14,t:24,w:11}];
+const META={n:81,ds:true};
+</script>
+<script>
+const COL={'人':'#7b4fd0','社会':'#2f7fd6','自然':'#3f9d4a','横断':'#e0a400'};
+const W=1360,H=900,svg=document.getElementById('svg'),NS='http://www.w3.org/2000/svg';
+document.getElementById('mN').textContent=META.n;
+document.getElementById('foot').textContent='ノード '+NODES.length+' 概念／共起エッジ '+EDGES.length+' 本。'+META.n+'名の研究者の業績から3層タクソノミー概念を語彙検出し、同一研究者内の共起を集計。太さ＝共起研究者数、サイズ＝出現研究者数。';
+const rad=n=>7+Math.sqrt(n.f)*3.4;
+NODES.forEach((n,i)=>{const a=i/NODES.length*6.283;n.x=W/2+Math.cos(a)*300;n.y=H/2+Math.sin(a)*250;n.vx=0;n.vy=0;n.adj=new Set();});
+EDGES.forEach(e=>{NODES[e.s].adj.add(e.t);NODES[e.t].adj.add(e.s);});
+svg.innerHTML='<g id="ge"></g><g id="gn"></g>';
+const ge=svg.querySelector('#ge'),gn=svg.querySelector('#gn');
+EDGES.forEach(e=>{const l=document.createElementNS(NS,'line');l.setAttribute('class','edge');l.setAttribute('stroke-width',Math.min(9,e.w*1.6));l.setAttribute('opacity',0.55);e._el=l;ge.appendChild(l);});
+NODES.forEach(n=>{const c=document.createElementNS(NS,'circle');c.setAttribute('class','node');c.setAttribute('r',rad(n));c.setAttribute('fill',COL[n.g]||'#9e9e9e');n._el=c;gn.appendChild(c);
+ const t=document.createElementNS(NS,'text');t.setAttribute('class','lbl');t.setAttribute('text-anchor','middle');t.textContent=n.name;n._t=t;gn.appendChild(t);
+ c.addEventListener('mousedown',ev=>{drag=n;ev.preventDefault();});
+ c.addEventListener('mouseenter',()=>hoverOn(n));c.addEventListener('mousemove',ev=>showTip(ev,n));c.addEventListener('mouseleave',()=>{hoverOff();hideTip();});});
+function tick(){for(let i=0;i<NODES.length;i++)for(let j=i+1;j<NODES.length;j++){const a=NODES[i],b=NODES[j];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy||1,d=Math.sqrt(d2);const rep=24000/d2;const fx=dx/d*rep,fy=dy/d*rep;a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;}
+ EDGES.forEach(e=>{const a=NODES[e.s],b=NODES[e.t];let dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1;const tg=Math.max(105,215-e.w*7);const k=0.012*(d-tg);const fx=dx/d*k,fy=dy/d*k;a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;});
+ NODES.forEach(n=>{n.vx+=(W/2-n.x)*0.0022;n.vy+=(H/2-n.y)*0.0022;if(n===drag)return;n.x+=n.vx*0.85;n.y+=n.vy*0.85;n.vx*=0.8;n.vy*=0.8;n.x=Math.max(40,Math.min(W-40,n.x));n.y=Math.max(30,Math.min(H-30,n.y));});}
+function render(){EDGES.forEach(e=>{const a=NODES[e.s],b=NODES[e.t];e._el.setAttribute('x1',a.x);e._el.setAttribute('y1',a.y);e._el.setAttribute('x2',b.x);e._el.setAttribute('y2',b.y);});NODES.forEach(n=>{n._el.setAttribute('cx',n.x);n._el.setAttribute('cy',n.y);n._t.setAttribute('x',n.x);n._t.setAttribute('y',n.y-rad(n)-4);});}
+let drag=null;const tip=document.getElementById('tip');
+function hoverOn(n){NODES.forEach(m=>{const on=(m===n)||n.adj.has(NODES.indexOf(m));m._el.style.opacity=on?1:0.12;m._t.style.opacity=on?1:0.08;});EDGES.forEach(e=>{e._el.style.opacity=(NODES[e.s]===n||NODES[e.t]===n)?0.85:0.05;});}
+function hoverOff(){NODES.forEach(m=>{m._el.style.opacity=1;m._t.style.opacity=1;});EDGES.forEach(e=>e._el.style.opacity=0.55);}
+function showTip(ev,n){tip.innerHTML='<b>'+n.name+'</b><br>出現: '+n.f+'名／直接つながる概念: '+n.adj.size;tip.style.left=(ev.clientX+12)+'px';tip.style.top=(ev.clientY+12)+'px';tip.style.opacity=1;}
+function hideTip(){tip.style.opacity=0;}
+addEventListener('mousemove',ev=>{if(!drag)return;const r=svg.getBoundingClientRect();drag.x=(ev.clientX-r.left)/r.width*W;drag.y=(ev.clientY-r.top)/r.height*H;drag.vx=drag.vy=0;});
+addEventListener('mouseup',()=>drag=null);
+for(let k=0;k<600;k++)tick();
+function loop(){for(let k=0;k<2;k++)tick();render();requestAnimationFrame(loop);}loop();
+</script></body></html>

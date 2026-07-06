@@ -1,0 +1,14 @@
+{
+  "source": "https://rdb.eva.saitama-u.ac.jp/search/search.html?typeSearch=mFreeword&keyword=&lang=ja&st=researcher&type=s&page=1&size=500",
+  "collectedAt": "2026-07-03T06:53:14.733Z",
+  "allFaculty": 434,
+  "detailedFaculty": 434,
+  "selectedFaculty": 126,
+  "edges": 520,
+  "layerCounts": {
+    "DEI中心研究": 28,
+    "接続領域": 54,
+    "周辺ポテンシャル": 44
+  },
+  "method": "DEI-centered Ver.1. Direct DEI concepts define the core layer; education, policy, technology, welfare and community concepts define adjacent connections; biodiversity, ecology and environmental diversity concepts are retained as outer potential when they connect to the DEI-centered network. Japanese/English variants are normalized by the concept dictionary from Ver.0."
+}

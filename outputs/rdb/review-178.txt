@@ -1,0 +1,890 @@
+#1 荒木 祐二 | 教育学部 学校教育教員養成課程 技術・情報講座／教育学研究科 | 自動:層[人・社会・自然]度74
+  KW: 植生、環境マメジメント、保全生態学、湿地、草原、トンレサップ湖、カンボジア、サクラソウ、人工林、アンコール遺跡、世界遺産、生物育成、技術教育、作物栽培
+  分野: 環境・農学, 環境農学 | 環境・農学, 農業環境工学、農業情報工学 | ライフサイエンス, 森林科学 | 環境・農学, 生物資源保全学 | 人文・社会, 科学教育 | ライフサイエンス, 生態学、環境学 | ライフサイエンス, 多様性生物学、分類学 | 環境・農学, 環境動態解析 | 人文・社会, 教科教育学、初等中等教育学
+  論文: 生物生産の概念に基づく高等学校理科「生物基礎・生物」の教科内容分析 石井健一; 荒木祐二 日本教科内容学会誌, 巻：12 , 号：1 , 開始ページ：45  ／ 田島ケ原サクラソウ自生地における3年間のチューブ灌水が植生に及ぼす影響 山本 暁生; 山田 晋; 島守 涼太; 大田 一輝; 重川 勇気; 荒木 祐二 日本 ／ 技術教育からみた高等学校理科「生物」の教科内容分析 辻岡 浩; 荒木 祐二; 石井 健一 埼玉大学紀要. 教育学部, 巻：74 , 号：2 , 開始ページ： ／ Co-Application of Bokashi and Biochar Alleviates Water Stress, Improves Soil F
+  科研費: 時間・空間的制約のない「生物育成学習支援ステーション」の創出による学びの質保証 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ 農業教育カリキュラムスタンダードの確立に向けた農業科内容構成論の構想 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 2022 ／ 協同学習プログラムの実践を通じた自然の価値と子どもの声の影響に関する研究：ラオスにおける持続可能な村落土地利用・森林計画のためのネイチャーポ
+#2 長島 雄毅 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[社会・自然]度34
+  KW: 
+  分野: 人文・社会, 人文地理学
+  論文: 近代の感染症流行時の災害における避難に関する予察的検討 長島雄毅; 横田崇 愛知工業大学地域防災研究センター年次報告書, 号：19 , 開始ページ：58 , ／ 幕末の大津・太間町における人口変動 長島 雄毅 地域と環境, 号：17 , 開始ページ：104 , 終了ページ：118 , 2023年03月 ／ 18・19世紀の丹波国西田村における労働移動の地域的展開 長島 雄毅 宮崎産業経営大学教職課程 年報, 号：15 , 開始ページ：17 , 終了ページ：27 ／ 防災教育教材での3D プリンタ造形物の有用性：災害と地形の関係をテーマとした調査から 山本 義幸; 安藤 大輝; 金子 勝; 長島 雄毅; 武田 亘平; 内
+  科研費: 明治初期の大都市における住民の移動パターンに関する研究 日本学術振興会, 科学研究費助成事業, 若手研究, 2023年04月 - 2026年 ／ 近代移行期の大都市周辺地域における人口移動 日本学術振興会, 科学研究費助成事業, 研究活動スタート支援, 2019年08月 - 2021年
+#3 桜井 龍 | 教育学部 学校教育教員養成課程 図画工作・美術講座／教育学研究科 | 自動:層[自然]度17
+  KW: デザイン インスタレーション 立体造形
+  分野: その他, その他, 美術 デザイン
+  論文: 光の作品〜水や光のエッセンス 桜井龍 『環境芸術』（環境芸術学会）, 号：第18号 , 開始ページ：36 , 終了ページ：37 , 2017年05月 ／ デザイン５・６(CG)における授業展開について 桜井龍 『群馬県立女子大学教職研究』創刊号, 開始ページ：192 , 終了ページ：203 , 2017年03 ／ 日の出ヶ丘病院におけるアートプロジェクト びょういんにおいでよ、わたしたちの! 山崎真一; 桜井龍他 環境芸術, 号：第7号 , 開始ページ：11 , 終了 ／ アートプロジェクト びょういんにおいでよ、わたしたちの!2007―美術のちからを広げ るこころみ― 山崎真一; 桜井龍他 美術教育研究, 号：No.13 ,
+  科研費: 
+#4 米山 香織 | 研究機構 研究推進室 | 自動:層[自然]度17
+  KW: 植物生長制御物質、AM菌、根寄生雑草、植物ホルモン、ストリゴラクトン
+  分野: ライフサイエンス, 生物有機化学 | ライフサイエンス, 植物栄養学、土壌学
+  論文: Editing strigolactone biosynthesis genes in tomato reveals novel phenotypic ef ／ Spatially distinct regulation of strigolactone exudation by phosphate and phyt ／ Herbicidal Activity of the Invasive Weed Malachra capitata L.: Growth Stage De ／ Dawn of a new era for parasitic plant biology. Satoko Yoshida; Atsushi Okazawa
+  科研費: ストリゴラクトンを介した雑草・作物・微生物間相互作用の包括的解析 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2026年04月 ／ 植物-植物コミュニケーションにおけるストリゴラクトンの機能解析 科学技術振興機構, 戦略的な研究開発の推進 創発的研究支援事業, 2023年 ／ 真の枝分かれ抑制ホルモンの化学構造、生理機能、生合成経路の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月0
+#5 持木 克之 | 研究機構 社会変革研究センター | 自動:層[人・社会・自然]度59
+  KW: 環境計画、環境影響評価、土地利用計画、地域政策、合意形成、災害予防、レジリエンス、下水道、浄化槽、インフラマネジメント、業務継続計画
+  分野: 環境・農学, 環境政策、環境配慮型社会, 環境計画、地域環境管理、環境影響評価 | 社会基盤（土木・建築・防災）, 社会システム工学, 合意形成 | 人文・社会, 政治学, 行政学、公共政策 | 人文・社会, デザイン学, 地域社会デザイン | 社会基盤（土木・建築・防災）, 建築計画、都市計画, インフラマネジメント | 社会基盤（土木・建築・防災）, 防災工学, レジリエンス、業務継続計画（ＢＣＰ）
+  論文: 土地利用計画体系に基づく都道府県と市町村の連携に関する研究―立地困難施設としての火葬場の適地選定を事例として― 持木克之 自治体学, 巻：38 , 号：2  ／ 地区別将来コスト推計による東京圏における水道事業の持続可能性に関する研究 持木 克之; 籠 義樹 都市計画論文集, 巻：59 , 号：3 , 開始ページ：8 ／ 自然災害に対する脆弱性の評価と被害軽減 : 埼玉県の下水道分野における取組み—Vulnerability Assessment and Damage Red ／ 転入前後の比較による人口減少自治体の評価に関する研究—千葉県南房総市への転入者を対象としたアンケート調査より 長岡 篤; 持木 克之; 籠 義樹 都市計画論
+  科研費: 下水道終末処理場若年層エッセンシャルワーカーの能力評価標準化に関する研究 一般財団法人篠原欣子記念財団, 2025-2026しのはら財団研究 ／ 流域治水実現に向けた集水域内保水力向上の検討 公益財団法人河川財団, 河川基金（研究者・研究機関部門）, 2025年04月 - 2027年0 ／ 基礎的インフラの維持可能性評価と住民の居住地選好に基づく最適配置に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20
+#6 間邊 哲也 | 情報メディア基盤センター | 自動:層[人・社会・自然]度48
+  KW: BLE (fingerprint, proximity), 無線LAN (fingerprint, lateration), Wi-Fi RTT
+  分野: 情報通信, ウェブ情報学、サービス情報学
+  論文: 地方における公共交通を利用した観光アプリケーション—複数日の観光と待ち時間を考慮した観光プランニング— 金帝演; 川又正也; 間邊哲也 電子情報通信学会論文 ／ Machine learning training methods using image generation for detecting illegal ／ A quantitative and direct evaluation method of walking environment using locat ／ Wi-Fi RTT Laterationにおける多階層屋内測位に向けた性能評価 矢口悠月; 間邊哲也 情報処理学会論文誌, 巻：66 , 号：12 , 開始
+  科研費: 利用者をピークシフトに自然と誘導するシステムに関する研究開発 国立研究開発法人 新エネルギー・産業技術総合開発機構, 2022年02月28日 ／ 利用者をピークシフトに自然と誘導するシステムに関する研究開発 国立研究開発法人新エネルギー・産業技術総合開発機構, 2022年02月28日  ／ 自転車のための安全運転支援情報システムの実現と効果検証 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), 2020年
+#7 青木 恵子 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会・自然]度62
+  KW: 実験経済学
+  分野: 人文・社会, 経済政策
+  論文: A choice experiment for different preparation methods of eggs: The impact of s ／ Relationship between health behavior compliance and prospect theory-based risk ／ A comparison between Spain and Japan with respect to the color, expected taste ／ Testing hypothetical bias in a choice experiment: An application to the value 
+  科研費: 福祉型バイオマスタウンのための食農福エネルギー経済循環システム設計 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), ／ 共創アプローチを用いた労働者間の相互信頼を醸成する生産システムと社会保障制度設計 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基 ／ バブル解明のための期待・価格・ファンダメンタルズ三者間相互作用の実験・実証研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤
+#8 有賀 健高 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会・自然]度55
+  KW: グリーンボンド、選択実験、利他主義、エネルギー経済学、消費者意識、消費者行動、環境経済学、資源経済学、共和分、市場統合
+  分野: 環境・農学, 農業社会構造, 農業経済学 | 環境・農学, 環境政策、環境配慮型社会, 仮想評価法、選択実験 | 人文・社会, 経済政策, 環境資源経済学
+  論文: Comparing the Environmental and Energy Kuznets Curves in Japan: A Spatial Econ ／ Market Signals and Investor Behavior in Green Bond Pricing: Evidence from Chin ／ Investor preferences for biodiversity conservation and disaster risk reduction ／ Bayesian Stochastic-Volatility Structural VAR Analysis of Cross-Market Dynamic
+  科研費: サステナブルファイナンスの拡大とインパクトに関する研究：気候変動と生物多様性に焦点をあてて 環境再生保全機構, 環境研究総合推進費, 202 ／ グリーンボンドの購買行動に利他的意識が与える影響 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月01日 - 20 ／ グリーンボンドの購買行動に利他的意識が与える影響 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月01日 - 20
+#9 東 智美 | 人文社会科学研究科 社会学研究領域／教養学部 教養学科 | 自動:層[人・社会・自然]度55
+  KW: 小規模農民、国際協力、地域研究、焼畑、タイ、ラオス、NGO、住民組織、資源管理、東南アジア地域研究
+  分野: 環境・農学, 環境政策、環境配慮型社会 | 人文・社会, 国際関係論 | 人文・社会, 人文地理学 | 人文・社会, 地域研究
+  論文: 水資源管理の主体としての住民組織と地域社会の変容 タイ北部のムアン・ファーイ水利組合の変遷の二十年 東智美; 保屋野初子 埼玉大学紀要（教養学部）, 巻：5 ／ 「利水者の主体化」課題に対する参加型水管理の可能性 ―北タイの大規模灌漑事業におけるPIM導入と改革の事例研究―（研究ノート） 保屋野初子; 東智美 水資源 ／ 資源管理政策が引き起こす資源の破壊：ラオスの土地・森林管理政策が焼畑民の土地利用に与えた影響 東智美 一橋大学大学院, 2014年03月, ［査読有り］ , ／ Impacts of Quantification on Life: A Study of the Land Forest Allocation and C
+  科研費: アフロ・ユーラシアにおける水資源をめぐる「協調」と「排除」の比較環境史 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2026年 ／ 家族農業の持続性とレジリエンスに関する実証研究：アフリカと東南アジアの比較を軸に 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ ラオスの農村間労働移動の要因と影響をめぐる研究ージェンダー・家族関係に着目してー 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 
+#10 市川 康夫 | 人文社会科学研究科 人類学・地理学研究領域／教養学部 教養学科 | 自動:層[人・社会・自然]度48
+  KW: 地誌学、農村地理学、農村ツーリズム、フランス地域研究、対抗文化研究
+  分野: 人文・社会, 人文地理学
+  論文: 「大地へ帰れ運動」における カウンターカルチャー共同体の思想と生活実践 市川康夫 人文地理, 巻：77 , 号：2 , 開始ページ：169 , 終了ページ： ／ 書評 山崎亮一著『越境する農業構造論 : 伊那谷,フランス,ベトナム南部』 市川康夫 歴史と経済, 巻：67 , 号：1 , 開始ページ：59 , 終了ペー ／ アンダーグラウンド・プレスにみる1970年代コミューン運動の展開とヒッピーによる理想郷の模索 市川 康夫 埼玉大学教養学部紀要, 巻：59 , 号：1 ,  ／ 「大地に帰れ運動」にみるフランス農村のユートピア ―コミューンの理想郷からエコロジーの実践地へ― 市川 康夫 経済地理学年報, 巻：67 , 号：2 , 開
+  科研費: 反グローバル運動下における共同体運動と農村エコロジーに関する研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C),  ／ 先進国農村の反グローバル化運動とオルタナティブ農業の展開に関する研究 日本学術振興会, 科学研究費助成事業 若手研究, 2019年04月 - ／ ヨーロッパにおけるモビリティの増大に伴う農村人口変動と新たなルーラリティの創出 日本学術振興会, 科学研究費補助金（基盤B）, 基盤研究(B
+#11 戸澤 譲 | 役員／研究機構／ALL SAITAMAミライ機構／理工学研究科 生命科学部門 | 自動:層[自然]度21
+  KW: 植物バイオテクノロジー、代謝工学、酵素工学、膜タンパク質機能解析、無細胞タンパク質合成
+  分野: ライフサイエンス, 分子生物学
+  論文: Gold-electrode-integrated Teflon sheets for applying horizontal voltage to art ／ Biosynthesis of unnatural polyisoprenes by engineered prenyltransferases on ru ／ Partner-switching components PmgA and Ssr1600 regulate high-light acclimation  ／ Cell-free translation system with artificial lipid-monolayer particles as a un
+  科研費: 植物特化代謝マシナリの超分子解剖：膜アセンブル工学と多元構造解析による統合的理解 日本学術振興会, 科学研究費助成事業, 基盤研究(S),  ／ 未知ストリゴラクトン代謝経路におけるHIS1/HSLファミリーの機能的役割の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 未知ストリゴラクトン代謝経路におけるHIS1/HSLファミリーの機能的役割の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#12 古川 雄一 | 理工学研究科 イノベーション人材育成部門 | 自動:層[自然]度25
+  KW: MOT（技術経営）、フラーレン、離型剤、アルミニウム合金ダイカスト、表面処理、水処理、ライフサイクルアセスメント、サーキュラーエコノミー、アルミニウム合金溶湯と異種材料の接合・複合化、マイクロ波、超音波、溶融金属の濡れ、素形材生産技術、金属材料リサイクルプロセス
+  分野: ものづくり技術（機械・電気電子・化学工学）, 反応工学、プロセスシステム工学, マイクロ波加熱による工程端材の再生プロセス | ものづくり技術（機械・電気電子・化学工学）, 加工学、生産工学, アルミニウム合金溶湯と異種材料の複合化 | ものづくり技術（機械・電気電子・化学工学）, 加工学、生産工学, アルミニウム合金ダイカストの離型剤塗布プロセスに関する研究 | 環境・農学, 環境材料、リサイクル技術, 素形材のライフサイクルアセスメントとサーキュラーエコノミーを両立する生産技術 | ものづくり技術（機械・電気電子・化学工学）, 加工学、生産工学, 離型剤評価方法の確立と社会実装 | ものづくり技術（機械・電気電子・化学工学）, 加工学、生産工学, 素形材生産プロセスのクローズドクーリングシステムの研究と社会実装 | ナノテク・材料, 金属生産、資源生産, ナノカーボンハイブリッド被膜の創成と社会実装
+  論文: Mechanism of Fatigue Crack Closure in Steel Under High-Density Pulsed Current  ／ Al-Si-FeおよびAl-Si-Mn 3元系共晶合金の凝固組織と熱力学計算の比較 北 俊太; 高田 尚記; 鈴木 飛鳥; 小橋 眞; 古川 雄一; 冨田  ／ Initiatives for Material Recycling Kei Tashiro; Reona Takagishi; Mizuki Sakamo ／ 材料循環の取り組み 田代 啓; 高岸れおな; 坂本瑞樹; 田端一英; 棚橋和浩; 古川雄一; 永井隆之 トヨタテクニカルレビュー, 巻：70 , 号：1 ,
+  科研費: 
+#13 熊野 直子 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: 気候変動、地盤工学、土木工学
+  分野: 社会基盤（土木・建築・防災）, 地盤工学
+  論文: Author Correction: Dependence of economic impacts of climate change on anthrop ／ Total economic costs of climate change at different discount rates for market  ／ Assessing the effectiveness of adaptation against sea level rise in Japanese c ／ 3D-DEM-MPS法を用いた背面土の飽和による農地石垣崩壊シミュレーション—Simulating Collapse of the Farmland Sto
+  科研費: 全球沿岸域の海面上昇等に対する適応策の経済・統合評価 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年04月01日 -  ／ 自然災害を考慮した「ため池群と用排水路網を含む水利ネットワーク」の最適化 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020 ／ 地盤沈下を考慮した海面上昇への適応費用分析ーベトナムを事例にー 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2020年04月0
+#14 友部 遼 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度17
+  KW: 有限要素法、数理モデル、根-土接触解析
+  分野: 環境・農学, 地域環境工学、農村計画学, 施設機能工学 | 社会基盤（土木・建築・防災）, 地盤工学 | 環境・農学, 作物生産科学, 倒伏 | 情報通信, 高性能計算
+  論文: Algae detachment dynamics and sediment replenishment Kunihiko Hamagami; Hideka ／ Crop and vegetation management from mechanistic viewpoints Haruka Tomobe; Taik ／ A FUNDAMENTAL STUDY ON THE APPLICATION OF ENERGY-BASED OVERSET FINITE ELEMENT  ／ AN ENERGY-BASED OVERSET FINITE ELEMENT METHOD FOR MODAL ANALYSIS ON RIGID FRAM
+  科研費: 異なるイネ生態型に由来する強稈、多収優良ハプロタイプの集積効果とその分子機構 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ 植物空力予測のためのデジタルプラットフォームの構築 一般財団法人 高度情報科学技術研究機構, 2025年度 学際大規模情報基盤共同利用・共同 ／ 3次元動的植物体-地盤連成解析手法の開発ー植物に学ぶレジリエント農業水利施設へー 日本学術振興会, 科学研究費助成事業 若手研究, 若手研究
+#15 八木澤 順治 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: 水工水理学
+  分野: 社会基盤（土木・建築・防災）, 水工学
+  論文: 固化材を混入した堤体覆土材の越水に対する耐侵食性評価 河原木 康平; 八木澤 順治; 山本 凌; 守屋 健一; 加藤 北人; 武田 琢真 土木学会論文集 特 ／ バングラデシュ ハオール地域における高規格道路および河川堤防群が洪水氾濫に及ぼす影響 Sowmitra Das Shuvro; 八木澤順治 土木学会論文集特 ／ Experimental Study of Scouring and Deposition Characteristics of Riprap at Emb ／ Headcut Migration in Earthen Embankment Induced by Varying Sub-surface and See
+  科研費: - 競争的資金 ／ - 競争的資金
+#16 田中 規夫 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度25
+  KW: 植生浄化、河道内樹林化、防潮林
+  分野: 社会基盤（土木・建築・防災）, 土木環境システム | 社会基盤（土木・建築・防災）, 水工学
+  論文: Integrated Protection of Levee Landward Slopes: Effects of Seamless Cement Coa ／ 近代河川改修以前の荒川中流域に発達した水塚に併設された構え堀の河川氾濫特性との関連性 田中規夫; 五十嵐善哉; 原田滉平; 八木裕人 土木学会論文集, 巻： ／ 河道内樹木群への浮遊物捕捉に起因する大規模渦発生条件に関する実験的検討 五十嵐善哉; 田中規夫; 内海 紗和; UMAR Shehzad 土木学会論文集B1 ／ 堤防裏法尻部の縦ドレーン⼯の越⽔に対する洗掘深低減効果に関する実験的研究 関根健斗; 田中規夫; 五十嵐善哉; 加藤北人; 武田琢真 土木学会論文集B1(水
+  科研費: 植生・生物学的遺産周辺の三次元流れが洗掘・堆積過程を通じて副流路形成に与える影響 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 湿地 「水辺植物の動態と流れ場・土砂堆積の相互作用の解明およびその工学的応用」というテーマに関連して、応用生態工学的、流体力学的側面から研究 ／ 植生水理学 湿地や礫河原に必要な洪水攪乱の規模・頻度について、流体力学、水工学の手法を駆使して解析を行っている。 競争的資金
+#17 中村 謙吾 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度32
+  KW: 地盤工学、環境リスク
+  分野: 社会基盤（土木・建築・防災）, 地盤工学, 重金属類、吸着材、安全性評価 | 自然科学一般, 固体地球科学, 歴史津波堆積物、データ駆動、機械学習 | 社会基盤（土木・建築・防災）, 地盤工学, 重金属類、地盤環境、移動現象
+  論文: 地球科学とデータ科学に基づく津波堆積物研究の進展と津波防災への貢献（Part II）─津波堆積物に対する新しい分析方法とデータプロセッシング─ 土屋範芳;  ／ XRFコアスキャンデータを用いた地層の統計的対比─津波堆積物層への適用による概念実証─ 桑谷 立; 酒井 俊元; 中村 謙吾; 駒井 武 地学雑誌, 巻：1 ／ XRFコアスキャナーを用いた混合層中の津波堆積物の層境界の推定 中村 謙吾; 桑谷 立; 駒井 武 地学雑誌, 巻：132 , 号：5 , 開始ページ：40 ／ 機械学習による津波堆積物の地球化学的判別手法および簡易判定システムの提案 佐藤 就太; 駒井 武; 中村 謙吾; 渡邉 則昭 地学雑誌, 巻：132 , 号
+  科研費: 津波堆積物の地球化学的判別に基づく全国津波データベースの構築 ハーモニック伊藤財団, 2021年 - 2023年 研究代表者 ／ 三次元流路形成モデルを用いた土壌中の流体流動プロセスの解明 日本学術振興会, 科学研究費助成事業 若手研究, 若手研究, 2019年04月0 ／ 超臨界地熱の反応場を利用した炭素固定型エネルギー生産に関する挑戦的研究 日本学術振興会, 科学研究費助成事業 挑戦的研究(萌芽), 挑戦的研
+#18 内村 太郎 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[社会・自然]度38
+  KW: 斜面防災、自然災害、社会基盤学、地盤工学
+  分野: 社会基盤（土木・建築・防災）, 地盤工学 | 社会基盤（土木・建築・防災）, 防災工学 | 社会基盤（土木・建築・防災）, 安全工学 | 社会基盤（土木・建築・防災）, 社会システム工学
+  論文: A Model for complementing landslide types (Cliff type) missing from areal disa ／ A Comparative Study on the End-Bearing Capacity of Toe-Wing & Spiral Screw Pil ／ A Model for complementing landslide types (Cliff type) missing from areal disa ／ Intelligence, Informatics and Infrastructure H Fahimi; K Saito; T Uchimura; AW
+  科研費: 斜面表層崩壊の前兆変位の検出と崩壊予測、早期警報 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04月01日 - 20 ／ 音響伝播特性を用いた斜面地盤の水分量変化と崩壊予兆の検出 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2016年04月01日  ／ 管路を流れる液状化土砂の流動メカニズムとその制御 日本学術振興会, 科学研究費助成事業, 挑戦的萌芽研究, 2015年04月01日 - 20
+#19 小林 健一郎 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[社会・自然]度45
+  KW: 氾濫モデル、流出モデル、富岳・京コンピュータ、High peformance computing、GIS、洪水保険、都市洪水
+  分野: 社会基盤（土木・建築・防災）, 水工学
+  論文: Urban flood hazard analysis using integrated modeling in the Manohara Khola Ca ／ High-resolution modeling of pluvial flooding throughout a metropolitan area ut ／ 粒子フィルタとガウス過程回帰を用いた洪水予測モデルの開発 太田 琢磨; 胤森 知玄; 千々松 聡; 小林 健一郎; 大泉 伝; 川畑 拓矢 土木学会論文集, ／ Reproducing a Flash Flood Using the Rainfall‐Runoff‐Inundation Model for the M
+  科研費: 粒子フィルタとガウス過程回帰を用いた洪水予測手法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月 - 20 ／ 革新的技術による確率情報を基礎とした流域治水・環境管理 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月 - 20 ／ 十分なリードタイムを持った確率に基づく洪水予測と最適避難方法論の構築 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C)
+#20 須ヶ間 淳 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: 公共交通計画、施設配置計画、都市構造、地域計画、土木計画学
+  分野: 社会基盤（土木・建築・防災）, 土木計画学、交通工学
+  論文: Analysis of the Topological Similarity of Street Networks in Cities Around the ／ A SHAP-based framework for visualizing regional heterogeneity in pavement dete ／ Advanced Air Mobilityの導入が都市間の移動コストに与える影響 須ヶ間淳 都市計画論文集, 巻：59 , 号：3 , 開始ページ：1068 ／ 施設配置・公共交通網・運賃の同時最適化と施設運営効率化便益の波及分析への適用 須ヶ間 淳; 奥村 誠 都市計画論文集, 巻：59 , 号：1 , 開始ページ
+  科研費: 機械学習による都市構造の洞察を活用した公共交通網設計 日本学術振興会, 科学研究費助成事業, 若手研究, 2025年04月01日 - 202 ／ 居住者と来訪者が支える地域公共交通デザインのための調査・解析手法 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年04月 ／ レジリエント幹線交通ネットワーク計画のための数理最適化アプローチ 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2022年04月
+#21 齊藤 正人 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: 
+  分野: 社会基盤（土木・建築・防災）, 構造工学、地震工学
+  論文: Rate-dependent behaviour on lateral bearing capacity for caisson foundation un ／ Advanced Dynamic Soil-Pile Interaction: Challenges in Elucidating the Effects  ／ Seismic performance of pile foundations reinforced with micropiles Rahman M.;  ／ Effects of soil nonlinearity on the seismic behavior of pile foundations reinf
+  科研費: 強震時の地盤振動が杭基礎の鉛直支持力特性に及ぼす影響の究明と対策 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025年04月 ／ 小地震の計測振動特性に基づく基礎構造物の高精度な大地震時応答予測手法の確立 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 202 ／ 杭基礎系の降伏を許容したキャパシティデザインのための応答評価手法の高度化 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2018
+#22 浅本 晋吾 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度25
+  KW: コンクリート、収縮、クリープ、微細構造、混和材、内部膨張反応
+  分野: 社会基盤（土木・建築・防災）, 土木材料、施工、建設マネジメント
+  論文: Sustainable reinforcing strategy using TREGC for coastal concrete: Bond perfor ／ Flexural behavior of RC beams strengthened by anchored semi-embedded BFRP bars ／ Effect of DEF-induced expansion on flexural capacity, stress redistribution, a ／ Decoupling skeleton stability and water dynamics in C–S–H by in situ SAXS and 
+  科研費: AIとデータ復元手法の融合によるコンクリートの乾燥収縮に対する予測式の構築 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 202 ／ 高炉セメントコンクリートのひび割れ要件解明と水和物形態に基づく収縮抑制手法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 建設廃材を利活用した二酸化炭素固定技術と有機－無機の融合材料に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023
+#23 深堀 清隆 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: 
+  分野: 社会基盤（土木・建築・防災）, 土木計画学、交通工学
+  論文: Balancing biodiversity conservation and recreational use in nature-oriented pa ／ Diurnal and Thermal Variations in an Oxidative Stress Biomarker of Pseudanabae ／ 異なる温度における光強度の長期的効果が緑膿菌の抑制に重要な役割を果たす可能性 Md Mizanur; Rahman Masud; 浅枝隆; Helayaye ／ Citizen’s Perception on Eco-friendly Lifestyle for Conserving Endangered Orien
+  科研費: 
+#24 富樫 陽太 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: トンネル、岩盤力学、地盤工学
+  分野: 社会基盤（土木・建築・防災）, 地盤工学, 岩盤力学，トンネル工学
+  論文: Laboratory loading tests of ductile support systems under isotropic stress con ／ Deformation behavior of ductile support system under anisotropic stress condit ／ Evaluation of tunnel face stability using slip curves based on lower bound the ／ Failure area change estimation and tunnel face pressure characteristics of lar
+  科研費: 不飽和堆積岩の変形異方性を特定する技術の開拓，強度異方性特定への拡張とモデル化 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ 確率微分方程式を用いた堆積岩の掘削影響領域における水分移動の100年予測 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 20 ／ トンネルの切羽安定問題におけるアーチ作用の予測法の開発 前田記念工学振興財団, 令和6年度研究助成（土木分野）, 2024年04月 - 20
+#25 Senavirathna M.D.H Jayasanka | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度17
+  KW: 水生植物, 藍藻, 非生物的ストレス, 環境の相互作用, 植物の電気信号、応用生態系工学
+  分野: 社会基盤（土木・建築・防災）, 土木環境システム
+  論文: Effective Removal of Geosmin from Aqueous Solution Using Bentonite–Alginate–Ma ／ Application of Activated Carbon/Alginate Composite Beads for the Removal of 2- ／ Influence of Temperature Regimes on the Production of 2‐MIB and Geosmin by Pse ／ The effect of salinity on Myriophyllum sp. “Roraima” and Microcystis aeruginos
+  科研費: 藍藻に対する次世代型環境ストレス評価手法の開発とカビ臭対策の新技術への展開 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 201 ／ 環境ストレス指標による高潮災害脆弱島嶼部のマングローブ林再生技術の開発 日本学術振興会, 科学研究費助成事業, 国際共同研究加速基金(国際共 ／ 藍藻の強光ストレスに対する反応の解明と強光阻害を用いたアオコ対策法の開発 日本学術振興会, 科学研究費助成事業, 若手研究, 2018年04
+#26 川本 健 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[社会・自然]度49
+  KW: 土壌科学、廃棄物管理及びリサイクル、地盤環境工学
+  分野: 環境・農学, 環境負荷低減技術、保全修復技術 | 自然科学一般, 大気水圏科学 | 社会基盤（土木・建築・防災）, 地盤工学, 地盤環境工学 | 環境・農学, 循環型社会システム
+  論文: Thermal Conductivity and Volumetric Heat Capacity of Recycled Concrete Aggrega ／ Calibration of time–domain reflectometry (TDR–315H) sensor for volumetric wate ／ Research on the clogging phenomenon of pervious concrete using recycled aggreg ／ Unsaturated hydraulic properties of recycled concrete aggregates blended with 
+  科研費: 建設発生土の有効利用促進に向けた石灰改良土のコーン指数とCBRの相関性に関する研究 一般社団法人全国建設発生土リサイクル協会, 受託研究,  ／ ベトナム廃棄物処分場環境汚染防止に向けた適正技術開発 国立研究開発法人 科学技術振興機構, さくら招へいプログラム, A. 科学技術体験コー ／ ベトナムにおける廃棄物処分場環境汚染防止のための適正技術開発 国立研究開発法人 科学技術振興機構, さくら招へいプログラム, A. 科学技術
+#27 五十嵐 善哉 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度25
+  KW: 河岸侵食、植生水理、洪水流、河床変動、河川工学、水工学
+  分野: 社会基盤（土木・建築・防災）, 土木環境システム | 社会基盤（土木・建築・防災）, 水工学
+  論文: 堤防裏法尻への杭打設が複層構造基礎地盤におけるパイピング現象に与える影響 真中 蒼惟; 我妻 大誠; 田中 規夫; 五十嵐 善哉 土木学会論文集, 巻：82 ／ 堤防裏法尻部の縦ドレーン工の越水に対する洗掘深低減効果に関する実験的研究 関根 健斗; 田中 規夫; 五十嵐 善哉; 加藤 北人; 武田 琢真 土木学会論文 ／ 河道内樹木群への浮遊物捕捉に起因する大規模渦発生条件に関する実験的検討 五十嵐 善哉; 田中 規夫; 内海 紗和; UMAR Shehzad 土木学会論文集 ／ 非定常動水勾配条件下におけるパイピング現象の地盤緩み挙動による発達過程の解明 真中蒼惟; 田中規夫; 五十嵐善哉 第13回河川堤防技術シンポジウム論文集, 
+  科研費: 流量・土砂供給条件に対する砂州河道の応答とそれに伴う橋脚洗掘現象を扱うための混合粒径河床変動解析モデルの提案 河川基金助成事業, 2024年 ／ 計画規模の洪水において河道内植生等が河岸浸食リスクに与える影響の検討 河川基金助成事業, 2021年04月01日 - 2022年03月31日 ／ 平面二次元分散波方程式を用いた洪水流・河床変動解析モデルの開発 研究活動スタート支援, 2020年04月01日 - 2022年03月31日
+#28 藤野 毅 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[人・社会・自然]度51
+  KW: 
+  分野: 
+  論文: Effects of Ionophore Antibiotic Monensin Under Varying Temperatures on Seedlin ／ Effects of ultrafine bubble water on acute metal toxicity in the non-biting mi ／ Influence of Ultrafine Bubbles (UFBs) on Cadmium Toxicity in Polypedilum nubif ／ Ultrafine Bubble Irrigation Enhances Early Growth and Antioxidant Activity of 
+  科研費: 安定した付加価値の実現を目指した電気分解-凝集処理による家畜ふん尿の堆肥化 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 202 ／ 照葉樹林帯の生活科学－ミャンマー山岳地域チン州における資源利用特性と植生の関係－ 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 東南アジアをモデルフィールドとした大気汚染粒子の粒径別特性化と雨水移行現象の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#29 党 紀 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[自然]度21
+  KW: 深層学習、維持管理、鋼構造、橋梁工学、耐震工学、構造工学
+  分野: 社会基盤（土木・建築・防災）, 構造工学、地震工学
+  論文: Low-temperature effect on seismic life-cycle cost estimation for isolated high ／ Seismic risk assessment of isolated highway bridges with high damping rubber b ／ Experimental validation of durable silicone elastomers for high-ductility seis ／ Low-temperature effect on seismic performance of isolated highway bridges with
+  科研費: 簡易3次元計測技術を活用した構造物管理に関する研究 首都高速道路, 共同研究, 2024年04月 - 2026年03月 党紀, 埼玉大学,  ／ 人間と AI 協働型画像損傷セグメンテーションの開発 国土交通省, 技術(シーズ)マッチング 取組 2:DX 推進による建設現場の生産性向上 ／ 橋梁点検の自動化のための UAV 撮影と3D 損傷認識手法の開発 新エネルギー・産業技術総合開発機構(NEDO), 「官民による若手研究者発
+#30 長田 昌彦 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科／研究機構 総合技術支援センター | 自動:層[社会・自然]度34
+  KW: 岩盤割れ目, 浸透特性, サンゴ, 変質、岩石, せん断, 浸透, 可視化、岩石, 地盤材料, 乾燥変形現象、浸透、力学、岩盤、岩石
+  分野: 社会基盤（土木・建築・防災）, 地盤工学
+  論文: Simple Shear Test of Prismatic Rock Specimens and Influence of Specimen Shape  ／ One-dimensional evaporation-driven moisture flux in transversely isotropic tuf ／ 一軸試験による岩石の面内等方弾性および異方性主軸の特定方法 中島 永理; 佐藤 礁; 富樫 陽太; 畠山 健; 船山 稜真; 長田 昌彦 岩盤力学に関するシ ／ 防災DX時代における行政の意思決定を支援するための新たな情報可視化アプローチの開発と実践 五十嵐善哉; 内村太郎; 長田昌彦; Goit Shekhar C
+  科研費: 不飽和堆積岩の変形異方性を特定する技術の開拓，強度異方性特定への拡張とモデル化 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ 大気圧変動を外力とした原位置岩盤の浸透特性評価手法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04月01日  ／ 膨潤性岩盤を対象としたマルチスケール・マルチフィジックス岩盤力学の展開 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2016年
+#31 松本 泰尚 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科／副学長 | 自動:層[人・社会・自然]度51
+  KW: 構造動力学、橋梁振動、環境振動、人体振動、低周波音、振動工学
+  分野: 社会基盤（土木・建築・防災）, 構造工学、地震工学 | 社会基盤（土木・建築・防災）, 建築環境、建築設備
+  論文: Differences in subjective responses to traffic-induced vibration and noise in  ／ 大型車の隊列走行が高架橋の振動特性に及ぼす影響 深田宰史; 森辰明; 岩吹啓史; 佐野泰之; 松本泰尚; 上明戸昇 構造工学論文集A, 巻：71A , 開始 ／ An investigation of the effect of vibration duration on the evaluation of subj ／ トラック隊列走行による高架橋の振動制御 鋼板桁橋における2台隊列走行の制御条件の検討 佐野泰之; 森辰明; 岩吹啓史; 深田宰史; 松本泰尚; 上明戸昇 騒
+  科研費: 道路交通・鉄道により同時発生する環境振動・騒音の評価 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月01日 -  ／ Load Ratingによる既設橋の維持管理手法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月01日 - ／ 橋梁振動に起因する周辺地域の環境振動の評価法 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2018年04月01日 - 2022
+#32 蔭山 健介 | 理工学研究科 機械科学部門／工学部 機械工学・システムデザイン学科 | 自動:層[自然]度21
+  KW: センサ、エレクトレット、アコースティック・エミッション、生物のアコースティック・エミッション、生体のアコースティック・エミッション、非破壊評価、超音波、音響
+  分野: ものづくり技術（機械・電気電子・化学工学）, 電気電子材料工学 | ナノテク・材料, 構造材料、機能材料 | 環境・農学, 環境負荷低減技術、保全修復技術 | 環境・農学, 環境影響評価 | 環境・農学, 農業環境工学、農業情報工学
+  論文: Diagnosis and Robust Formulations of Physics-Informed Neural Networks for Thin ／ Molecular Dynamics Study on Effect of Contamination on Mechanical Properties o ／ Effects of different loading methods in molecular dynamics on deformation beha ／ 藻類培養槽における光合成に起因するAEの検出と培養条件がAE発生挙動に及ぼす影響 福田 航大; 蔭山 健介 電気学会論文誌Ｅ（センサ・マイクロマシン部門誌）
+  科研費: 水分移動時に生じる音響放射を用いた土壌の水はけ診断と作物栽培への応用 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 2024 ／ 茎と根の音響放射の同時測定が可能なセンサの開発による植物体内水の動態評価 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024 ／ 振動防除システムの構築：振動による樹木害虫の検知と行動制御 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), 202
+#33 小室 孝 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[自然]度17
+  KW: 拡張現実感、ユーザーインターフェース、コンピュータビジョン、画像センシング
+  分野: 情報通信, 知能ロボティクス | 情報通信, 知覚情報処理
+  論文: Design and Implementation of an Augmented Reality Tangible Game Utilizing Ever ／ Distant Mid-Air Interaction via Accurate Gaze and Hand Posture Estimation with ／ Deformation-based Visual Feedback for Grasping Manipulation of 3DUI Components ／ VR Remote Magnified Viewing System Using an Ultrafast Pan-Tilt Camera Daisuke 
+  科研費: 3次元情報を活用した非接触型指静脈認証に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月01日 - 2 ／ 質感再現のための任意視点画像生成ネットワーク 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2022年04月01日 - 2025 ／ 非接触型指静脈認証の適用範囲拡大に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04月01日 - 2023
+#34 渡部 康平 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[自然]度17
+  KW: 情報ネットワーク、生成AI、インターネット、ネットワーク、プロトコル、モバイルネットワーク、ネットワークプロトコル、通信システム、QoS、ネットワーク計測、通信品質
+  分野: 情報通信, 情報ネットワーク | 情報通信, 知能情報学 | 情報通信, 数理情報学
+  論文: Revisiting Information Diffusion Beyond Explicit Social Ties: A Study of Impli ／ A Feedback-Enhanced Graph Generative Model With Tunable Features Takahiro Yoko ／ Extraction of Research Objectives, Machine Learning Model Names, and Dataset N ／ DiffuPac: Contextual Mimicry in Adversarial Packets Generation via Diffusion M
+  科研費: 通信データの生成技術から開く想定外の事象を検出・予測可能なシステムの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023 ／ 通信データ独占を克服するための疑似データ生成プラットフォームの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04 ／ インポータンスサンプリングの拡張による実ネットワークの高精度品質計測技術の開発 日本学術振興会, 科学研究費補助金 若手研究, 2018年0
+#35 岩崎 慶 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[自然]度21
+  KW: レンダリング、リアルタイムレンダリング、グラフィクス、GPU、BRDF、イメージベースレンダリング
+  分野: 情報通信, エンタテインメント、ゲーム情報学 | 情報通信, 知覚情報処理 | 情報通信, 高性能計算
+  論文: Double/Triple-Axis Moments for Real-time Area Light Shading Xu Mingrui; Kei Iw ／ Spherical Lighting with Spherical Harmonics Hessian Kei Iwasaki; Yoshinori Dob ／ Importance Sampling of BCSDF Derivatives Wang, Lei; Iwasaki, Kei EG 2025 - Sho ／ Two-Stage Optimization for Fitting Parameters of Measured Isotropic Spectral B
+  科研費: コンピュータグラフィックスにおける結晶のデザインに関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月 - ／ 計測スペクトラルBRDFの解析・編集・推定による高精細な質感表現 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月 ／ 計測スペクトラルBRDFの解析・編集・推定による高精細な質感表現 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月
+#36 塩田 達俊 | 理工学研究科 数理電子情報部門／工学部 電気電子物理工学科 | 自動:層[自然]度21
+  KW: 
+  分野: ものづくり技術（機械・電気電子・化学工学）, 計測工学
+  論文: Dispersion-based interference fringe-order discrimination for long-range singl ／ Sample integrated laser for optical thickness measurement using single-shot in ／ Direct combinational measurements of the electron density and electric field i ／ 光コムによる表面形状計測技術-非接触インライン全数検査を目指して 塩田 達俊 検査技術, 巻：P2411-06 , 開始ページ：7 , 終了ページ：16 ,
+  科研費: 産業と医療へ展開する高速・非接触光３次元形状検査装置の開発と事業化 国立研究開発法人科学技術振興機構, IJIE-GAPファンドプログラム2 ／ 周波数領域光相関法と超高速フレーム技術による３次元シングルショット計測の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ フェムト秒-ナノ秒の広時間領域ワンショット光任意波形計測法の研究 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 2025年0
+#37 國岡 春乃 | 理工学研究科 数理電子情報部門／工学部 電気電子物理工学科 | 自動:層[自然]度17
+  KW: 
+  分野: 
+  論文: Thermoelectric Modules Incorporating MgAgSb and Mg 3 (Sb,Bi) 2 Synthesized Usi ／ Calculation of the thermoelectric properties of semiconducting α -SrSi 2 doped ／ Fabrication of an α-SrSi2 chip compacted by plasma-activated sintering using m ／ Melt growth of crystalline α-SrSi2 by the vertical Bridgman method and its the
+  科研費: ありふれた元素で構成され低温度域(100~300℃)で動作する熱電池の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 202 ／ 循環型社会に適応する環境低負荷かつ工業化に適した手法で作製する熱電池の開発 日本学術振興会, 科学研究費助成事業, 若手研究, 2023年0
+#38 長谷川 有貴 | 理工学研究科 数理電子情報部門／工学部 電気電子物理工学科 | 自動:層[社会・自然]度30
+  KW: 嗅覚センサ、栽培環境制御、果実熟度評価、植物工場、味覚センサ、植物生体電位
+  分野: ものづくり技術（機械・電気電子・化学工学）, 計測工学
+  論文: Development and Miniaturization of a Measurement System for Plant Bioelectric  ／ 植物生体電位を用いた盆栽の生理活性評価に与える周囲環境要因の影響 山田 智裕; 長谷川 有貴 電気学会論文誌Ｅ（センサ・マイクロマシン部門誌）, 巻：145 ／ 植物生体電位測定システムの小型化と 薬用植物の有効成分含有量評価への応用 安達 希起; 内田 秀和; 長谷川有貴 電気学会論文誌Ｅ（センサ・マイクロマシン部 ／ Effect of Annealing Treatment on Sensing Response of Inorganic Film Taste Sens
+  科研費: 単分子多反応検出モデルに基づく高感度匂いセンサの研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月01日 -  ／ 単分子多反応検出モデルに基づく高感度匂いセンサの研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月01日 -  ／ 植物生体電位応答を利用した植物工場内の環境管理・制御システムの開発（国際共同研究強化） 日本学術振興会, 科学研究費助成事業, 国際共同研究
+#39 稲田 優貴 | 理工学研究科 数理電子情報部門／工学部 電気電子物理工学科 | 自動:層[自然]度17
+  KW: 
+  分野: ものづくり技術（機械・電気電子・化学工学）, 電力工学
+  論文: Direct Combinational Measurements of the Electron Density and Electric Field i ／ Turbulent self-quenching mechanism of high-temperature-gradient arc plasma in  ／ Two-dimensional spectroscopic measurement of hot air gas and residual arc for  ／ Experimental comparison of arc resistance and current limiting rate in low-cur
+  科研費: 究極の可視化技術と非再現性を活用した革新的な活性種生成法の創出 科学技術振興機構, 戦略的な研究開発の推進 創発的研究支援事業, 2025年 ／ 脱SF６ガス絶縁開閉機器を対象とした革新的消弧技術の開発 国立研究開発法人 新エネルギー・産業技術総合開発機構, 官民による若手研究者発掘支 ／ 高電圧直流遮断用ヒューズを実現する液体・固体複合型アーク消弧媒体の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年
+#40 辻 俊明 | 理工学研究科 数理電子情報部門／工学部 電気電子物理工学科 | 自動:層[自然]度21
+  KW: 力制御、モーションコントロール、ロボティクス
+  分野: 情報通信, 知能ロボティクス | ものづくり技術（機械・電気電子・化学工学）, 制御、システム工学 | ものづくり技術（機械・電気電子・化学工学）, 電力工学 | 情報通信, 機械力学、メカトロニクス | 情報通信, ロボティクス、知能機械システム
+  論文: Unsupervised motion primitive identification under translational physical cons ／ Volitional modulation of beta-band EMG coherence through frequency-specific ne ／ Force Generative Imitation Learning: Bridging Position Trajectory and Force Co ／ Stability Analysis of Admittance Control Using Asymmetric Stiffness Matrix Y. 
+  科研費: 人の主体感覚を損ねない人間中心の人間-AI-機械三者関係の計測と実装 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2025年0 ／ 多感覚統合に基づく道具のマニピュレーション 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025年04月 - 2028年03月 ／ 二重過程理論に基づく研磨技能の模倣学習の研究開発 NEDO, NEDO先導研究プログラム／新産業・革新技術創出に向けた先導研究プログラム, 
+#41 豊田 正嗣 | 理工学研究科 生命科学部門／理学部 分子生物学科 | 自動:層[自然]度25
+  KW: 
+  分野: ライフサイエンス, 植物分子、生理科学
+  論文: Size–curvature constraint in the closing motion of Venus flytrap leaves Michik ／ Long-Range Signals Built upon Plant Structural Continuity Hiraku Suda; Takuma  ／ Humidity-driven ABA depletion determines plant-pathogen competition for leaf w ／ MSL10 is a high-sensitivity mechanosensor in the tactile sense of the Venus fl
+  科研費: 豊田植物感覚プロジェクト 科学技術振興機構, ERATO, 2024年10月 - 2030年03月 豊田正嗣, 研究代表者 ／ 植物の匂い受容シグナル伝達機構の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2024年04月 - 2028年03月 豊田 ／ 植物の活動電位発生伝搬機構の分子基盤解明と進化過程推定 日本学術振興会, 科学研究費助成事業, 特別推進研究, 2021年05月 - 202
+#42 西山 佳孝 | 理工学研究科 生命科学部門／理学部 分子生物学科 | 自動:層[自然]度25
+  KW: 光合成、環境応答、酸化ストレス、タンパク質合成、レドックス制御、赤潮藻類、藻類バイオ燃料
+  分野: ライフサイエンス, 植物分子、生理科学
+  論文: Overexpression of endogenous galactolipases and an efflux transporter enhances ／ Crucial importance of the chirality of phosphatidylglycerol for growth and pho ／ Importance of cysteine residues in the C-terminal region of PGRL1 for PSI phot ／ Elongation factors regulate the repair of photosystem II oxido-reductively Yos
+  科研費: Bio-Digital Transformation (バイオDX)産学共創拠点 科学技術振興機構, 産学が連携した研究開発成果の展開 研究 ／ 赤潮形成藻シャットネラ属の光合成環境適応機構 日本学術振興会, 科学研究費助成事業, 学術変革領域研究(A), 2024年04月01日 -  ／ ジオラマ・パノラマ環境下における有害赤潮藻の集積アルゴリズムの解明 日本学術振興会, 科学研究費助成事業 学術変革領域研究(A), 学術変革
+#43 小川 哲史 | 理工学研究科 生命科学部門／理学部 分子生物学科 | 自動:層[自然]度17
+  KW: 植物、分子生物学、遺伝学、植物-生物間相互作用、環境応答、シグナル伝達、シグナルクロストーク、カリキン、植物ホルモン、植物免疫、菌根共生、ストリゴラクトン、電気生理学、寄生植物
+  分野: ライフサイエンス, 植物分子、生理科学 | ライフサイエンス, 応用分子細胞生物学 | ライフサイエンス, 分子生物学 | ライフサイエンス, 遺伝学 | ライフサイエンス, 細胞生物学, 電気生理学 | 環境・農学, 植物保護科学
+  論文: Long-Range Signals Built upon Plant Structural Continuity Satoshi Ogawa Annual ／ Ethylene promotes SMAX1 accumulation to inhibit arbuscular mycorrhiza symbiosi ／ Dominant-negative KAI2d paralogs putatively attenuate strigolactone responses  ／ Strigolactones in Rhizosphere Communication: Multiple Molecules With Diverse F
+  科研費: KAI2 ligandシグナルが関与する植物ホルモン間クロストークの解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025 ／ Identification of biosynthetic genes for a novel signaling molecule th ／ Identification of biosynthetic genes for a novel signaling molecule th
+#44 日原 由香子 | 理工学研究科 生命科学部門／理学部 分子生物学科／研究機構 科学分析支援センター | 自動:層[自然]度17
+  KW: 転写制御、代謝、光合成、環境順化、シアノバクテリア
+  分野: ライフサイエンス, 植物分子、生理科学
+  論文: The SOS response and functional diversification of the transcription factor Le ／ Light-induced increase in the steady-state chlorophyll fluorescence in cyanoba ／ Accumulation of Acyl Plastoquinol and Triacylglycerol in Six Cyanobacterial Sp ／ Partner-switching components PmgA and Ssr1600 regulate high-light acclimation 
+  科研費: 制御系の進化から解き明かす始原的光合成超分子の環境適応原理 日本学術振興会, 科学研究費助成事業, 学術変革領域研究(A), 2023年04 ／ 光合成ユビキティ：あらゆる地球環境で光合成を可能とする超分子構造制御 日本学術振興会, 科学研究費助成事業, 学術変革領域研究(A), 20 ／ シアノバクテリアのパートナースイッチング制御系による環境応答機構の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2019年
+#45 川合 真紀 | 理工学研究科 生命科学部門／理学部 分子生物学科／副学長 | 自動:層[自然]度21
+  KW: 一次代謝、分子育種、NAD(P)(H)代謝、環境ストレス応答
+  分野: ライフサイエンス, 植物分子、生理科学
+  論文: Genetic defects in the CDP-choline pathway for phosphatidylcholine biosynthesi ／ Identification of CCR4C as a chloroplast-localized NADP(H) phosphatase regulat ／ The rice BRITTLE CULM 4 gene encodes a membrane protein affecting cellulose sy ／ Cnb proteins affect the intracellular 2-MIB retention in heterologous gene exp
+  科研費: 光合成の多様性を支える電子受容体NADP供給系の変容 日本学術振興会, 科学研究費助成事業, 学術変革領域研究(A), 2024年04月01 ／ 植物環境応答におけるNAD(P)(H)代謝ネットワーク制御の分子基盤 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年0 ／ 植物環境応答におけるNAD(P)(H)代謝ネットワーク制御の分子基盤 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年0
+#46 武田 博明 | 理工学研究科 物質科学部門／工学部 応用化学科 | 自動:層[自然]度21
+  KW: 結晶材料化学
+  分野: ナノテク・材料, 無機物質、無機材料化学 | ナノテク・材料, 無機材料、物性 | ナノテク・材料, 応用物性
+  論文: Micro pulling down melt solidification of Co-doped Al2O3-YAG binary and Al2O3- ／ Column-like La arrangement in (Li, La)NbO3 lithium ion conductor unveiled by x ／ Growth and High Temperature Electromechanical Properites of Calsium-Based Meli ／ Europium-doped Calsium Scandate as Fast Red-NIR Phosphor: Solid-State Synthesi
+  科研費: 新シンチレータ材料開発で目指すリアルタイム遠隔α-γ-n弁別線量モニタの実現 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ ケイ酸塩系新圧電結晶の結晶構造に基づく材料設計と高温振動子の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月 ／ ケイ酸塩系新圧電結晶の結晶構造に基づく材料設計と高温振動子の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月
+#47 齋藤 伸吾 | 理工学研究科 物質科学部門／工学部 応用化学科 | 自動:層[自然]度21
+  KW: ゲル電気泳動、蛍光プローブ、腐植物質、アクチノイド、金属タンパク質、DNAアプタマー、HPLC、反応速度論、金属錯体、キャピラリー電気泳動
+  分野: ナノテク・材料, 分析化学
+  論文: Separation of Permanent Gases by Surface-Bubble-Modulated Liquid Chromatograph ／ Reliable Post-SELEX Design of Promising Bivalent Aptamers through the Systemat ／ キャピラリー電気泳動1 ラウンド選抜法によるDNA アプタマー配列データのAI解析 齋藤伸吾 ぶんせき, 巻：11 , 開始ページ：404 , 終了ページ： ／ Cooperativity between coordinative unsaturated Fe( iii ) and aryl-π electrons 
+  科研費: DNAアプタオミクスに基づく物質暗号化と機能性分子創製 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025年04月 - 20 ／ 天然有機物の非抽出・非破壊分析を可能にする固体EEM分光法の新規開拓 日本学術振興会, 科学研究費助成事業, 挑戦的研究(開拓), 2024 ／ 新規の微生物モニタリング技術による未成熟な浄水プロセスの革新 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2024年04月01
+#48 川村 隆三 | 理工学研究科 物質科学部門／理学部 基礎化学科 | 自動:層[自然]度17
+  KW: 生体材料、モータータンパク質、高分子科学、化学、生物物理
+  分野: ナノテク・材料, ナノバイオサイエンス
+  論文: Developmental emergence of spatiotemporal coordination in cerebellar Purkinje  ／ Autonomous Chemo-mechanical Oscillations in Crosslinked Filamentous-Actin Gels ／ Possibility of enantioselective optical force exerted on chiral crystalline cl ／ Enantioselective Optical Force as a Potential Cause of a Large Chiral Bias in 
+  科研費: 微小管-キネシン多分子系のゲル化による協同的駆動現象の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月01日 ／ レーザー技術による機能性分子の秩序構造形成制御 日本学術振興会, 科学研究費助成事業 国際共同研究加速基金(国際共同研究強化(B)), 国際 ／ モータータンパク質駆動型揺らぎプロセッサの創成 JKA, 研究補助（複数年）, 2021年04月 - 2023年03月 川村隆三, 埼玉大学
+#49 瀬山 紀子 | ダイバーシティ推進センター／人文社会科学研究科 | 自動:層[人・社会]度57
+  KW: 公務非正規、災害女性学、非正規、障害、ジェンダー
+  分野: 人文・社会, 社会学, ジェンダー
+  論文: 日本における公務非正規をめぐる現状と課題 公務非正規女性全国ネットワークの活動を通して 瀬山紀子 国際労働ブリーフ（韓国語）, 巻：25 , 号：5 , 開 ／ 障害学の展開に学び、障害学を広げていくために—特集 第21回大会 大会校企画シンポジウム 障害学研究20号『障害学の展開』合評会 瀬山 紀子 障害学研究 / ／ 特集 ｢私のからだは私のもの｣から始める初期中絶のケア 女性の社会経済的困難と人工妊娠中絶 瀬山 紀子 助産雑誌, 巻：78 , 号：6 , 開始ページ：5 ／ 非正規公務員の雇用安定に向けて 瀬山 紀子; 古川 晶子 労働法学研究会報, 巻：75 , 号：17 , 開始ページ：4 , 終了ページ：7 , 2024年
+  科研費: デジタル・アーカイブを活用した総合的な優生政策史研究 日本学術振興会, 科学研究費助成事業, 基盤研究(S), 2025年04月 - 203 ／ ジェンダー化を伴う公務の非正規化の課題の実証的研究と解決に向けた日韓調査研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20 ／ 公務非正規専門職女性の多様な困難性の実証と問題構造の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月01日 
+#50 武田 ちあき | 教育学部 学校教育教員養成課程 英語講座／教育学研究科 | 自動:層[人・社会]度38
+  KW: ジョゼフ・コンラッド、博物学、進化論、帝国主義、大衆文化、批評理論、学校小説、地域主義、英語方言、児童文学
+  分野: 人文・社会, 英文学、英語圏文学, コンラッド、批評理論、学校小説、児童文学
+  論文: ヘレン・ブラッドレイの世界――イギリスの絵本に見られる児童の社会観―― 武田ちあき 埼玉大学国語教育論叢, 号：28 , 開始ページ：1 , 終了ページ：1 ／ 大学の犯罪――イギリス教育小説に見る政争と策謀―― 武田ちあき 埼玉大学紀要（教育学部）, 巻：74 , 号：2 , 開始ページ：167 , 終了ページ：1 ／ 『見習い物語』の学び方――イギリス18世紀の徒弟とキャリア教育―― 武田ちあき 埼玉大学紀要（教育学部）, 巻：74 , 号：1 , 開始ページ：211 , ／ ミス・リードの高座——英国の随筆と日本の落語の接点に見られる児童観―― 武田ちあき 埼玉大学国語教育論叢, 号：27 , 開始ページ：1 , 終了ページ：1
+  科研費: 
+#51 上野 茂昭 | 教育学部 学校教育教員養成課程 家庭科講座／教育学研究科 | 自動:層[人・社会・自然]度51
+  KW: 冷凍，保存 , 調理 , 成分 , 非加熱 , 農産物 , 機能性 , 物性 , 栄養化学 , ＬＣＡ，誘電特性
+  分野: その他, その他, 家庭科 | 環境・農学, 農業環境工学、農業情報工学 | ライフサイエンス, 食品科学
+  論文: コロナ禍における大学生の対面共食およびオンライン共食の実態ーオンライン食育の可能性を探るー 須藤陽平; 上野茂昭 埼玉大学紀要教育学部, 巻：75 , 号： ／ 地域防災における食領域・住居領域の現状と課題 ―― 家庭科の授業への応用 ―― 上野茂昭; 山内茉莉; 島田玲子; 長拓実 埼玉大学紀要教育学部, 巻：74 ／ 家庭科教育における横断型災害教育のための基礎調査 ―― 風水害被災地の公助および共助の実態 ―― 上野茂昭; 山内茉莉; 長拓実; 島田玲子 埼玉大学紀要教 ／ Effects of High Hydrostatic Pressure on the Distribution of Oligosaccharides, 
+  科研費: 冷凍食品の再加熱条件による糊化促進影響の研究 民間会社, 2025年04月 - 2026年03月 上野茂昭, 研究代表者 ／ 量子ビームイメージングが拓く食品の超微細構造依存的な品質変化の解明 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), ／ 令和6年度埼玉大学ダイバーシティ推進センター研究補助等雇用支援制度 埼玉大学, 令和6年度埼玉大学ダイバーシティ推進センター研究補助等雇用支
+#52 坂田 桂一 | 教育学部 学校教育教員養成課程 技術・情報講座／教育学研究科 | 自動:層[社会]度21
+  KW: 技術教育
+  分野: 人文・社会, 教科教育学、初等中等教育学, 工業科教育 | 人文・社会, 教科教育学、初等中等教育学, 技術科教育
+  論文: 中学校技術科における砂型鋳造法の提案 深川, 和良; 勝間, 浩也; 大山, 浩毅; 坂田, 桂一 鹿児島大学教育学部研究紀要. 教育科学編, 巻：76 , ／ のこぎりびきにおける作業動作と自己認識の差異 坂田, 桂一; 田原, 佳時 鹿児島大学教育学部研究紀要. 教育科学編, 巻：76 , 開始ページ：95 ,  ／ 技術教育において「技術学を中核」にすることの意味 坂田 桂一 技術教育研究, 巻：83 , 開始ページ：45 , 終了ページ：52 , 2024年07月,  ／ ものづくりの魅力に関するインタビュー手法の考案 岩元悟大; 坂田桂一 日本産業技術教育学会九州支部論集, 巻：29 , 開始ページ：19 , 終了ページ：2
+  科研費: ライフストーリー的アプローチに基づく技術教育に関わる教師の力量形成 日本学術振興会, 科学研究費助成事業 若手研究, 若手研究, 2021年 ／ 技能教授のための力量形成を図る技術科教員養成の研究 日本学術振興会, 科学研究費助成事業 若手研究(B), 若手研究(B), 2016年04 ／ 高校工業科における実習教育の内容等の歴史的分析と教員養成に関する実証的調査研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤
+#53 井上 一道 | 教育学部 学校教育教員養成課程 技術・情報講座／教育学研究科 | 自動:層[社会]度17
+  KW: 自律移動ロボット、レーザ測域センサ、ロボット工学
+  分野: ものづくり技術（機械・電気電子・化学工学）, 制御、システム工学
+  論文: 高専ロボコン2021完全制覇ー 2年連続の優勝＆ロボコン大賞 ー 床井 良徳; 田中 昭雄; SAM ANN RAHOK; 岡田 晃; 伊澤 悟; 増山 知 ／ レーザ反射強度分布の確率密度関数推定に基づく路面状態の識別法の提案 木村 優太郎; 井上 一道; サム アン ラホック 計測自動制御学会論文集, 巻：57  ／ Enhancement of Scan Matching Using an Environmental Magnetic Field. Sam Ann Ra ／ Development of Flexible Cowl Covered Mobile Robot in Consideration with Safety
+  科研費: バリアフリー技術の革新を目指した段差対応型自律移動ロボットの開発 公益財団法人スズキ財団, 2025年度 科学技術研究助成 , 2026年0
+#54 福島 賢二 | 教育学部 学校教育教員養成課程 教育学講座／教育学研究科 | 自動:層[人・社会・自然]度66
+  KW: インクルーシブ教育、well-fare、well-being、公共性、教育条件整備、平等／正義、教育機会保障、ケイパビリティ（capability）、学校外教育（夜間中学、フリースクール、学習支援教室）
+  分野: 人文・社会, 教育学, 〈教育と社会〉学、教育の公共性論、教育条件整備論、基礎教育保障
+  論文: 教育機会確保法における不登校支援－〈生ける法〉のために 福島賢二 季刊 教育法, 号：221 , 開始ページ：18 , 終了ページ：25 , 2024年06 ／ 「個別最適な学び」を通した教育機会の再考と教育行政の課題－アマルティア ・センのケイパビリティ・アプローチを手がかりに 福島賢二 日本教育行政学会年報, 号 ／ 多様性に根ざした「公正」としての「教育」活動の検討（第一部）－地球っ子グループ「てんきりん」の2021年の活動に着目して 福島賢二; 芳賀洋子 埼玉大学紀要 ／ 私事の組織化論を教育の公共性論として発展させる 福島賢二 教育, 号：910 , 開始ページ：60 , 終了ページ：67 , 2021年11月, ［招待有り
+  科研費: ケイパビリティ・アプローチに基づく教育機会保障と教育条件整備に関する実証的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2 ／ ケイパビリティ・アプローチに基づく学校外教育の効果測定と公教育システムのモデリング 日本学術振興会, 科学研究費補助金 基盤研究（C）, 基 ／ 公教育の共同統治を推進する分散型リーダーシップシステムと学習環境調査票の開発研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#55 長嶺 宏作 | 教育学部 学校教育教員養成課程 教育学講座／教育学研究科 | 自動:層[人・社会]度45
+  KW: 教育財政、スタンダードの基づく改革、アカウンタビリティ、アメリカ教育改革の動向、教育行政学、比較教育学
+  分野: 人文・社会, 教育学
+  論文: 「臨時教育審議会設置法」の成立過程に関する研究 長嶺 宏作 日本教育政策学会年報, 号：32 , 開始ページ：211 , 終了ページ：226 , 2025年 ／ 日本教職員組合の国際労働運動－WCOTPの活動を中心として 長嶺 宏作 「戦後日本の教職員組合と社会・文化（その６）」『冷戦体制下の日本における教育労働運動 ／ 教職課程におけるICTを活用した授業 : 時間からの解放 長嶺, 宏作 帝京科学大学教育・教職研究 = Journal of educational res ／ 連邦政府と州の教育政策から捉えるエクイティとエクセレンス—特集 公正とエクセレンスを追求する米国の公立学校改革 長嶺 宏作 アメリカ教育研究 = Ameri
+  科研費: 日本教職員組合と関連組織・団体との関係からみた戦後「革新」勢力の実証的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 202 ／ 1960年代の教育・労働裁判が教育政策に与えた影響に関する実証的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年0 ／ 日本型福祉国家における臨時教育審議会に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月 - 2028年
+#56 飯泉 健司 | 教育学部 学校教育教員養成課程 国語講座／教育学研究科 | 自動:層[人・社会]度30
+  KW: 日本書紀、万葉集、古事記、風土記、古代文学、上代文学
+  分野: 人文・社会, 日本文学
+  論文: 「土地を描く―風土記から歌枕へ」 飯泉健司 国語と国文学, 巻：102 , 号：11 , 開始ページ：18 , 終了ページ：32 , 2025年11月, ［ ／ 『播磨国風土記』と文化圏―山の道、海の道、そして吉備 飯泉健司 古事記年報, 号：67 , 開始ページ：24 , 終了ページ：44 , 2025年03月,  ／ 媒介者たちの視点―風土記を中心に 飯泉健司 日本文学, 巻：74 , 号：3 , 開始ページ：14 , 終了ページ：23 , 2025年03月, ［査読有り ／ 循環する古代文学 飯泉健司 埼玉大学国語教育論叢, 号：28 , 開始ページ：1 , 終了ページ：13 , 2024年10月, ［査読有り］ , ［招待有り
+  科研費: 徐霞客遊記における地の科学思想 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2015年04月01日 - 2019年03月31日 ／ 徐霞客遊記の総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2012年04月01日 - 2015年03月31日 薄井  ／ 近世における風土記受容の総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2008年 - 2010年 橋本 雅之; 神田
+#57 二宮 裕之 | 教育学部 学校教育教員養成課程 算数・数学講座／教育学研究科 | 自動:層[人・社会・自然]度59
+  KW: 科学教育、教科教育学、数学教育学
+  分野: 人文・社会, 教科教育学、初等中等教育学 | 人文・社会, 科学教育
+  論文: 数学的な見方・考え方を働かせる数学的活動－「指導と評価の一体化」のための学習評価－ 二宮裕之 埼玉県算数数学教育研究会中学校部会 数学教育研究協議会用テキス ／ 数学的な見方･考え方を働かせる数学的活動 二宮裕之 埼玉県算数数学教育研究会中学校部会 数学教育研究協議会用テキスト, 巻：50 , 開始ページ：8 , 終 ／ 学習指導案の歴史的変遷とその役割に関する研究-指導案作成における顕在的側面と潜在的側面に着目して- 二宮裕之 全国数学教育学会誌数学教育学研究, 巻：23  ／ 昭和40年代の埼玉県における算数･数学科教員コミュニティの形成 小川正; 二宮裕之 埼玉大学紀要（教育学部）, 巻：65 , 号：2 , 開始ページ：109
+  科研費: 数学教育における潜在的要因、及び潜在的授業力に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月01日  ／ 次世代の日本型のSTEMリテラシーを育成する学習プログラムに関する総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ 中学校数学科教師の「内在する授業力」を顕在化させる授業改善モデルの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年
+#58 松嵜 昭雄 | 教育学部 学校教育教員養成課程 算数・数学講座／教育学研究科 | 自動:層[人・社会・自然]度55
+  KW: 国際教育協力、総合学習、ICT教育、数学的モデリング、数学教育学
+  分野: 人文・社会, 教科教育学、初等中等教育学
+  論文: 数学的推論力を重視した小学校第５学年「割合」の学習指導法 ― 帰納、 Abduction、演繹の観点から ― 廣瀬, 隆司; 長谷川, 勝久; 齋藤, 昇; ／ 学校教育における数理科学教育のカリキュラム構成モデルーSTEM教育のDisciplinaryモデルとシュワブによるディシプリンの概念を参照して－ 松嵜 昭雄 ／ Identifying the logosblock that composes para-didactic praxeology in mathemati ／ How do lower secondary school students sharing the models tackle in collaborat
+  科研費: 教科教育ターミノロジー世界標準化への国際協働研究：授業研究用語事典算数編の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ Lesson Study 2.0創成への授業記録分析手法国際協働開発研究 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 20 ／ ICT利用を前提とした学校数学と教員養成・研修の数学教育内容の再構築に関する研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基
+#59 松原 和樹 | 教育学部 学校教育教員養成課程 算数・数学講座／教育学研究科 | 自動:層[社会]度17
+  KW: 
+  分野: 自然科学一般, 応用数学、統計数学
+  論文: 中学校における社会批判的オープンエンドな問題の実装ー「グローブの分配」を通して見られる生徒の数学的活動と倫理的推論ー 久保良宏,松原和樹,井上優輝,袴田綾斗 ／ Continuous Flattening of Quadrangular Prisms with All Edges Rigid Except One K ／ Continuous Flattening of Non-convex Quadrangular Pyramids with Every Edge Rigi ／ Maximum numbers of rigid faces and edges in continuous flattening of regular p
+  科研費: 社会批判的オープンエンドな問題による批判的数学的リテラシーの育成に関する実証研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 高等学校数学科における結び目理論援用可能性の実証的検討 公益財団法人 大幸財団, 2025年度 人文・社会科学系学術研究助成, 2025年1 ／ 離散数学を題材とした探究型学習支援システムの構築に関する実証的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04
+#60 中川 律 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[人・社会]度42
+  KW: 
+  分野: 人文・社会, 公法学
+  論文: 学校教育制度の憲法論ーー立法規範としての憲法解釈の意義と課題ーー 中川 律 日本教育法学会年報, 号：55 , 開始ページ：5 , 終了ページ：20 , 2 ／ 教育を受ける権利の意義を突き詰めた憲法解釈の探求 : 野上修市の教育法研究 : 野上修市(のがみしゅういち) 1936年-—教育法学説の継承と革新(第11回 ／ 脈拍で測る生徒の集中度 : プライバシーの権利と教育の自由—特集 憲法問題の見つけ方 中川 律 法学セミナー, 巻：69 , 号：5 , 開始ページ：10  ／ 教育法学の視点から〈国家と教育〉を考える(第3回)日本国憲法と戦後教育改革法制 中川 律 まなぶ, 号：803 , 開始ページ：33 , 終了ページ：36 
+  科研費: 先端技術導入による教育法秩序の構造変容の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年04月01日 - 2027 ／ 戦後憲法学における奥平康弘 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04月01日 - 2023年03月31日 成 ／ 教育における国家の中立性原理の政治哲学的基礎付けと憲法法理化に関する研究 日本学術振興会, 科学研究費助成事業, 若手研究, 2019年04
+#61 清水 亮 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[人・社会]度38
+  KW: 
+  分野: 人文・社会, 日本史
+  論文: 「熊野氏系圖證文譲状写」（「福田文書」）所収の鎌倉期・南北朝期文書再考 清水亮 九州史学, 号：203 , 開始ページ：1 , 終了ページ：26 , 202 ／ 瀬野精一郎の鎮西御家人・武士団研究とその特質 清水 亮 鎌倉遺文研究, 号：56 , 開始ページ：25 , 終了ページ：56 , 2025年10月, ［招待 ／ 鎌倉幕府の地頭請所政策と荘園制 清水 亮 国立歴史民俗博物館研究報告, 号：245 , 開始ページ：91 , 終了ページ：113 , 2024年02月, ［ ／ 東国地頭支配の受容と排除ー肥後国人吉荘と肥前国彼杵荘 清水亮 田中大喜編『中世武家領主の世界 現地と文献・モノから探る』（勉誠出版）, 開始ページ：76 ,
+  科研費: 金刀比羅宮・善通寺関係史料の調査と旧讃岐国丸亀平野における荘園景観の復元研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ 事例の網羅的収集・現地調査による鎌倉幕府御家人重層配置体制の総合的研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C ／ 中世東国武家本領の構造的特質に関する復元的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年04月01日 - 202
+#62 小貫 篤 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[社会]度32
+  KW: 法教育、交渉教育、紛争解決、公共、倫理、公民教育、社会科教育、公民科
+  分野: 
+  論文: シンガポール社会科における法的紛争解決：教科書"Resolving Conflict and Building Peace"の分析から 小貫 篤 公民教育研 ／ 認知バイアスを考慮した領土の学習のあり方－教員への質問紙調査を通して－ 小貫 篤 中等社会科教育研究, 号：44 , 開始ページ：1 , 終了ページ：10  ／ 高等学校公民科における紛争解決教育の理論と方法：私的自治の担い手の育成 小貫 篤 筑波大学教育学系論集, 巻：50 , 号：2 , 開始ページ：14 , 終 ／ 高等学校歴史系科目における紛争解決学習 ー交渉と民事訴訟に着目して－ 小貫篤; 阿部真隆; 傳田佳史; 渡邊優輔 埼玉大学紀要 教育学部, 巻：73 , 号
+  科研費: エージェンシーを発揮し経済ウェルビーイングを分かち合う経済教育プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ 公民教育における紛争解決-私的自治を担う市民育成- 日本学術振興会, 科学研究費助成事業, 2026年度 研究成果公開促進費（学術図書）,  ／ 中・高生の法意識調査に基づく教科横断型中・高一貫法教育カリキュラムの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024
+#63 中井 大介 | 教育学部 学校教育教員養成課程 心理発達支援講座／教育学研究科 | 自動:層[人・社会]度45
+  KW: 特定の他者への信頼感、対人関係への動機づけ、青年期の対人関係、教師―生徒関係
+  分野: 人文・社会, 教育心理学, 学校心理学，発達心理学，パーソナリティ心理学
+  論文: Relationship Between Teachers' Interpersonal Behavior and Students' Motivation ／ 中学生版自己評価動機特性尺度の作成 黒川 雅幸; 原田 宗忠; 中井 大介 日本心理学会大会発表論文集, 巻：89 , 開始ページ：179 , 2025年  ／ 自己評価動機特性と自己注目がアイデンティティ発達に及ぼす影響 原田 宗忠; 中井 大介; 黒川 雅幸 日本教育心理学会総会発表論文集, 巻：67 , 開始ペ ／ 小学校高学年児童および中学生版自己注目尺度の作成 原田 宗忠; 中井 大介; 黒川 雅幸 パーソナリティ研究, 巻：33 , 号：1 , 開始ページ：46 
+  科研費: 人口減少社会における高校魅力化をめぐる現場の実態と論理 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月 - 20 ／ 1人1台端末を活用した生徒理解に基づく課題予防型支援モデルの開発と導入 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年 ／ 教員養成における生徒指導上の諸問題解決のための実践力育成プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2018
+#64 山田 文 | 教育学部 学校教育教員養成課程 心理発達支援講座／教育学研究科 | 自動:層[人・社会]度34
+  KW: コミュニティ心理学、スクールカウンセリング、特別活動、臨床心理学
+  分野: 人文・社会, 臨床心理学
+  論文: 児童における集団宿泊活動への参加を通じた変化とアクティビティおよび楽しみの評価 山田文 日本特別活動学会紀要, 巻：32 , 開始ページ：45 , 終了ペー ／ 障害者イメージ尺度の作成—Development of a new scale of images of people with disabilities  ／ 短期間の集団宿泊活動への参加が小学生のセルフ・コントロールに及ぼす影響—Impact of participation in short term scho ／ 短期間の集団宿泊活動が児童の個人的能力および学級内人間関係に及ぼす影響 山田 文; 伊藤 慎悟; 久田 満 学校メンタルヘルス, 巻：25 , 号：1 , 
+  科研費: 孤立化予防を目的とした男性高齢者のための居場所づくり 日本コミュニティ心理学会, 日本コミュニティ心理学会 2021年度 研究・実践プロジェ
+#65 太田 絵梨子 | 教育学部 学校教育教員養成課程 心理発達支援講座／教育学研究科 | 自動:層[社会]度17
+  KW: 宿題、家庭学習指導、授業改善、学習サイクル、深い学び、概念的理解、学習方略、自己調整学習、認知カウンセリング
+  分野: 人文・社会, 教育心理学, 教授・学習
+  論文: The effect of metacognitive use of learning strategies on student test perform ／ 自学自習を支援する「オンライン学習法講座」の開発と高校での実践―オンライン学習に応じた指導上の工夫とその効果― 植阪 友理; 内田 奈緒; 佐宗 駿; 柴  ／ 数学の概念的理解を評価するテストの提案と実践的検討 ―高校生のつまずきの実態と教師の認識に着目して― 太田絵梨子 教育心理学研究, 巻：69 , 号：2 , ／ 学習における宿題の役割に関する心理学的検討 太田 絵梨子 教育実践学研究, 巻：20 , 号：2 , 開始ページ：27 , 終了ページ：39 , 2019年
+  科研費: 転移可能な実践的指導力を養う教職課程プログラムの実施と多面的評価 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 2023年0 ／ 日々の学習を通じた自己調整スキルの育成ー自己調整サイクルと習得サイクルの接合 基盤研究(C), 2023年04月 - 2026年03月 篠ヶ ／ 学力テストをいかにして授業改善につなげるか：阻害要因の検討から学校での実践まで 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2
+#66 平野 英史 | 教育学部 学校教育教員養成課程 図画工作・美術講座／教育学研究科 | 自動:層[人・社会]度34
+  KW: 美術、工芸、図画工作、教育学、教育史
+  分野: 人文・社会, 芸術実践論, 芸術表現、工芸、鍛金 | 人文・社会, 教科教育学、初等中等教育学, 教育実践史、図画工作科、手工科
+  論文: 伝統建築・伝統工芸の技術と文化の継承に関する匠領域の教育・研究 新妻 淳子; 藤井 尚子; 荒川 朋子; 平野 英史; 小田 伊織; ニイツマ ジュンコ;  ／ 藤五代策による理科的手工教材の研究—著書と雑誌記事の分析を中心に 平野 英史 美術教育学：美術科教育学会誌, 巻：40 , 開始ページ：323 , 終了ペー ／ 安価なコンピュータを用いた小学校教員用理科研修教材の開発 : 公立小学校教員を対象とした研修会のアンケート調査の分析から 小池 守; 杉本 望; 外川 竜成 ／ 図画工作科・体育科の教科横断型教材に関する基礎的研究 : 『小学校学習指導要領』に注目して 赤羽根 直樹; 小池 守; 杉本 信; 平野 英史 帝京科学大学
+  科研費: 
+#67 内田 裕子 | 教育学部 学校教育教員養成課程 図画工作・美術講座／教育学研究科 | 自動:層[人・社会]度45
+  KW: 感性、造形的な見方・考え方、美術教育療法、芸術学、教材開発、美的評価
+  分野: 人文・社会, 教科教育学、初等中等教育学
+  論文: 造形美術活動における『見立て』の教育的意味 内田裕子 埼玉大学紀要（教育学部）, 巻：75 , 号：1 , 開始ページ：70 , 終了ページ：91 , 20 ／ 造形美術活動における「見立て」に関する研究 埼玉大学紀要（教育学部）, 巻：75 , 号：1 , 開始ページ：42 , 終了ページ：69 , 2026年03 ／ 「うまい」と「わからない」美術作品の判断規準に関する研究 内田裕子 埼玉大学教育学部附属教育実践総合センター紀要, 巻：24 , 開始ページ：81 , 終了 ／ 「造形的な見方・考え方」に着目した幼児の鑑賞教育プログラムの考察(2)：鑑賞教育プログラム「作品の見方を知る遊び」の開発 内田裕子 埼玉大学紀要（教育学部）
+  科研費: 「造形的な見方・考え方」を指導する造形・美術教員のための「学習プログラム」の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 個性豊かな子どもを育む小中学校教員養成のための「形学習プログラム」の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2016 ／ 個性豊かな子どもを育む小中学校教員養成のための「色彩学習プログラム」の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 201
+#68 古田 久 | 教育学部 学校教育教員養成課程 保健体育講座／教育学研究科 | 自動:層[人・社会]度34
+  KW: 運動不振、運動発達、運動嫌い、運動学習、バレーボール
+  分野: 
+  論文: 児童のレジリエンスを高める小学校体育授業の研究 山﨑憧羽; 古田 久 埼玉大学紀要(教育学部), 巻：74 , 号：1 , 開始ページ：1 , 終了ページ： ／ バレーボール競技経験者と非経験者における試合の「流れ」の認知の差異 湯浅惇也; 藤山健太; 古田久 埼玉大学紀要(教育学部), 巻：73 , 号：2 , 開 ／ 小学校体育授業における課題志向的アプローチの分析 ―陸上運動ハードル走の階層的分析― 有川秀之; 浅間聖也; 首藤祐太朗; 森田哲史; 古田 久 埼玉大学紀 ／ 男子大学フェンシング選手のアジリティー能力と下肢パワー発揮能力に及ぼすトレーニング効果：—種目間の違いに着目して 梶山 俊仁; 小林 勇気; 相馬 雅樹; 
+  科研費: 運動不振学生の運動能力観に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月01日 - 2026年03月 ／ 運動不振及びDCD研究に基づく運動が苦手な児童に対する学習支援策の検討 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2020年 ／ 自由度の制御から見た運動不振学生の運動制御・学習の特徴 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2016年10月21日 -
+#69 森田 哲史 | 教育学部 学校教育教員養成課程 保健体育講座／教育学研究科 | 自動:層[社会]度25
+  KW: 体育科教育、保健科教育、体育と保健の関連を図る指導
+  分野: 人文・社会, 教科教育学、初等中等教育学, 体育科教育 | 人文・社会, 教科教育学、初等中等教育学, 保健科教育
+  論文: 小学校体育科における高学年版自己調整学習方略尺度の開発 森田哲史; 須﨑康臣 埼玉大学教育学部附属教育実践総合センター紀要, 巻：24 , 開始ページ：73 ／ 内発的動機付け水準下位児童における動機付け数値向上の要因分析：小学6年生のボール運動（ゴール型）の授業実践を通して 石坂晋之介; 小口佑介; 森田哲史; 石 ／ 小学校体育授業において、T型ゴールを使った小学校中学年のゴール型ゲーム教材の開発の検討：自分の学びを自己決定し、運動有能感を高い状態に維持する研究 首藤祐太 ／ 中学校保健体育科における生徒の夢中を引き出す「ベースボール型」の指導法の開発：「ベースボール５」の実践を通して 山田大生; 森田哲史 埼玉大学教育学部附属教
+  科研費: 小中学校における体育と保健の関連を図る系統的な指導による児童生徒の学びとその変容 日本学術振興会, 科学研究費助成事業, 若手研究, 202 ／ 体育と保健の関連を図る指導の構築と児童の学び 日本学術振興会, 科学研究費助成事業, 研究活動スタート支援, 2024年07月 - 2026 ／ 小学校体育授業における運動領域と保健領域の関連を図った指導計画の作成 日本学術振興会, 科学研究費助成事業奨励研究, 2019年04月 - 
+#70 石川 泰成 | 教育学部 学校教育教員養成課程 保健体育講座／教育学研究科 | 自動:層[人・社会]度30
+  KW: 
+  分野: 
+  論文: 内発的動機付け水準下位児童における動機付け数値向上の要因分析 --小学６年生のボール運動（ゴール型）の授業実践を通して-- 石坂 晋之介; 小口 佑介; 森 ／ 日本の小学生(11歳)における体力と運動能力の長期的対比 與儀幸朝; 石川泰成; 高橋修一 International Journal of Environ ／ シンポジウム「体育・保健体育で継承したい文化や学びを考える」 佐藤豊、関伸夫、本多壮太郎、中島寿宏、石川泰成 et al 第13回九州体育・保健体育ネットワ ／ コロナ禍における学習評価を考える 中学校移行期を迎えて 佐藤豊、関伸夫、本多壮太郎、中島寿宏、清田美紀、石川泰成、岩佐知美、宮田幸治、後藤真一郎、高橋修一、
+  科研費: 運動不振及びDCD研究に基づく運動が苦手な児童に対する学習支援策の検討 基盤研究(C), 2022年04月01日 - 2024年03月01日 ／ わが国の現職体育教師教育に向けたアクション・リサーチ型研修プログラムの開発 基盤研究（Ｂ）, 2012年04月01日 - 2014年03月3
+#71 中島 雅子 | 教育学部 学校教育教員養成課程 理科講座／教育学研究科 | 自動:層[人・社会]度42
+  KW: メタ認知、教師教育・教員養成、教育方法学、自己評価、OPPA（一枚ポートフォリオ評価）論、理科教育
+  分野: 人文・社会, 教育学, 教育評価 自己評価 OPPA 資質・能力 学習・授業改善 理科教育
+  論文: 理科教育における「Assessment as Learning」を促す「フィードバック」に関する研究 : 東井義雄の教育実践に着目して 岩本祐弥; 中島雅子 ／ 自己評価による理論と実践の融合 ─ OPPA論を中心として─ 中島雅子 教育目標・評価学会紀要, 号：34 , 開始ページ：27 , 終了ページ：34 ,  ／ OPPA論に基づいた「学習目標」の形成に注目した資質・能力の育成に関する研究 平田朝子; 中島 雅子 教育目標・評価学会紀要, 号：32 , 開始ページ：4 ／ 理科教育における「主体的な学び」に関する研究 _―OPPA論を活用した教職大学院生の力量形成を中心として― 山田将也; 中島 雅子 埼玉大学紀要 教育学部紀
+  科研費: 理科教育における資質・能力の育成を促す自己評価を活かした教師教育プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 理科教育おける自己評価を活用した資質・能力を育成する教育方法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04 ／ 理科教育おける自己評価の「問い」を活用した資質・能力を育成する教育方法の開発研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基
+#72 小倉 康 | 教育学部 学校教育教員養成課程 理科講座／教育学研究科 | 自動:層[人・社会]度42
+  KW: 教育評価、科学技術政策、科学教育、科学コミュニケーション、理科教育、授業研究、科学リテラシー、カリキュラム
+  分野: 人文・社会, 科学教育, 理科教育、科学教育関連
+  論文: 中学生に理科が関わる諸課題の解決に関わる多様な職業を認識させるカードゲームを用いた授業の開発 古谷春樹; 小倉康 日本科学教育学会研究会研究報告, 巻：40 ／ 知っている知識を使える知識へと転移させる理科指導 －中学校第3 学年「仕事の原理」で日常生活の道具を再現する活動を通じて－ 橋本直希; 小倉康 日本科学教育 ／ 中学生の科学メディアリテラシーを育成するための簡便なチェックリストの検討 中村天駿; 小倉康 日本科学教育学会研究会研究報告, 巻：40 , 号：5 , 開 ／ 自分の将来と理科を結びつけ，理科を学ぶ意義の認識を促す理科指導法に関する一考察 川越皆輝; 小倉康 日本科学教育学会研究会研究報告, 巻：40 , 号：5 
+  科研費: 中核的理科教員を活用した理科授業力向上オンライン研修プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年0 ／ 中核的理科教員を活用した理科授業力向上オンライン研修プログラムの開発 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究(B) ／ 中核的理科教員を活用した地域理科教育のシステミックリフォームの研究 基盤研究(B), 2016年 - 2019年 小倉 康, 研究代表者 競
+#73 大朝 由美子 | 教育学部 学校教育教員養成課程 理科講座／教育学研究科 | 自動:層[人・社会・自然]度48
+  KW: 
+  分野: 自然科学一般, 宇宙惑星科学 | 自然科学一般, 天文学 | 人文・社会, 科学教育 | 人文・社会, 教科教育学、初等中等教育学 | 人文・社会, 高等教育学
+  論文: A deep NIR survey of very low-mass objects in the R CrA region T. Kanai; Y. Oa ／ A Novel Survey for Young Substellar Objects with the W -band Filter. VII. Wate ／ The possible long-term periodic variability of the extremely luminous quasar W ／ Chromospheric activities of pre-main-sequence stars Mai Yamashita; Yoichi Itoh
+  科研費: ポストTタウリ型星の観測 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2022年04月 - 2027年03月 伊藤 洋一; 大 ／ 大学間連携による光赤外線天文学研究教育ネットワーク事業 自然科学研究機構, 2012年04月 - 2026年03月 大朝由美子, 研究代表者 ／ 汎用性の高い小型全天カメラシステムの開発と天文/気象観察実験教育プログラムの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 
+#74 日比野 拓 | 教育学部 学校教育教員養成課程 理科講座／教育学研究科 | 自動:層[社会]度21
+  KW: 教材開発、科学教育、教育工学、自然免疫、ウニ、棘皮動物
+  分野: ライフサイエンス, 進化生物学 | 人文・社会, 科学教育
+  論文: Identification of an antibacterial polypeptide in mouse seminal vesicle secret ／ Development of the coelomic cavities in larvae of the living isocrinid sea lil ／ Deletion of a Seminal Gene Cluster Reinforces a Crucial Role of SVS2 in Male F ／ Cidaroids, clypeasteroids, and spatangoids: Procurement, culture, and basic me
+  科研費: 科学と人間生活との関わりを理解し生きる力を育む教材開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年04月01日 - ／ ウニの後胚発生機構の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2018年04月01日 - 2021年03月31日 美濃 ／ 免疫システムと社会をつなぐ教材の開発と普及 日本学術振興会, 科学研究費補助金(基盤研究(C)), 2017年04月 - 2020年03月 
+#75 三浦 直行 | 教育学部 附属教育実践総合センター／教育学研究科 | 自動:層[社会]度17
+  KW: 教員養成、教師教育、国語教育
+  分野: 人文・社会, 教育学
+  論文: 「深い学び」につながる学習指導を目指して 三浦 直行 研究紀要（埼玉大学教育学部附属中学校）第54集, 開始ページ：11 , 終了ページ：18 , 2018 ／ 表現力を育む国語科の授業（ＩＣＴ機器の活用） 三浦 直行 研究紀要（埼玉大学教育学部附属中学校）第51集, 開始ページ：1 , 終了ページ：8 , 2015 ／ 言語活動の充実を目指す授業づくり～他教科との連携・ＩＣＴの活用を視野に入れて～ 三浦 直行 研究紀要（埼玉大学教育学部附属中学校）第50集, 開始ページ：4 ／ 「枕草子」論～読者意識と男性観～ 三浦 直行 卒業論文, 2002年
+  科研費: 
+#76 齋藤 千景 | 教育学部 養護教諭養成課程 学校保健学講座／教育学研究科 | 自動:層[人・社会]度42
+  KW: 養護実践、学校保健、養護学、ケースメソッド
+  分野: ライフサイエンス, 栄養学、健康科学 | 人文・社会, 教育社会学
+  論文: 起立性調節障害による概日リズム障害に対する治療 光藤尚; 齋藤千景 日本自律神経学会雑誌, 巻：62 , 号：3 , 開始ページ：86 , 終了ページ：88 ／ 起立性調節障害（体位性頻脈症候群）の最近の話題 光藤尚; 齋藤千景 日本自律神経学会雑誌, 巻：62 , 号：3 , 開始ページ：80 , 終了ページ：81 ／ 養護教諭からみた外国につながる児童生徒の健康課題と学校生活の課題 竹鼻ゆかり; 齋藤千景; 見世千賀子; 齋藤ひろみ 東京学芸大学紀要（芸術・スポーツ科学系 ／ 医教連携による小学6年生に対する親準備教育・児童虐待予防プログラムの開発にむけて 是松聖悟; 吉川はるな; 安藤俊彦; 細川,寺薗; 関由起子; 西尾尚美;
+  科研費: 教員の危機管理能力の向上を実現する教育プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月01日 - ／ 「チーム学校」による心身緊急時等対応体制構築のための教育プログラム開発と情報支援 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 養護教諭養成教育における「看護学」のモデルカリキュラムの構築に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023
+#77 西尾 尚美 | 教育学部 養護教諭養成課程 学校保健学講座／教育学研究科 | 自動:層[社会]度21
+  KW: 
+  分野: ライフサイエンス, 栄養学、健康科学, 栄養、老化 | ライフサイエンス, 免疫学
+  論文: Hen egg only diets support healthy aging in adult mice Naomi Nishio; Ken‐ichi  ／ 鶏卵のみでマウスは生まれ育つか? 磯部 健一; 西尾 尚美; 加藤 花奈; 鈴木 伶奈; 藤田 遥; 葛谷 亜美; 河村 真凛; 佐藤なつみ 巻：13 ,  ／ Hen-egg suppresses fatty liver induced by sugar, glucose or fructose. Ken-ichi ／ Are Mice Born Normally With an Egg-only Diet? Ken-ichi Isobe; Naomi Nishio 巻：3
+  科研費: GADD34が細胞老化、個体老化を制御するメカニズムの解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月01日 ／ 「チーム学校」による心身緊急時等対応体制構築のための教育プログラム開発と情報支援 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 「チーム学校」による心身緊急時等対応体制構築のための教育プログラム開発と情報支援 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#78 七木田 文彦 | 教育学部 養護教諭養成課程 学校保健学講座／教育学研究科 | 自動:層[人・社会]度45
+  KW: 保健教育、教育学、学校保健、健康教育
+  分野: 人文・社会, 教育学
+  論文: 
+  科研費: 合科型教科「保健体育」形態の成立と専門意識の分離構造-保健はなぜ軽視されるのか- 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 「保健」独立免許状の誕生と未完の戦後改革-使用されない免許状がなぜ準備されたのか 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 国立養護教諭養成所の設置と戦後教育改革－学校教育法から取り残された養護教諭養成－ 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 
+#79 七田 麻美子 | 教育機構 基盤教育研究センター | 自動:層[社会]度17
+  KW: 平安文学、日本漢文、日本文学、eラーニング、大学間連携、教育工学、メンタリング、学習ログ分析、e-learning、学習支援
+  分野: 人文・社会, 日本文学, 古典文学 | 人文・社会, 教育学 | 人文・社会, 教育工学
+  論文: 研修での質疑応答における自己言及と反応追求：なぜ人は「答えになってなかったですかね」と言うのか 菊地 浩平; 須永 将史; 七田 麻美子 認知科学, 巻：a ／ オンライン活動で立ち現れる「物足りなさ」と「本拠としての現地」: 企業研修におけるDX事例の研究 菊地浩平; 七田麻美子; 須永将史 認知科学, 巻：29  ／ 和歌序成立史における「梅花卅二首并序」 七田麻美子 書くこと/書かれたもの : 表現行為と表現, 2021年03月 ／ 卒業生・就職先質問紙調査による大学教育評価の試み 山本 裕子; 七田 麻美子; 横矢 祥代; 中西 良文 日本教育工学会論文誌, 2021年, ［査読有り］
+  科研費: 高等教育人文社会学系科目における反転授業導入に関する萌芽的研究 日本学術振興会, 科学研究費助成事業 挑戦的萌芽研究, 挑戦的萌芽研究, 2 ／ 大規模大学間連携におけるｅラーニングシステムの拡張性と自由度の検証と対策 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究( ／ ｅラーニングにおける組織的学習支援のモデル化とシステム開発 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), 201
+#80 市川 裕介 | 教育機構 基盤教育研究センター | 自動:層[社会]度17
+  KW: 推薦システム、Webアプリケーション、ネットワークサービス、グループウェア、CSCW、HCI、機械学習応用
+  分野: 情報通信, ヒューマンインタフェース、インタラクション | 情報通信, ウェブ情報学、サービス情報学 | 情報通信, 情報ネットワーク
+  論文: Cross-Site Comparison of Crowdsourced and Authoritative Accessibility Maps Aki ／ 各種バリアフリー情報を一体的に提供可能なルート案内システムの提案および実現 伊藤, 達明; 阿部, 裕文; 小長井, 俊介; 市川, 裕介 情報処理学会論文 ／ 公共施設における動的案内サインを用いた人流誘導システムの評価 市川 裕介; 林 阿希子; 美原 義行; 清水 健太郎; 峰野 博史 情報処理学会論文誌コンシ ／ プライバシを考慮したスマートフォン向け回遊場所推薦システム 美原 義行; 市川 裕介; 武藤 伸洋; 岡本 学; 内田 典佳; 井前 吾郎; 舘 裕之 情報
+  科研費: 
+#81 越智 貴子 | 国際本部 | 自動:層[人・社会・自然]度59
+  KW: 国際行政学、移民政策、高度外国人材の国際移動、地方創生、国際高等教育、地域防災DX、防災リスクコミュニケーション・行動変容
+  分野: 社会基盤（土木・建築・防災）, 防災工学 | 人文・社会, 高等教育学 | 人文・社会, 政治学
+  論文: 外国人留学生の地方就労を方向づける制度と主体の作用－日本とオーストラリアにおけるビザ制度比較と主体の地域経験分析－ 越智貴子 公益学研究, 巻：25 , 号 ／ 群馬大学外国人留学生の生活状況と課題 越智貴子; 大和啓子; 舩橋瑞貴; 野田岳人; 田中麻里 群馬大学国際センター論集, 号：3 , 開始ページ：19 , ／ グローバル社会で求められる素養（グローバルコンピテンシー）を育成する工学部AIMS「派遣」プログラムの試みについて 越智 貴子 東京農工大学 大学教育ジャー ／ 東京農工大学工学部AIMS派遣プログラム-アジアをつなぐ実践的工学系人材の育成をめざして JASSOウェブマガジン『国際交流』, 号：5 , 2015年, 
+  科研費: 広域・高精度土砂災害シミュレータを活用した早期警戒システムのデジタル化と対策工の費用対効果の可視化 科学技術振興機構 国際的な科学技術共同研 ／ 「流域治水」概念に基づく森林焼失の長期土砂災害リスク可視化と山火事多発国への展開 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ ベイズ推定を援用したベトナムの斜面災害リスク再評価と早期警戒システムの社会実装 日本学術振興会, 科学研究費助成事業, 国際共同研究加速基金
+#82 北田 佳子 | 人文社会科学研究科／教養学部 教養学科／ダイバーシティ推進センター | 自動:層[人・社会]度64
+  KW: 
+  分野: 人文・社会, 教育学
+  論文: 校内授業研究における研修主任のエージェンシー：「教職におけるジェンダー」の視点を踏まえて 北田佳子 埼玉大学教育学部紀要, 巻：75 , 号：1 , 202 ／ ジェンダーの視点に基づく教師の働き方改革の検討 : 教師のワーク・ライフ・バランスの実現に向けて 北田佳子 埼玉大学紀要 教育学部, 巻：74 , 号：1  ／ 学校管理職におけるジェンダー間格差の検討：ノディングスのケアリング論を踏まえて 北田佳子 埼玉大学教育学部附属教育実践総合センター紀要, 巻：23 , 開始 ／ 国際的な教育学研究における日本のレッスン・スタディの意義と課題：「教育方法学研究としての授業研究」の視点から 北田佳子 語り合いを生む教育実践研究（教育方法
+  科研費: 学際的視点から探る日本におけるダイバーシティ研究の課題と展望 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025年04月 - ／ 包括的性教育の実践を担う教員の研修モデル開発に関する総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月0 ／ 専門職としての教師の専門性の開発に関する制度と実態の比較研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月01
+#83 朴 英元 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[社会・自然]度34
+  KW: 
+  分野: 人文・社会, 経営学
+  論文: Network Building Strategy and Adaptation to New Models of Commerce: An Analysi ／ Dynamic network innovation in emerging markets: From supply chain to demand ch ／ 賃金高騰に直面した中国製造業の変貌:吉利汽車の転換事例 小林 美月; 新宅 純二郎; 朴 英元; 藤本 隆宏 赤門マネジメント・レビュー, 巻：13 , 号 ／ 10-6 日韓半導体産業の比較分析(第10部門 アントレプレナー・エンジニアリング(起業工学)) 朴 英元; 小川 紘一 映像情報メディア学会年次大会講演予
+  科研費: 組織能力測定によるDX活用戦略の国際比較研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月01日 - 2026 ／ SDGs生産消費責任を果たす循環型経済の新理論とシステム技法の開発・実証と普及 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ - 競争的資金
+#84 澤井 康毅 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[社会]度21
+  KW: 会計基準、企業結合、事業再生、公正価値
+  分野: 人文・社会, 会計学
+  論文: 会計利益の属性はマクロ経済予測を改善させるか：条件付保守主義に着目して 鈴木雄士郎; 澤井康毅 IMES DISCUSSION PAPER SERIES,  ／ 私的整理手続における会計情報の利害調整機能 澤井康毅 産業経理, 巻：85 , 号：1 , 開始ページ：98 , 終了ページ：110 , 2025年04月  ／ 財産評定に係るバイアスの実態分析：ゴルフ場企業の更生事例 澤井康毅 會計, 巻：207 , 号：2 , 開始ページ：68 , 終了ページ：81 , 2025 ／ 意思決定有用性に係る質的特性の分析：変容する「信頼性」 澤井康毅 IMES DISCUSSION PAPER SERIES, 号：2024-J-18 , 開
+  科研費: 再建型倒産手続における利害調整の実態と将来業績の関係性 日本学術振興会, 科学研究費助成事業, 若手研究, 2025年04月 - 2028年 ／ 会計学的視点に基づく会社更生法の財産評定に係る妥当性の検討 日本学術振興会, 科学研究費助成事業, 若手研究, 2020年04月 - 202
+#85 水村 典弘 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[社会・自然]度38
+  KW: 行動倫理学（Behavioral Ethics）、コンプライアンス活動の形骸化、倫理観・コンプライアンス意識のフェーディング現象、不適切な製品・広告表現、ステークホルダー理論
+  分野: 人文・社会, 経営学, 行動倫理学 | 人文・社会, 経営学, 企業倫理 | 人文・社会, 経営学, 企業と社会
+  論文: 現場で働く社員は何を思って不正に走るのか－背に腹は代えられぬ事情の臨床的アプローチ－ 水村典弘 日本経営倫理学会誌, 巻：31 , 開始ページ：169 ,  ／ 일본 회사조직에서 작동하는 규범의식：컴플라이언스의 사각지대에서 벌어지고 있는 사내·직장 부정행위 분석（日本の会社組織で働く規範意識―コンプライア ／ 不適切な広告表現の研究－人種・性差別的な表現で炎上した事例の分析－ 水村典弘 日本経営倫理学会誌, 巻：30 , 開始ページ：61 , 終了ページ：74 , ／ 不正な行動選択と行動倫理学－不正を読み解く学際融合領域生成の系譜－ 水村典弘 日本経営倫理学会誌, 巻：29 , 開始ページ：223 , 終了ページ：238
+  科研費: 社内・職場不正の要因分析：背に腹は代えられぬ事情の理論的・実証的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年0 ／ コンプライアンスの制度疲労による「実効性」の喪失と行動倫理学の理論化 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C) ／ CSRのフロンティア領域創成と日本版ＣＳＶ（共通価値創造）の構想（課題番号26380453） 日本学術振興会, 科学研究費補助金基盤研究（Ｃ
+#86 張 益民 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[人・社会]度30
+  KW: 
+  分野: 人文・社会, 経営学, 組織論、組織社会学、制度論、伝統、日本酒、ジェンダー
+  論文: Status Belief in Housework: Spousal Relative Income, Employment Form, and Gend ／ （博士論文）Institutional Mechanisms on the Ground: Places, Individuals and Practice ／ 実践理論から見る新制度論のマイクロ・ファンデーション (椙山泰生教授退職記念號) 張 益民 経済論叢 = The economic review, 巻：19 ／ 制度複雑性に対処する個人における価値の働き:－制度複雑性に関する系統的文献レビュー－ 張 益民; 舟津 昌平 組織学会大会論文集, 巻：10 , 号：1 ,
+  科研費: 中小企業の事業承継プロセスにおけるジェンダーギャップに関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2026年04月 ／ 社会意識変革を担う組織の戦略的課題：戦前の税務機関による濁酒密造撲滅運動を事例に 日本学術振興会, 科学研究費助成事業, 若手研究, 202 ／ Japanese Organizational Activities in Geographic Communities: From the
+#87 末松 栄一郎 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[社会・自然]度30
+  KW: 認知、実験、管理会計
+  分野: 人文・社会, 会計学
+  論文: The interaction effect of quantity and characteristics of accounting measures  ／ コストの下方硬直性に関する一考察 : 実験法を用いた検討—An Experimental Study of Cost Stickiness 日置 孝一; 末 ／ 因果関係を明示する業績報告形式が資源配分の意思決定に与える影響 : 実験室実験 佐久間 智広; 新井 康平; 妹尾 剛好; 末松 栄一郎 原価計算研究, 巻 ／ フィードバック情報が作業パフォーマンスに与える影響 : Need for Cognitionを用いた実験的検討 日置 孝一; 末松 栄一郎; 三矢 裕 原価
+  科研費: 管理会計情報がマネジャー・従業員の行動選択に与える影響に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04 ／ 管理会計システムによるマネジャー・従業員の態度変容に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年04月  ／ 複数業績指標に対する重み付けバイアスの発生要因に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2017年04月 - 
+#88 禿 あや美 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[人・社会]度42
+  KW: 
+  分野: 人文・社会, 公共経済、労働経済, 雇用関係論／社会政策／ジェンダー／ワーク・ライフ・バランス／女性とキャリア
+  論文: 若者の”働き方”は変わるのか 社会科学論集, 号：176 , 開始ページ：21 , 終了ページ：32 , 2026年03月 ／ ジェンダー平等を促す雇用システムの変革 秃あや美 ジェンダー研究, 号：第27号 , 開始ページ：21 , 終了ページ：36 , 2025年02月 研究論文 ／ 格差・貧困の解消と地域社会ー労働の非正規化がもたらした影響 秃あや美 「格差や貧困をなくす働き方と社会の課題」に関する調査・研究ー低賃金と短時間雇用労働者の ／ 小特集3 学生アルバイトの実態と問題点：基幹化・シフト制・ブラックバイト 髙野剛; 秃あや美 社会政策, 巻：16 , 号：1 , 開始ページ：140 , 
+  科研費: 同一価値労働同一賃金原則に基づく新たな賃金制度と法の研究―男女賃金格差の解消へ 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤 ／ 小売業における職務分析・職務評価手法を用いたデータによる実現可能な均等待遇の検証 日本学術振興会, 科学研究費助成事業 若手研究(B), 若 ／ 非正規労働者を組織する新型労働組合-個人加盟ユニオンの構造と機能- 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究(B),
+#89 宇田川 元一 | 人文社会科学研究科 経営学研究領域／経済学部 経済学科 | 自動:層[人・社会]度34
+  KW: 組織論、経営戦略論
+  分野: 人文・社会, 経営学
+  論文: 
+  科研費: 過剰な情報セキュリティ対策が生じるメカニズムの組織論的探究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), 201 ／ ナラティヴ・アプローチによるオープンイノベーションの効果的実践プロセスの解明 日本学術振興会, 科学研究費助成事業 挑戦的研究(萌芽), 挑 ／ イシューセリング行動を通じたボトムアップ型の組織変革 日本学術振興会, 科学研究費助成事業 若手研究(B), 若手研究(B), 2016年0
+#90 SAMRETH Sovannroeun | 人文社会科学研究科 経済学研究領域／教養学部 教養学科 | 自動:層[人・社会]度30
+  KW: 経済発展、ドル化、マイクロファイナンス、金融リテラシー、金融包摂
+  分野: 人文・社会, 経済政策, 国際経済、開発経済
+  論文: Determinants of Informal Borrowing: Evidence from Households in 11 Rural Villa ／ Financial Literacy Among Microfinance Borrowers: Its Importance and Determinan ／ Trust and Social Networks: Evidence from a Household Survey in Cambodia Sovann ／ An Analysis of Public Financial Management Components: The Case of the Ministr
+  科研費: Research on the Determinants of Financial Literacy and Its Effects on  ／ 大メコン圏における中国の「一帯一路」構想の実態と影響に関する比較事例分析 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2019 ／ Research on Child Labour in Cocoa Production: the Ghana Case and Inter
+#91 中川 忍 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[社会]度17
+  KW: 
+  分野: 人文・社会, 経済政策, 日本経済論、経済政策、国際金融、金融知識普及・金融教育
+  論文: 社会インフラの老朽化問題：経済財政面からの整理・考察 中川 忍 ぶぎんレポート, 巻：304 , 2025年12月, ［最終著者, 責任著者］ 日本語, 研 ／ 金融政策正常化に向けた論点整理 中川 忍 国際商事法務, 巻：53 , 号：4 , 開始ページ：483 , 終了ページ：487 , 2025年04月, ［最 ／ 人生100年時代における金融リテラシーの重要性 中川 忍 ぶぎんレポート, 巻：296 , 2025年03月, ［最終著者, 責任著者］ 日本語, 研究論文 ／ 銀行業の国内有人店舗の存続・廃店の状況と影響要因：1992～2023年 杉山 敏啓、中川 忍 社会科学論集, 号：172 , 開始ページ：65 , 終了ペー
+  科研費: 
+#92 宮﨑 雅人 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会]度45
+  KW: 政府間財政関係、地方交付税、一般補助金、国庫支出金、特定補助金、地方債、地方税、都市財政、国民健康保険制度、市町村合併、オーストラリア
+  分野: 人文・社会, 公共経済、労働経済
+  論文: Rules of Evidence, Efficiency Claims, and Local Government Amalgamation Diogo  ／ Beyond Tax Limitations: Policy and Practice Audrey Haixin Tsik; Joseph Drew; M ／ The Financial Sustainability of Local Governments With Declining Populations A ／ Why has the Decline of Regional Industry Not Stopped in Japan? Masato Miyazaki
+  科研費: 戦前日本における都市財政の研究 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究(B), 2020年04月 - 2023年0 ／ 市町村民税所得割の制度変更と国民皆保険 日本学術振興会, 科学研究費助成事業 若手研究, 若手研究, 2018年04月 - 2020年03月 ／ 政府間財政移転の計量財政史研究：明治維新以降の長期パネルデータの構築と分析 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究
+#93 金井 郁 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会]度38
+  KW: 
+  分野: 人文・社会, ジェンダー
+  論文: なぜ企業別組合は転勤による雇用区分設定と処遇格差を正当化してきたのか 金井郁 日本労働研究雑誌, 号：789 , 開始ページ：55 , 終了ページ：60 , ／ 春闘と非正規労働者の賃金―人手不足と最低賃金上昇にどのように対応するのか 金井郁 Int'lecowk:国際経済労働研究, 巻：1154 , 開始ページ：5 ／ 生命保険営業現場における管理職のマネジメント―ジェンダー関係とキャリアの違いに着目して 金井郁 大原社会問題研究所雑誌, 号：789 , 開始ページ：21  ／ メリトクラシーは男女間格差を縮小するか 金井郁 日本労働研究雑誌, 号：766 , 開始ページ：59 , 終了ページ：69 , 2024年05月 研究論文（
+  科研費: 労働者の能力発揮／評価とジェンダー公正 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月 - 2029年03月 金 ／ ジェンダー公正な雇用管理の提案ー両立支援策取得をマイナス評価にしない方策 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025 ／ 管理職の役割・機能とジェンダー：日本の女性管理職比率の低さの要因分析 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2020年0
+#94 桐山 恵理子 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[社会・自然]度42
+  KW: 
+  分野: 
+  論文: プラスチック問題のフューチャー・デザイン 桐山恵理子; 岡本剛 研究・イノベーション学会第40回年次学術大会講演要旨集, 巻：1B , 号：24 , 開始ペ ／ Usage value of biomass-derived plastics considering carbon pricing in Japan Er ／ Machine Learning System for Small Hydroelectric Power Considering Local Sustai ／ 環境の持続可能性を考慮した 小水力発電の最適取水量学習システムに関する研究 桐山恵理子 エネルギーシステム・経済・環境コンファレンス講演論文集, 巻：39 
+  科研費: 持続可能システム構築に向けた再生可能エネルギー普及促進策の統合分析 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2015年04 ／ 不確実性を考慮した電力系統ネットワークモデルの開発 日本学術振興会, 科学研究費助成事業, 研究活動スタート支援, 2012年08月31日  ／ 学術振興施策に資するための大学への投資効果等に関する調査研究 日本学術振興会, 科学研究費助成事業, 2011年 - 2012年 徳永 保;
+#95 五十嵐 英梨香 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会・自然]度44
+  KW: 計量経済史、経済史
+  分野: 人文・社会, 経済史
+  論文: 戦没者遺族世帯における農家経営：農地改革と小作地引き上げ 五十嵐英梨香 農業史研究, 巻：60 , 開始ページ：16 , 終了ページ：27 , 2026年0 ／ The impacts of the gender imbalance on the marriage market: Evidence from Worl ／ 歴史学におけるデータ分析の可能性：農家の労働と出産の季節性の事例 五十嵐英梨香 歴史学研究, 号：1049 , 開始ページ：26 , 終了ページ：34 ,  ／ 戦後日本における未亡人の救済 : 生活保護法と未亡人会の役割 五十嵐英梨香 歴史と経済, 巻：65 , 号：1 , 開始ページ：19 , 終了ページ：36 
+  科研費: 第二次世界大戦前後の人口移動と労働市場への影響：出征・復員，引揚，疎開 日本学術振興会, 科学研究費助成事業, 若手研究, 2025年04月 ／ 産業の盛衰が人口動態に与えた影響の分析：日本の養蚕業と農業に注目して 日本学術振興会, 科学研究費助成事業, 研究活動スタート支援, 202 ／ 第二次世界大戦前後の日本における婚姻数と出生率の変動 日本学術振興会, 科学研究費助成事業 特別研究員奨励費, 特別研究員奨励費, 2020
+#96 結城 剛志 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会]度45
+  KW: 貨幣論、政治経済学、経済学史、マルクス経済学、経済原論、社会経済学、協同組合
+  分野: 人文・社会, 経済学説、経済思想 | 人文・社会, 理論経済学
+  論文: 20世紀初頭の計算貨幣論とその計量テキスト分析：クナップとイネスを中心として 泉 正樹; 江原 慶; 結城 剛志 東北学院大学経済学論集, 号：200 ,  ／ 貨幣論をめぐる三極的な論争関係について：ポスト・アベノミクスのための予備的考察 結城 剛志 季刊経済理論, 巻：61 , 号：2 , 開始ページ：21 ,  ／ Unoist contributions to the triangular debate on money theory in Japan Tsuyosh ／ 『資本論』の計量テキスト分析：価値・労働・資本概念を中心として 江原 慶; 結城 剛志; 泉 正樹 社会科学論集, 号：170 , 開始ページ：49 , 終
+  科研費: エコロジー貨幣論の学説史分析：「脱成長貨幣論」の構想 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月 - 202 ／ 計算貨幣論の計量テキスト分析：バーミンガム派，ポスト・ケインズ派，マルクス派 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研 ／ 計算貨幣論をめぐる論争史：バーミンガム学派、マルクス学派、ポスト・ケインズ学派 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤
+#97 高端 正幸 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[社会]度32
+  KW: 財政社会学、社会保障、政府間財政関係、社会保障財政の国際比較
+  分野: 人文・社会, 公共経済、労働経済
+  論文: 少子化対策の財源問題とその意味—特集 少子化対策の論点 高端 正幸 都市問題, 巻：115 , 号：6 , 開始ページ：78 , 終了ページ：86 , 20 ／ 東京都制前史をめぐる断片 : 1930年代の東京市における区財政 高端 正幸 地方財政 / 地方財務協会 編, 巻：60 , 号：2 , 開始ページ：4 , ／ 幼保無償化をどうみるか : 保育料負担の歴史的・制度的文脈と普遍主義—The Introduction of Free ECEC Fee in Japan  ／ 税は何のためにあるのか : 「反緊縮左派」の難点をめぐって—What is the tax for? : some drawbacks of the pro
+  科研費: 福祉国家の変容と中間層からの支持調達：政治学と財政学との協働による国際比較分析 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2
+#98 二羽 秀和 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[社会]度17
+  KW: マクロ経済学、金融政策、財政政策
+  分野: 
+  論文: Fragmented fiscal policymaking and monetary policy: Policy game in a New Keyne ／ 国債のデフォルトと物価安定の関係性 大銀協フォーラム研究助成論文集, 号：第29号 , 2025年02月 日本語 ／ A fiscal theory of central bank’s solvency: Perils of the quantitative and qua ／ Should the Fiscal Authority Avoid Implementation Lag? Masataka Eguchi; Hidekaz
+  科研費: 財政当局がimpatientであるときの最適金融政策 日本学術振興会, 科学研究費助成事業, 若手研究, 2025年04月 - 2030年0
+#99 浅田 英克 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[社会]度21
+  KW: 
+  分野: 人文・社会, 経済政策, 経済発展、経済構造政策
+  論文: 経済分析メジャーへの招待 浅田 英克 社会科学論集, 号：176 , 開始ページ：3 , 終了ページ：12 , 2026年03月, ［招待有り］ 埼玉大学経 ／ Effects of Structural Reforms on Labor Productivity of Selected Southeast Asia ／ Determinants of Regional Foreign Direct Investment Inflows in China Hidekatsu  ／ Impact of public sector governance and human capital development on Myanmar's 
+  科研費: 
+#100 大津 唯 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会]度42
+  KW: 
+  分野: 人文・社会, 公共経済、労働経済, 社会保障論、医療経済学
+  論文: 高市政権における医療保険制度改革の展望 大津 唯 生活経済政策, 号：348 , 開始ページ：23 , 終了ページ：26 , 2026年01月, ［招待有り ／ 「子ども・子育て支援金」は公平か？－医療保険料における不公平性の検討を通して－ 大津 唯 改革者, 巻：66 , 号：3 , 開始ページ：42 , 終了ペー ／ 剥奪と健康の関係に関する研究動向 大津 唯 生活経済政策, 号：329 , 開始ページ：25 , 終了ページ：30 , 2024年06月, ［招待有り］ 日 ／ 統計でみた生活保護受給者の特徴－被保護者調査を用いて－ 大津 唯 大原社会問題研究所雑誌, 号：787 , 開始ページ：16 , 終了ページ：32 , 20
+  科研費: ICD-11の適用を通じて我が国の死因・疾病統計の向上を目指すための研究 厚生労働省, 厚生労働科学研究費補助金 統計情報総合研究事業, 2 ／ 現代日本における貧困の検証：生活保護制度再考への示唆 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04月01日 -  ／ 超高齢・人口減少社会において多様な生活者を支える医療保障の持続性を目指す実証研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#101 辻田 祐子 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会・自然]度44
+  KW: 労働移動、貧困、教育、インド、スラム
+  分野: 人文・社会, 地域研究
+  論文: The global nurse pipeline: exploring migration, retention, and attrition in In ／ Retention of international nurses in receiving country: Voices of Indonesian n ／ Caring across borders: Indonesian care workers’ experiences of working in Japa ／ Intention to Emigrate Again and Destination Preference: A Study of Indian Nurs
+  科研費: コロナ禍のスラム世帯への影響と対応：インドの事例 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月 - 2027年 ／ アジア移民ハイウェイ：短期滞在型受入制度下における移民の選択 日本学術振興会, 科学研究費助成事業 基盤研究(A), 基盤研究(A), 20 ／ 送出国の移民政策がもたらす国際労働移動変容の実証分析 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究(B), 2020年0
+#102 一ノ瀬 俊也 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[人・社会]度34
+  KW: 自衛隊、戦後史、日本陸軍、在郷軍人会、徴兵制、軍事メディア、軍事援護、近代日本、徴兵、戦争、日本軍、国民動員、日本近代史、軍隊、戦争博物館、戦死者慰霊
+  分野: 人文・社会, 日本史, 日本近現代史
+  論文: 伊勢湾台風への自衛隊災害派遣と新聞報道 一ノ瀬俊也 軍事史学, 巻：61 , 号：3 , 開始ページ：91 , 終了ページ：107 , 2025年12月,  ／ 1970年代陸上自衛隊の不発弾処理 一ノ瀬俊也 埼玉大学紀要（教養学部）, 巻：60 , 号：2 , 開始ページ：1 , 終了ページ：19 , 2025年0 ／ 1970年前後の「志願兵制」の危機に対する陸上自衛隊の対応 一ノ瀬俊也 軍事史学, 巻：59 , 号：3 , 開始ページ：4 , 終了ページ：27 , 20 ／ マスメディアのなかの三矢研究論争 一ノ瀬俊也 日本史研究, 号：731 , 開始ページ：28 , 終了ページ：56 , 2023年07月, ［査読有り］ 日
+  科研費: DK回答の両義性に注目した安全保障・平和に関する計量的社会意識研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04 ／ 分散型環境における開放性と秘匿性が両立した会議空間の社会学的工学的研究 日本学術振興会, 科学研究費助成事業 挑戦的研究(萌芽), 挑戦的研 ／ 語り・身体・イメージの連関と変容の学際的研究―エスノメディアロジーの構築 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 20
+#103 市橋 秀夫 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[人・社会]度42
+  KW: 
+  分野: 人文・社会, 史学一般, 社会史、社会運動史、オーラル・ヒストリー、アーカイヴズ、文化規範、余暇文化、フェアトレード、
+  論文: エンタープライズ寄港阻止闘争と福岡のベトナム反戦市民運動—Protests against the USS Enterprise Call at Saseb ／ フェアトレードと民衆交易 : 草の根貿易ネットワーク再考—特集 市民がつむぎだす平和 市橋 秀夫 生活協同組合研究, 号：561 , 開始ページ：49 ,  ／ 写真史料が伝えるベトナム反戦運動 : 1968 年北九州反戦青年委員会弾薬輸送阻止闘争の記録《調査ノート》 市橋 秀夫 日本アジア研究 : 埼玉大学大学院人 ／ The Reception of E.P. Thompson in Japan: The New Left, The Making , and “Moral
+  科研費: 在日米軍基地におけるベトナム反戦運動についての研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2017年04月01日 - 2 ／ サッチャリズムの歴史的前提 民衆的アーカイヴの構築による1970年代の再検討 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ オーラルヒストリーによる高度経済成長期の市民・住民運動の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2009年 - 20
+#104 久保 茉莉子 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[社会]度17
+  KW: 中国法、法制史、中国近現代史、アジア史
+  分野: 人文・社会, アジア史、アフリカ史, 中国史
+  論文: 第二次世界大戦終結後の上海地方法院における刑事裁判 : 上海市檔案館所蔵史料を用いた初歩的分析1945～48年—Criminal Trials at the ／ 訴追制度から考える「伝統」と「近代」 : 近現代中国の自訴制度に注目して—特集 近代法と伝統的法観念 : 法の継受をめぐる諸相 久保 茉莉子 史潮 = Th ／ The Debate on Rehabilitative Measures in the Enactment Process of the Criminal ／ 戰時中國の法學界 : 日中戰爭期における『法學雜誌』と『中華法學雜誌』の分析を中心に 久保 茉莉子 東洋史研究 / 東洋史研究会 編, 巻：81 , 号：4
+  科研費: 刑法・刑事訴訟法制定後の中国における刑事司法（1935～49年） 日本学術振興会, 科学研究費助成事業, 若手研究, 2024年04月01日 ／ 戦時中国における刑事裁判の実態 日本学術振興会, 科学研究費助成事業, 若手研究, 2019年04月01日 - 2023年03月31日 久保 ／ 近現代中国における法の変容と国際社会 日本学術振興会, 科学研究費助成事業, 特別研究員奨励費, 2018年04月25日 - 2021年03
+#105 宮田 伊知郎 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[人・社会・自然]度59
+  KW: アメリカ南部、ジョージア州の歴史、アメリカ環境史、アメリカ都市史、アメリカ史
+  分野: 人文・社会, 地域研究, アメリカ研究 | 人文・社会, ヨーロッパ史、アメリカ史, アメリカ南部史、都市史、ジョージア州の歴史
+  論文: " 'A Must for Atlanta's Future': Metropolitan Atlanta and the Rapid Transit Id ／ 終わらない9・11 : 同時多発テロから二〇年を迎えて 宮田伊知郎 『歴史地理教育』, 巻：929 , 開始ページ：66 , 終了ページ：71 , 2021 ／ 「ハナミズキの街」アトランタの形成 ―― 新旧「都市危機」の連続性に関する試論 宮田伊知郎 『アメリカ史研究』, 巻：42 , 開始ページ：19 , 終了ペ ／ 「未来都市の米国現代史――郊外化、開発、ジェントリフィケーションにおける排除と包摂」 宮田 伊知郎 『歴史学研究』, 巻：963 , 開始ページ：136 ,
+  科研費: 1970年代の米国都市部における経済不況と人種差別主義の新たな展開についての研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 現代アメリカにおける革新的な都市開発とマイノリティへの差別の進展に関する研究 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研 ／ 都市部における共生の危機と「内発的ソーシャル・ミックス」に関する仏米比較研究 日本学術振興会, 科学研究費助成事業 国際共同研究加速基金(国
+#106 小杉 亮子 | 人文社会科学研究科 社会学研究領域／教養学部 教養学科 | 自動:層[人・社会]度38
+  KW: 社会学、社会運動論、歴史社会学、生活史、質的調査、社会運動史、1968、学生運動
+  分野: 人文・社会, 社会学
+  論文: アーカイブズの公共性とコスト——社会運動アーカイブズから社会調査のアーカイブズを考える 小杉亮子 『社会学年報』, 号：54 , 開始ページ：5 , 終了ペ ／ 1960年代学生運動における新しい組織像と予示的政治の可能性——所美都子の運動論と1968〜69年東大闘争を中心に 小杉亮子 『大原社会問題研究所雑誌』,  ／ 民青系学生運動から見た東大闘争——一〇項目確認書に着目して 小杉亮子 『年報日本現代史』, 号：26 , 開始ページ：101 , 終了ページ：136 , 2 ／ インタビュー熊本一規さん 闘争終盤に東大全共闘になった——東大闘争参加者の生活史聞き取りから 小杉亮子 『メディアがひらく運動史——社会運動史研究3』, 開
+  科研費: 高等教育政策と学生運動の歴史社会学：集合的アイデンティティとしての学生に着目して 日本学術振興会, 科学研究費助成事業, 若手研究, 202 ／ 20世紀後半日本における学生運動の盛衰のメカニズム：大学立地施策と学生街の変容から 日本学術振興会, 科学研究費助成事業 研究活動スタート支 ／ アジア圏からの社会運動論の刷新―生活史法による日韓台の「新しい社会運動」比較分析 日本学術振興会, 科学研究費助成事業 特別研究員奨励費, 
+#107 定松 淳 | 人文社会科学研究科 社会学研究領域／教養学部 教養学科 | 自動:層[社会・自然]度38
+  KW: 
+  分野: 人文・社会, 社会学 | 人文・社会, 科学社会学、科学技術史 | 環境・農学, 環境政策、環境配慮型社会
+  論文: 文部科学省審議会における「もんじゅ」後続炉選定過程の分析 定松淳 『科学史研究』, 号：305 , 開始ページ：1 , 終了ページ：17 , 2023年04 ／ 年次大会企画「日本学術会議－アカデミアの側を問うー」 定松淳; 阿曽沼明裕; 伊藤憲二; 高橋桂子 『年報 科学・技術・社会』, 巻：(31) , 開始ペー ／ 2020年コロナ禍・最初の緊急事態宣言までの科学と政治 定松淳(, 見上公一) 『生物学史研究』, 号：101 , 開始ページ：25 , 終了ページ：32  ／ サイエンスカフェin静岡のアンケート自由回答の分析――オムニバス型連続科学講座はどのように受容されているか 佐野美桜; 定松淳 『サイエンスコミュニケーショ
+  科研費: 科学技術と社会をつなぐためのケア概念に基づく対話実践の再構築 科学技術振興機構 社会技術研究開発センター, 社会技術研究開発事業, 「ケアが ／ 研究開発にかかる政策及び評価システムに関する理論的研究 龍谷大学社会科学研究所, 共同研究, 2025年04月 - 2028年03月 山谷清 ／ 文理横断・文理融合教育におけるカリキュラム開発及び学修成果測定に関する総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 
+#108 渡辺 志津子 | 人文社会科学研究科 社会学研究領域／経済学部 経済学科 | 自動:層[社会]度17
+  KW: 
+  分野: 人文・社会, 図書館情報学、人文社会情報学
+  論文: 
+  科研費: ジェンダー化を伴う公務の非正規化の課題の実証的研究と解決に向けた日韓調査研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20
+#109 内田 奈芳美 | 人文社会科学研究科 社会学研究領域／経済学部 経済学科 | 自動:層[人・社会・自然]度66
+  KW: 
+  分野: 社会基盤（土木・建築・防災）, 建築計画、都市計画, まちづくり、都市論、都市政策
+  論文: 新型コロナによるパンデミックがジェントリフィケーションに与えた影響—米国・シアトル市の２地区を事例として 内田 奈芳美 都市計画論文集, 巻：57 , 号： ／ 都市のオーセンティシティとは : その定義と、観光関連の土地利用が示す変化—Learning from the Discussion of Authenti ／ 『官製』ジェントリフィケーションとそのジレンマ：アーティスト・リロケーション・プログラムの事例から 内田奈芳美; 敷田麻実 日本都市計画学会学術研究論文集, ／ 日本における地方都市型ジェントリフィケーションに関する試論 内田 奈芳美 日本都市計画学会学術研究論文集, 号：50 , 開始ページ：451 , 終了ページ
+  科研費: 都市のジャスティスの欠如空間の解釈と民主的再構築 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月01日 - 20 ／ 都市空間における「ゆらぎ」を内包した複層的オーセンティシティの解釈手法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20 ／ 観光地域における資源戦略のための地域資源の高度利用プロセスの研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2018年04月
+#110 Kiener Johannes | 人文社会科学研究科 人類学・地理学研究領域／教養学部 教養学科 | 自動:層[人・社会]度49
+  KW: リノベーション、サービスハブ、ジェントリフィケーション、住宅市場、アート、生活保護、福祉地理、大阪市、インナーシティ、都市地理学
+  分野: 人文・社会, 地域研究 | 人文・社会, 人文地理学
+  論文: In the shadow of gentrification: the case of art-led neighborhood change in Os ／ 8050問題世帯への支援の悩みの構造：介護支援専門員の自由記述結果による分析 綾部 貴子; 竹本 与志人; 岡田 進一; ヨハネス キーナー; 福井 貞亮  ／ ウィーン市のホームレス支援の改革と恒常支援付き居住の現状 キーナー ヨハネス 空間・社会・地理思想, 巻：27 , 開始ページ：107 , 終了ページ：10 ／ Commons, counterpublics and dissident urban space Geoffrey DeVerteuil; Johanne
+  科研費: 人口動態予測に基づく空間格差の解消に向けたシナリオ 日本学術振興会, 課題設定による先導的人文学・社会科学研究推進事業, 2024年04月  ／ 生活困窮者自立支援の実践に見る社会包摂原理の日本的受容に関する学際的探究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021 ／ インナーシティの変容過程における寛容な都市空間の継続性 日本学術振興会, 科学研究費助成事業, 若手研究, 2020年04月 - 2024年
+#111 近藤 久洋 | 人文社会科学研究科 政治学研究領域／教養学部 教養学科 | 自動:層[社会]度21
+  KW: 援助政策、民主化、ガバナンス、開発の比較政治経済学
+  分野: 人文・社会, 経済政策 | 人文・社会, 国際関係論 | 人文・社会, 政治学
+  論文: 新興ドナーと国際開発レジーム―湾岸ドナーは多国間援助にいかに関わるのか 近藤久洋 新興国の台頭と国際開発レジームの変容, 開始ページ：91 , 終了ページ： ／ Emerging Donors on the Rise Emerging Donors on; he Rise Discuss Japan, 号：81 ,  ／ Japan’s Strategic Interests in the Global South – Indo-Pacific Strategy KONDOH ／ 存在感増す新興ドナー 近藤 久洋 外交, 巻：84 , 開始ページ：26 , 終了ページ：31 , 2024年04月, ［招待有り］ , ［筆頭著者］ 日本
+  科研費: 南南多国間援助は伝統的多国間援助と援助受入国にどのようなインパクトをもたらすか 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2 ／ 国際開発援助体制の変容と開発途上国のナショナル・ガバナンスの相互連関に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 新興国の「南南多国間主義」は国際開発援助を変えるか 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2020年04月 - 2025
+#112 草野 大希 | 人文社会科学研究科 政治学研究領域／教養学部 教養学科 | 自動:層[社会]度21
+  KW: 
+  分野: 人文・社会, 国際関係論
+  論文: The Rise and Fall of American Liberal Empire after the End of the Cold War Hir ／ イラク戦争前後における米国主導のリベラル国際秩序の変容 草野大希 国際安全保障, 巻：52 , 号：1 , 開始ページ：51 , 終了ページ：69 , 20 ／ モンロー・ドクトリンとアメリカ外交の二百年ー多面的な外交理念の歴史的展開ー 草野大希 アメリカ太平洋研究（東京大学大学院総合文化研究科アメリカ太平洋地域研究 ／ 人道空間の軍事的拡張ー冷戦後世界における人道主義と軍事主義の相互作用ー 草野大希 国際法外交雑誌, 巻：122 , 号：1 , 開始ページ：76 , 終了ペ
+  科研費: 大国間競争に埋め込まれたリベラル国際秩序の検証―米日独３カ国の比較分析－ 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究( ／ リベラル世界秩序の新展開―グローバル化のバックラッシュと非西側諸国の対応 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究( ／ 暴力による民主主義の20世紀：トランスナショナルヒストリーの試み 日本学術振興会, 科学研究費補助金 基盤研究B, 2018年04月 - 2
+#113 松谷 昇蔵 | 人文社会科学研究科 政治学研究領域／経済学部 経済学科 | 自動:層[人・社会]度30
+  KW: 行政史、日本政治外交史、日本近現代史、文部省、官僚制、教育行政、教育史
+  分野: 人文・社会, 日本史 | 人文・社会, 政治学 | 人文・社会, 教育学
+  論文: 明治中後期における文部官僚の欧米派遣 : 官僚のキャリアと政策課題—小特集 官僚・省庁の政治社会史 松谷 昇蔵 日本歴史 / 日本歴史学会 編, 号：904 ／ 内閣制度導入前後における文部官僚 ：「教育」経歴の実態 松谷 昇蔵 早稲田大学大学院文学研究科紀要, 号：66 , 開始ページ：882 , 終了ページ：86 ／ 明治期教育雑誌における文部官僚の評価 : 『教育時論』・『教育報知』を中心に 松谷 昇蔵 史観 = The historical review, 巻：184 ／ 西村茂樹と文部省・編輯局 : 西村茂樹研究論文 入選作(その2) 松谷 昇蔵 弘道, 巻：128 , 号：1129 , 開始ページ：7 , 終了ページ：18
+  科研費: 科学研究費助成事業 特別研究員奨励費 日本学術振興会, 特別研究員奨励費, 2023年04月 - 2026年03月 松谷 昇蔵, 東京大学  ／ 学術図書刊行助成 一般社団法人尚友倶楽部, 2024年01月 - 2024年12月 松谷 昇蔵 書籍等出版物ID：48740871
+#114 山口 晃人 | 人文社会科学研究科 政治学研究領域／経済学部 経済学科 | 自動:層[人・社会]度38
+  KW: 子どもの参政権、エピストクラシー、政党論、熟議民主主義、政治哲学、代表制民主主義、ロトクラシー
+  分野: 人文・社会, 哲学、倫理学 | 人文・社会, 政治学
+  論文: How can we accept ‘our’ decisions?: an experimental study on lottocracy, epist ／ 参政権くじ引き制はエピストクラシーか：エピストクラシーの再定義 山口晃人 社会と倫理, 号：38 , 開始ページ：53 , 終了ページ：64 , 2023年 ／ 自己統治は代表民主政を正当化できるか 山口晃人 法哲学年報2022, 開始ページ：151 , 終了ページ：163 , 2023年10月, ［査読有り］ 日本 ／ 【博士論文】エレクトクラシー・エピストクラシー・ロトクラシー：「選挙＝代表制デモクラシー」パラダイムからの脱却 山口晃人 2023年09月 日本語, 学位論
+  科研費: 選挙デモクラシーの有効かつ実現可能な代替案：理論と実証の両面から 日本学術振興会, 2026年度 若手研究, 2026年04月 - 2029 ／ ロトクラシーと選挙民主主義の混合システム: 理論と実証の両面から 日本学術振興会, 特別研究員奨励費（PD）, 2023年10月 - 202 ／ 【出版助成】エレクトクラシー・エピストクラシー・ロトクラシー ―― 代表制デモクラシーを再考する 日本学術振興会, 研究成果公開促進費（学術
+#115 杉崎 弘 | 人文社会科学研究科 法学研究領域／経済学部 経済学科 | 自動:層[社会]度21
+  KW: 独占禁止法、EU競争法、フランス競争法、ドイツ競争制限禁止法
+  分野: 人文・社会, 新領域法学, 独占禁止法、競争法、経済法、企業法
+  論文: 同等性条項による事業活動の制限: ブッキングドットコム事件EU司法裁判所先決裁定 杉崎弘 法律時報, 開始ページ：130 , 終了ページ：135 , 202 ／ EU・フランス競争法におけるグーグルの広告枠 販売サービスに対する支配的地位の濫用規制：フランス競争委員会の Navx事件決定 杉崎 弘 社会科学論集, 号 ／ Le Digital Markets Act et l'Antimonopoly Act au Japon Hiroshi Sugisaki Les pla ／ EU運営条約102条ガイダンスの改訂 杉崎 弘 EU法研究, 号：16 , 開始ページ：79 , 終了ページ：95 , 2025年01月, ［査読有り］
+  科研費: EU競争法における「不可避の取引相手」論 日本学術振興会, 科学研究費助成事業, 若手研究, 2026年04月 - 2029年03月 杉崎  ／ 通信アプリに含まれうる不正機能の検証に関する実証の請負 総務省, 2023年06月 - 2024年03月 KDDI株式会社 ／ 設計・製造におけるチップの脆弱性検知手法の研究開発 総務省, 2022年09月 - 2023年03月 学校法人早稲田大学(研究代表者:戸川望
+#116 戸部 秀之 | 役員／教育機構／教育学部 | 自動:層[人・社会]度38
+  KW: 食習慣、睡眠習慣、運動習慣、健康行動、生活習慣改善
+  分野: 人文・社会, 教科教育学、初等中等教育学
+  論文: 行動変容理論を用いた保健教育：小学校第３学年「健康な生活」での実践 渡邊法子; 戸部秀之 埼玉大学教育学部附属教育実践総合センター紀要, 号：23 , 開始 ／ 小学校体育科第6学年を対象とした「運動領域と保健領域の関連を図る指導」における児童の自由記述の分析：質的統合法を用いた探索的研究 森田哲史; 竹内孝文; 伊 ／ 運動領域と保健領域の関連を図る指導による小学校第6学年児童の「運動と健康に関する知識」の変容：テキストマイニングを用いた自由記述の計量テキスト分析 森田哲史 ／ 大学生の過去の経験から見た子どもが運動習慣を中止する理由 戸部 秀之 埼玉大学紀要. 教育学部, 巻：64 , 号：2 , 開始ページ：63 , 終了ページ
+  科研費: 「チーム学校」による心身緊急時等対応体制構築のための教育プログラム開発と情報支援 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#117 菊池 雅彦 | 理工学研究科 環境社会基盤部門／工学部 環境社会デザイン学科 | 自動:層[社会・自然]度45
+  KW: 都市計画、都市交通、復興
+  分野: 社会基盤（土木・建築・防災）, 土木計画学、交通工学, 都市計画、都市交通、防災・復興
+  論文: 都市計画的観点に基づく洪水浸水想定区域内人口増減の全国的な定量分析 小林 孝, 片山 茜, 林 洋一郎, 森川 裕貴, 波多野 由基, 菊池 雅彦 都市計画 ／ 都市交通計画の検討プロセスにおける探索型シナリオ・プランニングの適用可能性 石神 孝裕; 稲原 宏; 石井 良治; 磯野 昂士; 菊池 雅彦 都市計画論文集 ／ 民間都市開発により整備された公共的な地下通路の実態と充実への課題に関する研究 村上 清徳; 中村 英夫; 大沢 昌玄; 菊池 雅彦 土木学会論文集, 巻：8 ／ 日本の児童・生徒の都市類型別の通学実態の特徴に関する研究 ―全国PT調査による通学時間、距離、交通手段の把握― 小礒 寿生; 菊池 雅彦; 小嶋 文; 久保
+  科研費: 
+#118 阿部 壮志 | 理工学研究科 機械科学部門／工学部 機械工学・システムデザイン学科 | 自動:層[社会]度21
+  KW: 
+  分野: 
+  論文: Investigation of thin-wall geometry and hardness of mild steel additive manufa ／ 研削加工における画像処理を用いた火花と加工状態の関係の調査 土田 舜也; 阿部 壮志; 金子 順一 精密工学会誌, 巻：91 , 号：10 , 開始ページ： ／ Tool orientation planning considering joint jerk suppression in machining proc ／ Effect of changing material deposition order on mechanical properties in bimet
+  科研費: 抵抗溶接を応用した金属積層による三次元形状創生 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月01日 - 202 ／ ワイヤ＋アーク放電方式によるマルチマテリアル付加加工における機能創成 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年0 ／ 固相接合メカニズムを応用した金属積層技術の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年04月01日 - 202
+#119 坂井 建宣 | 理工学研究科 機械科学部門／工学部 機械工学・システムデザイン学科 | 自動:層[社会]度17
+  KW: 分子動力学シミュレーション、アコースティック・エミッション、複合材料、高分子材料、粘弾性
+  分野: ナノテク・材料, 複合材料、界面 | ものづくり技術（機械・電気電子・化学工学）, 材料力学、機械材料
+  論文: 振動解析におけるポリプロピレンの粘弾性応答の分子動力学シミュレーション 元 師弘; 坂井建宣 実験力学, 巻：26 , 号：1 , 開始ページ：22 , 終 ／ Impact Characteristics of CFRP Laminates Using a Detonation-Driven High-Speed  ／ Change in Thermodynamic Entropy and Free Volume of Epoxy Resin During Tensile  ／ Mechanical Behavior Dependence on Geotextiles Interweave Configuration Used in
+  科研費: 非晶の動きの可視化実現による結晶性高分子材料のナノ―マイクロ塑性変形機構の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ エントロピーおよび自由体積評価に基づく高分子材料の力学的劣化および残存寿命評価 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2 ／ ミクロとマクロの力学特性を繋ぐマルチレイヤーインデンテーション法の開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年
+#120 原 正之 | 理工学研究科 機械科学部門／工学部 機械工学・システムデザイン学科 | 自動:層[人・社会]度38
+  KW: コグネティクス、ロボティクス・メカトロニクス、ハプティクス、バーチャルリアリティ、実験心理学、認知神経科学
+  分野: 情報通信, 機械力学、メカトロニクス, ロボティクス・メカトロニクス | 情報通信, ロボティクス、知能機械システム, ロボティクス・メカトロニクス
+  論文: Food preference is associated with distinct large-scale cortical functional co ／ Presence Hallucination Induction through Robotically Mediated Somatomotor Conf ／ The Relationship Between Proprioceptive Drift and Body Ownership Varies with t ／ Perceptual Threshold of Motion Gain of Virtual Reality Hands Xiaoyang FENG; Sh
+  科研費: 心地よさを生む社会的触覚の仕組みとその個人差：認知科学的理解の深化 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2025年04 ／ XR技術に立脚したパーキンソン病における歩行障害の定量的操作・可視化とその応用 日本学術振興会, 科学研究費助成事業, 挑戦的研究(開拓), ／ 脳深部構造をターゲットとした運動学習能力の制御と新規神経リハビリテーションの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#121 松永 康佑 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[社会]度17
+  KW: 分子シミュレーション、自由エネルギー計算、データ同化、分子動力学、非線形科学、生物物理
+  分野: 情報通信, 計算科学 | ライフサイエンス, 生物物理学
+  論文: AFM-Fold: Rapid Reconstruction of Protein Conformations from AFM Images Tsuyos ／ Mechanistic Interpretability of Fine-Tuned Protein Language Models for Nanobod ／ Explicit description of viral capsid subunit shapes by unfolding dihedrons Ryu ／ GENESIS 2.1: High-Performance Molecular Dynamics Software for Enhanced Samplin
+  科研費: エンドツーエンド微分可能なアプローチによる実験と生体分子モデリングの融合 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024 ／ タイリング理論と分子科学の協働によるウイルス外殻構造の新たな設計原理の探究 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 2 ／ エンドツーエンド微分可能なアプローチによる実験と生体分子モデリングの融合 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023
+#122 大久保 潤 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[社会]度25
+  KW: 確率的情報処理、情報統計力学、複雑ネットワーク、確率過程
+  分野: 情報通信, ソフトコンピューティング | 自然科学一般, 生物物理、化学物理、ソフトマターの物理 | 自然科学一般, 数理物理、物性基礎 | 情報通信, 情報学基礎論
+  論文: Swapping-based online update of the kernel extended dynamic mode decomposition ／ Horizontal water diffusion model of perlite in a container Yuka Hasama; Jun Oh ／ Neural Network Initialization with Nonlinear Characteristics and Information o ／ Stable charged nanobubbles with distinct polarities in culture media different
+  科研費: 方程式と双対性でつなぐ革新的データ処理技術の創出 科学技術振興機構 (JST), 創発的支援事業 (FOREST), 戦略的な研究開発の推進 ／ Koopman作用素を用いたニューラルネットワークの光回路への埋め込み技術の開発 日本学術振興会, 科学研究費助成事業, 学術変革領域研究( ／ Koopman作用素を用いたニューラルネットワークの構築とその応用 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C),
+#123 吉浦 紀晃 | 理工学研究科 数理電子情報部門／工学部 情報工学科／情報メディア基盤センター | 自動:層[社会]度28
+  KW: 
+  分野: 情報通信, 情報セキュリティ | 情報通信, 情報ネットワーク | 情報通信, 情報学基礎論
+  論文: PiPS: an Effective Strategy and Approach for Privacy in Public Surveillance Sa ／ Towards Better Accuracy on Imbalance Image Datasets Using Image Augmentation a ／ A Review on Responsible Surveillance: Bridging Technological Advancements with ／ Beyond Face Blurring: Privacy-Preserving Surveillance via Homomorphic Encrypti
+  科研費: 低コスト個人用呼吸空気浄化デバイス開発と，フィリピン・セブ市内の病院での運用試験 日本学術振興会, 科学研究費助成事業, 国際共同研究加速基 ／ 時間論理によるリアクティブシステム仕様のプログラム化可能性判定を行う証明システム 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ プライバシー保護と見守りを両立させた防犯カメラによる安全・安心な街づくりの実現 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2
+#124 川出 健介 | 理工学研究科 生命科学部門／理学部 生体制御学科 | 自動:層[社会]度21
+  KW: 植物の発生・成長・代謝・生理・共生
+  分野: ライフサイエンス, 植物分子、生理科学
+  論文: Talk Until You Drop: Lively Discussions at the 7th International Conference on ／ Loss-of-functional mutation in ANGUSTIFOLIA3 causes leucine hypersensitivity a ／ Functional conservation and divergence of Arabidopsis VENOSA4 and human SAMHD1 ／ Control of root nodule formation ensures sufficient shoot water availability i
+  科研費: 共生を支える超階層システミックシグナリングとメタボロミクス 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2023年04月 -  ／ 陸上植物の体制進化におけるアルギニン代謝の新たな役割 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(C), 2022年0 ／ トランスオミクスに基づく一次代謝を介した芽生えの発生制御システムの解明 日本学術振興会, 科学研究費助成事業 若手研究(B), 若手研究(B
+#125 西 宏起 | 理工学研究科 生命科学部門／理学部 生体制御学科 | 自動:層[社会]度17
+  KW: シグナル伝達、生活習慣病、細胞生物学、内分泌学、生化学、栄養、代謝
+  分野: ライフサイエンス, 代謝、内分泌学, 栄養、代謝制御
+  論文: Loss of FoxO in skeletal muscle leads to disrupted muscle metabolism and exace ／ Remote regulation of hepatic lipid secretion in the intestine by metabolic int ／ Apolipoprotein b transcription is driven by ornithine in hepatoma cell lines.  ／ Insulin Receptor Substrate-2 Regulates the Secretion of Growth Factors in Resp
+  科研費: 低アルギニン食による脂肪肝誘導過程におけるオルニチンシグナルの寄与の解明 日本学術振興会, 科学研究費助成事業, 若手研究, 2023年04 ／ 生体の糖脂質代謝スイッチを誘導するオルニチン情報伝達経路の同定とその制御 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022 ／ 自己組織化マップを用いた未病状態の診断と改善食の提示システムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年04
+#126 坂田 一郎 | 理工学研究科 生命科学部門／理学部 生体制御学科 | 自動:層[社会]度17
+  KW: 内分泌、消化管運動、脳腸相関、モチリン、グレリン
+  分野: ライフサイエンス, 代謝、内分泌学
+  論文: Purinergic ATP ‐ P2X7 Signaling Drives Colonic Giant Migrating Contraction in  ／ The role of the locus coeruleus in giant migrating contractions of colonic mot ／ Motilin stimulates food intake linked to gastric motility in Suncus murinus: S ／ Short Term Soft Pellet Diet Changes Intestinal Characteristics in Mice Karen M
+  科研費: 大腸強収縮運動及び排便を制御する脳神経核の同定と神経回路の解析 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月  ／ 胃腸管収縮ホルモンとして知られるモチリンの新規生理作用の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月01 ／ 胃腸管収縮ホルモンとして知られるモチリンの新規生理作用の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月 -
+#127 塚原 伸治 | 理工学研究科 生命科学部門／理学部 生体制御学科 | 自動:層[社会・自然]度30
+  KW: 社会行動、性的二型核、性差、性分化、脳、ホルモン
+  分野: ライフサイエンス, 神経科学一般 | ライフサイエンス, 生理学
+  論文: A male-dominant cell group expressing calbindin-D28K and androgen receptor in  ／ Sex difference in vasoactive intestinal polypeptide neural projection in the l ／ In ovo exposure to ethynylestradiol demasculinizes the vasotocin system in the ／ Emergence of the sex difference in calbindin D-28K neurons and the role of cal
+  科研費: 心の性を司る神経基盤の理解を目指した性的二型核の形成機構と生理機能の解析 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2026 ／ 脳内甲状腺ホルモンによる鳥類認知機能発達メカニズムの解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月01日  ／ こころの性とその多様性を生み出す神経基盤の解明を目指した性的二型核の解析 日本学術振興会, 科学研究費助成事業 基盤研究(C), 基盤研究(
+#128 小竹 敬久 | 理工学研究科 生命科学部門／理学部 分子生物学科 | 自動:層[社会]度17
+  KW: 植物細胞壁、糖ヌクレオチド、グルコマンナン、植物プロテオグリカン、アラビノガラクタン-プロテイン
+  分野: ライフサイエンス, 応用生物化学 | ライフサイエンス, 植物分子、生理科学
+  論文: Atypical endo-β-1,4-mannanases are necessary for normal glucomannan synthesis  ／ The rice BRITTLE CULM 4 gene encodes a membrane protein affecting cellulose sy ／ Defective Pollen Meiosis in Arabidopsis Due to Combined Arabinan and Galactan  ／ Glucomannan engineering highlights roles of galactosyl modification in fine-tu
+  科研費: 植物の2nの多細胞体の発生遺伝子の祖先的機能の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月 - 2028 ／ 機能性を高めるグルコマンナン高アセチル化の分子メカニズム 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月01日  ／ 細胞外プロテオグリカンによる植物のからだ作りの分子機構 日本学術振興会, 科学研究費助成事業 学術変革領域研究(A), 学術変革領域研究(A
+#129 山口 雅利 | 理工学研究科 物質科学部門／工学部 応用化学科 | 自動:層[社会・自然]度30
+  KW: 植物細胞壁、転写制御、植物生理
+  分野: ライフサイエンス, 植物分子、生理科学
+  論文: Atypical endo-β-1,4-mannanases are necessary for normal glucomannan synthesis  ／ Genetic defects in the CDP-choline pathway for phosphatidylcholine biosynthesi ／ Identification of CCR4C as a chloroplast-localized NADP(H) phosphatase regulat ／ The rice BRITTLE CULM 4 gene encodes a membrane protein affecting cellulose sy
+  科研費: 二次細胞壁を形成する道管要素と繊維細胞分化制御機構の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月01日  ／ 機能性を高めるグルコマンナン高アセチル化の分子メカニズム 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月01日  ／ 超高感度光干渉法による多元的植物の環境汚染ストレス・活性の無侵襲極短時間モニタ法 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#130 山口 祥一 | 理工学研究科 物質科学部門／工学部 応用化学科 | 自動:層[社会]度17
+  KW: 和周波発生、振動分光、界面、非線形レーザー分光、水、量子古典混合法、分子動力学シミュレーション、ラマン分光、超高速分光、二光子吸収
+  分野: ナノテク・材料, 基礎物理化学, 表面界面 | ナノテク・材料, 基礎物理化学, 振動分光 | 自然科学一般, 生物物理、化学物理、ソフトマターの物理, 物理化学 | 自然科学一般, 生物物理、化学物理、ソフトマターの物理, 非線形レーザー分光
+  論文: Development of Lipid-Tethered Fluorescence Correlation Spectroscopy and Its Ap ／ Environment-specific spectroscopic maps for water: Decoding the vibrational si ／ An Extended Mixed Quantum/Classical Approach for Quantitative Calculation of C ／ Application of a supported lipid bilayer for the leaflet-resolved analysis Tak
+  科研費: 水/水，水/氷，氷/氷界面の構造とダイナミクス 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月01日 - 202 ／ アミロイド形成を促す脂質‐蛋白質間相互作用の分子機構解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2019年04月01日  ／ 単結晶氷Ihの界面の構造とダイナミクスの研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2018年04月01日 - 2022
+#131 長嶋 宏樹 | 理工学研究科 物質科学部門／理学部 基礎化学科 | 自動:層[社会]度17
+  KW: パルスEPR、電子核二重共鳴、一重項分裂、光化学、光化学系II、光合成、電子スピン共鳴
+  分野: ナノテク・材料, 基礎物理化学, 物理化学
+  論文: A hidden property of the iron–sulfur protein in the mononuclear iron‐bound sta ／ Effect of frequency chirp on RYDMR spectrum in AWG-RYDMR system at low magneti ／ Anisotropic and Coherent Control of Radical Pairs by Optimized RF Fields Akihi ／ Synergetic Role of Conformational Flexibility and Electronic Coupling for Quan
+  科研費: 生体分子の構造が生み出す磁気応答機構 国立研究開発法人 科学技術振興機構, 戦略的創造研究推進事業（さきがけ）, 2024年10月 - 20 ／ 生体分子の構造が生み出す磁気応答機構 科学技術振興機構, 戦略的な研究開発の推進/戦略的創造研究推進事業/さきがけ, 2024年 - 202 ／ 任意波形磁気共鳴と磁場方向スイッチングによる新しいスピン操作と反応制御 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 202
+#132 渡辺 大輔 | ダイバーシティ推進センター／教育機構 学生相談・特別支援センター ピアサポートルーム／人文社会科学研究科 | 自動:層[人・社会・自然]度66
+  KW: ジェンダー、セクシュアリティ、性教育、授業研究
+  分野: 人文・社会, 教育学
+  論文: 包括的性教育って？ ～人権とジェンダー平等,多様性の尊重を基盤に～ 渡辺 大輔 チャイルドヘルス, 巻：28 , 号：8 , 開始ページ：566 , 終了ペ ／ 実践的な包括的性教育 : 未就学児に「性の多様性」について話すには? 渡辺大輔 チャイルドヘルス, 巻：27 , 号：9 , 開始ページ：702 , 終了ペ ／ 「性の権利」を基礎においた「包括的性教育」の必要性 渡辺大輔 都市問題, 巻：115 , 号：4 , 開始ページ：23 , 終了ページ：29 , 2024年 ／ 思春期における性の多様性と社会的課題 渡辺大輔 思春期学, 巻：40 , 号：4 , 開始ページ：321 , 終了ページ：327 , 2022年, ［査読有
+  科研費: 「多様性と包摂、および交差性」からみた「性の多様性」教育の課題に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 202 ／ ジェンダー平等と多様性を前提とする包括的性教育指針の提案と授業実践の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2019 ／ 戦後日本における性教育実践の社会運動史研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2018年04月01日 - 2023年
+#133 對馬 果莉 | ダイバーシティ推進センター／人文社会科学研究科 | 自動:層[人・社会]度38
+  KW: ハンナ・アーレント、ケアの倫理、フェミニスト理論
+  分野: 
+  論文: アーレントとケア——世界から追放された者たちのケア論 對馬 果莉 『現代思想2026年2月臨時増刊号 特集＝ハンナ・アーレント -生誕120年-』, 巻：5 ／ （博士論文）蔑視と神聖化に抵抗するケアの思想——フェミニスト・ケア論の視点からアーレント思想を読む 對馬 果莉 2024年, ［査読有り］ 学位論文（博士） ／ ケアする人と世界疎外 對馬 果莉 同志社グローバル・スタディーズ, 巻：11 , 開始ページ：195 , 終了ページ：212 , 2021年03月, ［査読 ／ アーレントの「リトルロック考」を読みなおす―—人格的一体性の保護としての教育 對馬 果莉 『唯物論と現代』 関西唯物論研究会 編, 号：53 , 開始ページ
+  科研費: ケア倫理の政治的源流―アーレント政治思想からサラ・ラディク哲学への継承と展開― 日本学術振興会, 科学研究費助成事業, 若手研究, 2026 ／ アーレント世界疎外論の射程——ケアのグローバル化に対する批判的研究 日本学術振興会, 科学研究費助成事業, 特別研究員奨励費, 2016年0
+#134 田代 美江子 | ダイバーシティ推進センター／人文社会科学研究科／副学長 | 自動:層[人・社会]度60
+  KW: セクシュアリティ、ジェンダー、包括的性教育、日本教育史、教育学
+  分野: 人文・社会, 教育学
+  論文: SRHRを確かなものとする包括的セクシュアリティ教育（CSE） エトセトラ 特集：SRHR, 巻：14 , 開始ページ：82 , 終了ページ：87 , 20 ／ 日本の学校における包括的セクシュアリティ教育の開始と実施 Takako Noguchi; Mieko Tashiro; Yoshimi Marui; Shu ／ 〈書評〉『性教育バッシングと統一協会の罠』浅井春夫(新日本出版社,2023年、224頁) ー包括的性教育の実現を目指して― 田代 美江子 教育, 巻：938 ／ 包括的性教育の必要性と可能性 : 人権的アプローチ、学習者中心アプローチ、共同アプローチの教育—特集 包括的性教育 : 性の学びをみんなのものに 田代 美江
+  科研費: 学際的視点から探る日本におけるダイバーシティ研究の課題と展望 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025年04月 - ／ 包括的性教育の実践を担う教員の研修モデル開発に関する総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月0 ／ ジェンダー平等と多様性を前提とする包括的性教育指針の提案と授業実践の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2019
+#135 神月 朋子 | 教育学部 学校教育教員養成課程 | 自動:層[人]度17
+  KW: 
+  分野: 
+  論文: 清瀬保二のフランス音楽受容 埼玉大学教育学部紀要（人文科学）, 巻：71 , 号：2 , 開始ページ：379 , 終了ページ：400 , 2022年09月, ／ 菅原明朗とフランス音楽――選択的受容と音楽観形成に関する考察 神月 朋子 埼玉大学教育学部紀要（人文科学）, 巻：71 , 号：1 , 開始ページ：235  ／ 菅原明朗と日本音楽――受容の過程および民族性の表現に関する考察 神月 朋子 埼玉大学教育学部紀要（人文科学）, 巻：71 , 号：1 , 開始ページ：251 ／ フランス留学未経験の日本人作曲家たちと近代フランス音楽―― 1920～30年代のフランス音楽受容例の考察 神月朋子 埼玉大学教育学部紀要（人文科学）, 巻：
+  科研費: 近代日本人作曲家のフランス音楽受容に見る異文化理解と伝統の創造（基盤Ｃ) 日本学術振興会, 基盤研究（C）, 2010年 - 2013年 神 ／ 近代日本人作曲家のフランス音楽受容に見る異文化理解と伝統の創造 ロームミュージックファンデーション, 音楽に関する研究への助成, 2010年 ／ 近代日本人作曲家のフランス音楽受容に見る異文化理解と伝統の創造 花王芸術・科学財団, 音楽の研究への助成, 2010年 - 2011年 神月
+#136 森 薫 | 教育学部 学校教育教員養成課程 音楽講座／教育学研究科 | 自動:層[人・社会]度49
+  KW: 音楽科教育、学習、知識、エスノグラフィー
+  分野: 人文・社会, 教科教育学、初等中等教育学
+  論文: Facilitating Pattern Recognition through Chanting in Early Childhood Kaoru MOR ／ 音楽の嗜好に関する調査データの社会学的分析（2）―― 質問票を用いた楽曲・人名の嗜好についての調査の結果と方法の検討―― 平石貴士; 森薫; 磯直樹 埼玉大 ／ Habitus and the relationship between youth culture and transition: A Bourdieus ／ 附属学校園と教員養成学部・教職大学院の点検の事例と今後の課題―附属学校園音楽科担当教員へのアンケート及びインタビュー調査による 菅 裕; 伊藤 真; 森 薫
+  科研費: 教科総合の視点を取り入れた就学前数学教育プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月01日  ／ 教科総合の視点を取り入れた就学前数学教育プログラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04月 - 2 ／ 現代日本の文化と不平等に関する社会学的研究：社会調査を通じた理論構築 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年0
+#137 亀﨑 美苗 | 教育学部 学校教育教員養成課程 家庭科講座／教育学研究科 | 自動:層[人・社会]度42
+  KW: 住居学
+  分野: 人文・社会, 家政学、生活科学
+  論文: 木造建築・和室の体験を通した住生活文化の展開 : 住教育における木育の実践 佐々木 唯; 亀﨑 美苗 埼玉大学紀要. 教育学部, 巻：74 , 号：1 ,  ／ 若者の自立支援に向けた生活環境整備 ――学校・教育・地域の連携による社会的養護―― 佐々木唯; 亀﨑美苗 埼 玉 大 学 紀 要 （教育学部）, 巻：73  ／ 地域連携による木育の展開 : 家庭科教育における 佐々木 唯; 亀﨑 美苗 埼玉大学紀要. 教育学部, 巻：73 , 号：1 , 開始ページ：139 , 終
+  科研費: 和の住生活文化の継承・創造と海外発信のための教育プログラムの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2025年04月 ／ 「住まい方知」の構成要素把握と住居学学習のこれからのあり方に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2021年 ／ 和の住まい方教育に関する基礎的研究～和の生活文化の継承と創造を目指して～ 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2020
+#138 吉川 はる奈 | 教育学部 学校教育教員養成課程 家庭科講座／教育学部／教育学研究科 | 自動:層[人・社会]度45
+  KW: 
+  分野: 人文・社会, 子ども学、保育学
+  論文: 中学校家庭科「家族・家庭生活」授業に対する生徒の意識の検討 棚澤飛鳥; 吉川はる奈 埼玉大学教育学部附属教育実践総合センター紀要, 巻：24 , 2026年 ／ 母親の語りにみる子育てにおける喜びと不安の変化―育児休業からの復職直後の母親へのインタビュー調査から― 安東英里佳; 吉川はる奈 埼玉大学教育学部附属教育実 ／ 高等学校の英語科論理表現と家庭科の教科等横断的授業実践研究 関根泰子; 吉川はる奈 巻：74 , 号：2 , 開始ページ：23 , 終了ページ：42 , 2 ／ 小学生の生活と遊びにおける異年齢での関わりの特徴－放課後児童クラブを中心にー 安部千香子; 吉川はる奈 埼玉大学紀要教育学部, 巻：74 , 号：1 , 2
+  科研費: リスク予防と自立支援を基軸とした子育て主体者の成長支援モデルの構築 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2017年04 ／ 日本における乳幼児期のESD －地域で育つ・地域を創る保育・教育モデルの検討－ 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2 ／ 子どもの育ち、子育てを支援する学校・施設の木質化とその評価 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2014年04月 - 
+#139 池上 尚 | 教育学部 学校教育教員養成課程 国語講座／教育学研究科 | 自動:層[人]度21
+  KW: コーパス、意味変化、語彙史、日本語史
+  分野: 人文・社会, 日本語学
+  論文: 水分多寡にまつわる形容表現小史 池上尚 日本水文科学会誌, 巻：56 , 開始ページ：21 , 終了ページ：32 , 2026年03月, ［査読有り］ ,  ／ 同一著者による複数テキスト間の文体差―読み手の年齢層、話題、レジスターから― 池上尚 埼玉大学国語教育論叢, 号：26 , 開始ページ：17 , 終了ページ ／ 近世における心身の快・不快表現―大蔵流狂言を中心に― 池上尚 国文学研究, 巻：197 , 開始ページ：28 , 終了ページ：39 , 2022年11月,  ／ CHJ-WLSP: Annotation of `Word List by Semantic Principles' Labels for the Corp
+  科研費: 文体分析の授業実践に向けた中学校国語科教科書コーパスの構築と活用 一般財団法人言語教育振興財団, 令和２年度研究助成金, 2020年04月  ／ 日本語歴史コーパスに対する統語・意味情報アノテーション 日本学術振興会, 科学研究費補助金(基盤研究(A)) 研究分担者, 基盤研究(A), ／ 統語・意味情報付き形容詞を実装した通時コーパスによる中古形容詞の意味・用法研究 日本学術振興会, 科学研究費補助金(若手研究(B)) 研究代
+#140 高橋 雅也 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[人・社会・自然]度59
+  KW: ナラティブ、都市民俗、都市空間、地域文化、地域社会
+  分野: 人文・社会, 社会学
+  論文: 「復興と祭礼行事―富岡町の夏祭りとえびす講市」『分化・複層化する原発事故避難者ネットワーク／コミュニティの類型と変容に関する研究 』 高橋雅也 開始ページ： ／ 観光社会学の理論と展開―ジョン・アーリの所論と観光地域づくりへの示唆 高橋雅也 西日本社会学会年報, 巻：15 , 開始ページ：33 , 終了ページ：43  ／ 18歳選挙権の導入にともなう主権者教育の実践 歌代圭介; 高橋雅也 教育実践総合センター紀要, 巻：16 , 開始ページ：97 , 終了ページ：104 ,  ／ 「都市祭礼における文化継承の規範的性格」 高橋 雅也 『埼玉大学紀要（教育学部）』渋谷治美教授退職記念特集号, 巻：63 , 号：1 , 開始ページ：241
+  科研費: 震災遺構をめぐるケアツーリズムの社会学的研究 日本学術振興会, 科学研究費助成事業, 若手研究(B), 2016年04月 - 2020年03 ／ 分化・複層化する原発事故避難者ネットワーク／コミュニティの類型と変容に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#141 桐谷 正信 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[人・社会]度57
+  KW: 社会科教育、歴史教育、公民教育、多文化教育、シティズンシップ教育
+  分野: 人文・社会, 教科教育学、初等中等教育学
+  論文: 社会科教科書は多文化社会日本を映し出す鏡となったのか？ 桐谷正信 中研紀要 教科書フォーラム, 巻：25 , 開始ページ：70 , 終了ページ：73 , 2 ／ 18歳成人時代のよりよい社会を築く公民を育むために 桐谷正信 北海道公民教育研究, 巻：Vol.1(創刊号) , 開始ページ：11 , 終了ページ：35 , ／ グローバル時代における多文化的社会科教育 桐谷正信 社会科教育研究, 号：134 , 開始ページ：37 , 終了ページ：49 , 2018年09月 ／ 人口減少社会における多文化教育の必要性 桐谷正信 研究報告 人口減少問題と学校教育・公益財団法人中央教育研究所, 巻：90 , 開始ページ：112 , 終了
+  科研費: 社会科・公民科における市民リテラシーを育む小中高一貫主権者教育カリキュラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 社会科・公民科における市民リテラシーを育む小中高一貫主権者教育カリキュラムの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 社会系教科における多文化的シティズンシップの育成に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2020年04月01
+#142 水上 香織 | 教育学部 学校教育教員養成課程 社会講座／教育学研究科 | 自動:層[人]度17
+  KW: 歴史学、南アジア、インド人移民、イギリス植民地期インド、パンジャーブ、環太平洋地域、香港、上海、マニラ、バンクーバー
+  分野: 人文・社会, アジア史、アフリカ史, 南アジア史
+  論文: 20世紀初頭におけるインド人移民の環太平洋地域間移動（博士論文） 水上香織 東京大学大学院人文社会系研究科（博士課程）, 2024年01月, ［査読有り］  ／ Interregional Connectivity among Indian Immigrants: A Series of Protests again ／ 20世紀初頭北米におけるインド人移民入国拒否問題と寄港地マニラ 水上香織 史学雑誌, 巻：132 , 号：3 , 開始ページ：29 , 終了ページ：53 , ／ Staying in Japan, Working beyond Japan: Perspectives from Japanese Sources on 
+  科研費: 1900～1930年におけるインド人移民の環太平洋地域間関係 日本学術振興会, 科学研究費助成事業, 特別研究員奨励費, 2025年04月  ／ インド系移民の相互扶助的活動と同朋意識 住友生命保険相互会社, 第12回未来を強くする子育てプロジェクト・スミセイ女性研究者奨励賞, 201 ／ 植民地期インドにおける移民認識の変容と移民行政：19-20世紀転換期を中心に 三島海雲記念財団, 個人研究奨励金, 2016年07月 - 2
+#143 葉石 光一 | 教育学部 学校教育教員養成課程 特別支援教育講座／教育学研究科 | 自動:層[人・社会・自然]度59
+  KW: 行動調整、運動、視覚機能、知的障害児・者
+  分野: 人文・社会, 特別支援教育 | 人文・社会, 実験心理学
+  論文: 病弱者における学習指導が自尊感情に及ぼす影響 八島猛; 小林圭介; 葉石光一; 大庭重治 上越教育大学特別支援教育実践研究センター紀要, 巻：32 , 開始 ／ 特別支援教育と通級による指導：現状と課題 浅田晃佑; 葉石光一 埼玉大学紀要 教育学部, 巻：74 , 号：2 , 開始ページ：13 , 終了ページ：21  ／ 知的障害児における口頭数詞からアラビア数字表記への変換処理の特徴 河野武志; 葉石光一 埼玉大学紀要 教育学部, 巻：73 , 号：2 , 開始ページ：14 ／ 知的障害児の数表記の学習に対する心理特性と指導環境の影響 河野武志; 葉石光一 発達障害支援システム学研究, 巻：23 , 号：1 , 開始ページ：45 ,
+  科研費: 知的障害者の実行機能の発達機序の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月 - 2028年03月 池田 ／ 知的障害者における共同行為による認知機能の拡張と課題遂行支援 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04月01 ／ 知的・発達障害者の課題遂行支援におけるジョイント・アクションの応用可能性の検討 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2
+#144 名越 斉子 | 教育学部 学校教育教員養成課程 特別支援教育講座／教育学研究科 | 自動:層[人・社会]度30
+  KW: 
+  分野: 人文・社会, 特別支援教育
+  論文: 小中学生用教師評定日本語版マクロスキー実行機能尺度(J-MEFS)の妥当性検証 名越斉子・山口一大・石隈利紀 心理学研究, 巻：96 , 号：1 , 開始ペ ／ 学習者エージェンシーを育むUDLガイドライン3.0 名越斉子; 竹前セルズ奈津子; バーンズ亀山静子; 川俣智路 埼玉大学紀要教育学部, 巻：74 , 号： ／ ADHDの特性を踏まえた教育 : 心理・生理・病理特性の研究知見をエビデンスとして 名越斉子 埼玉大学紀要 教育学部, 巻：73 , 号：2 , 開始ページ ／ 算数に拒否感を示す同時処理優位の小学5年生男児に対する 通級指導教室における指導―具体的操作により意欲を育て，作問活動により定着を促しながら― 山下公司・岩
+  科研費: 発達障害特性のある子どもの実行機能と知能検査のパフォーマンスに関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025 ／ 発達障害児のための自己調整機能アセスメントの開発 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2017年04月01日 - 20 ／ 発達障害児の適応スキル評定における保護者と教員のずれに関する探索的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2014年
+#145 山中 冴子 | 教育学部 学校教育教員養成課程 特別支援教育講座／教育学研究科 | 自動:層[人・社会]度60
+  KW: インクルーシブ教育、障害者教育・特別支援教育、トランジション、オーストラリア
+  分野: 人文・社会, 特別支援教育
+  論文: 障害のある子どもの「意見を聴かれる権利」と保育・教育実践 山中冴子; 楠凡之 障害者問題研究, 巻：53 , 号：3 , 開始ページ：10 , 終了ページ： ／ 小学校におけるインクルーシブ教育システムの構築に関する一考察： 自閉症・情緒障害学級に在籍する児童の交流及び共同学習のあり方に注目して 清水亮太; 山中冴子 ／ 諸外国におけるインクルーシブ教育に関する動向 佐藤利正・冠雄祏・土屋忠之・吉利宗久・横尾俊・渡邉あや・是永かな子・千賀愛・李熙馥・ 山中冴子・田尻由起 国立 ／ 改訂オーストラリアン・カリキュラムにおける障害のある児童生徒を包摂するための方策と論点ーヴィクトリア州とニューサウスウェールズ州の取り組みを踏まえてー 山中
+  科研費: オーストラリアにおけるインクルーシブ・カリキュラムの構造と展開ー体育を中心に 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20 ／ 欧米8カ国のインクルーシヴ教育における合理的配慮のあり方に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2010年  ／ オーストラリアのトランジションにおける学校教育機能;福祉、雇用との連関 日本学術振興会, 科学研究費助成事業, 若手研究(B), 2008年
+#146 三橋 翔太 | 教育学部 学校教育教員養成課程 特別支援教育講座／教育学研究科 | 自動:層[人・社会]度34
+  KW: 知的障害、自閉スペクトラム症、内言、行動制御、記憶、スクリプト
+  分野: 人文・社会, 実験心理学 | 人文・社会, 特別支援教育
+  論文: Script Execution and Turning Back by Children with Intellectual Disability: An ／ 知的障害児の心理特性に応じた道徳科授業の工夫 青木 利樹; 三橋 翔太; 大竹 くるみ; 奥住 秀之; 小林 巌 東京学芸大学紀要. 機構, 巻：77 ,  ／ 障害物回避行動の発達に関する実験研究－幼児への健康・安全教育および安全な保育環境を考えるために－ 江尻桂子; 三橋翔太; 髙橋和将; 清水優香梨; 野島歌恋 ／ 特別な支援が必要な児童の支援を視野に入れた幼保小連携に関する実態-公立小学校・義務教育学校を対象とした調査より- 青木利樹; 佐藤彩美; 田中亮; 三橋翔太
+  科研費: 障害児をケアする家族の就業と健康ー実態把握と包括的支援に向けた大規模調査研究ー 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2 ／ 知的障害児のオノマトペによる行動制御についての研究 日本学術振興会, 科学研究費助成事業, 若手研究, 2024年04月01日 - 2027 ／ 知的障害児・者の心理機能における内言の役割の解明と介入効果の検証 日本学術振興会, 科学研究費助成事業, 特別研究員奨励費, 2019年04
+#147 寺薗 さおり | 教育学部 学校教育教員養成課程 乳幼児教育講座／教育学研究科 | 自動:層[人]度21
+  KW: 
+  分野: 人文・社会, 子ども学、保育学
+  論文: 医教連携による小学6年生に対する親準備教育・児童虐待予防プログラム開発に向けて 是松聖悟; 吉川はる奈; 安藤聡彦; 細川江利子; 寺薗さおり; 西尾尚美; ／ 保育・教育機関を利用する保護者の子どもの健康管理 : 項目の内容妥当性の検討 寺薗 さおり; 山口 桂子 埼玉大学紀要. 教育学部, 巻：73 , 号：1  ／ 母親の主観的幸福感を促進する育児行動の構造－自己決定理論に基づく検討－ 寺薗さおり 小児保健研究, 巻：81 , 号：1 , 開始ページ：24 , 終了ペー ／ わが国における母親の育児行動に関する研究動向 寺薗さおり、浜崎隆司 埼玉大学紀要、教育学部, 巻：71 , 号：2 , 開始ページ：267 , 終了ページ：
+  科研費: 保育者養成における「保護者の子どもの健康管理」アセスメント教育モデルの開発と検証 日本学術振興会, 科学研究費助成事業, 基盤研究(C),  ／ 感覚過敏を示す幼児が受け入れやすい音・リズムとしての「母体心拍音」の可能性 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 202
+#148 小田倉 泉 | 教育学部 学校教育教員養成課程 乳幼児教育講座／教育学研究科 | 自動:層[人]度28
+  KW: 
+  分野: 人文・社会, 教育学
+  論文: レット症候群の子どもとの関わりにおけるユマニチュードの「人間的関わり」の意義に関する考察 : レット症候群の少女による手記を手掛かりに 小田倉泉 埼玉大学紀 ／ コルチャックの権利論における子どもを「人間」として見ることの意味 : 主著『子どもをいかに愛するか』を基にして 小田倉泉 埼玉大学紀要 教育学部, 巻：73 ／ Dr.コルチャック著『子どもをいかに愛するか』を読む(14)遊びの中にいる子どもを知ること 小田倉 泉 子どものしあわせ : 母と教師を結ぶ雑誌 / 日本子 ／ Dr.コルチャック著『子どもをいかに愛するか』を読む(8)生きた身体機構が応えるままに 小田倉 泉 子どものしあわせ : 母と教師を結ぶ雑誌 / 日本子ども
+  科研費: レット症候群の子どもへの保育者の応答技術の開発 －ユマニチュードを基にして－ 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20 ／ ユマニチュードを用いた「対話的保育のための行動指針」の作成 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2016年04月01日 ／ 子どもの権利尊重の教育実践のための教師・保育者研修プログラムの開発 日本学術振興会, 科学研究費助成事業, 若手研究(B), 2012年04
+#149 磯田 三津子 | 教育学部 学校教育教員養成課程 臨床教育実践学講座／教育学研究科 | 自動:層[人・社会]度53
+  KW: 教育方法 教育臨床 多文化共生 音楽教育
+  分野: 人文・社会, 教育学
+  論文: 川口市立芝西中学校陽春分校(夜間中学)の音楽授業にみるインクルージョン : 外国につながりのある生徒を対象とした「文化に関連した指導法」をめぐって—特集 音 ／ 教育における音楽の可能性 磯田三津子 時報市町村教委, 巻：313 , 2024年11月 ／ 人種・民族マイノリティの子どもたちの学力形成と教師の専門性 : ラドソン－ビリングスの「文化に関連する指導法」からの示唆 磯田三津子 埼玉大学紀要. 教育学 ／ アメリカ合衆国の「文化に関連した指導」における社会正義の考え方 ―ヒップホップの教材としての意義に着目して 磯田三津子 音楽教育学, 巻：50 , 号：2 
+  科研費: 大阪府の民族学級を核とした生活・総合の授業実践と学校カリキュラム 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2023年04月 ／ 外国人集住地域の小学校と在日外国人児童生徒教育のカリキュラム 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2019年04月 - ／ 社会正義をことばで伝える教育方法に関する研究―ヒップホップを用いた授業実践の開発― 公益財団法人 博報堂教育財団, 第15回 児童教育実践に
+#150 内河 水穂子 | 教育学部 附属教育実践総合センター／教育学研究科 | 自動:層[人・社会]度45
+  KW: 特別支援教育，インクルーシブ教育，チーム支援，教職，生徒指導，教育相談，学校心理学
+  分野: 人文・社会, 特別支援教育 | 人文・社会, 教育心理学
+  論文: ケース会議に焦点をあてた特別支援教育コーディネーター研修の効果 内河水穂子; 髙橋健 埼玉大学教育学部附属教育実践総合センター紀要, 号：24 , 開始ペー ／ 非行・問題行動の研究動向～矯正教育と学校教育の取り組みを中心に～ 名古美和; 内河水穂子 埼玉大学教育学部附属教育実践総合センター紀要, 号：24 , 開始 ／ 教育学部学生の教職志望に影響を与える要因の研究 内河水穂子 埼玉大学教育学部附属教育実践総合センター紀要, 号：第23号 , 開始ページ：33 , 終了ペー ／ 学校茶道を取り入れた生活単元学習の効果の検討 安達大輔; 寺田理衣; 内河水穂子 埼玉大学教育学部附属教育実践総合センター紀要, 号：第23号 , 開始ペー
+  科研費: 文部科学省教員講習開設事業補助金「新たな教師の学び」に対応したオンライン研修コンテンツ開発事業「全て教師・管理職のための特別支援教育専門性向 ／ 文部科学省教員講習開設事業補助金「新たな教師の学び」に対応したオンライン研修コンテンツ開発事業「特別支援学級の指導充実に向けて～特別支援学級
+#151 関 由起子 | 教育学部 養護教諭養成課程 学校保健学講座／教育学研究科 | 自動:層[人・社会・自然]度66
+  KW: 医療事故、HIV/AIDS、がん、健康行動、労働環境、医療安全
+  分野: ライフサイエンス, 医療管理学、医療系社会学
+  論文: 社会的孤立状態にある薬害HIV感染血友病等患者への訪問看護師による健康訪問相談事業 : 事例分析による事業へのニーズと意義—Health Consultat ／ 教職志望の学生への一次救命処置に関する講義方法と課題―学校事故の実態理解と救命活動への自信の変化に着目して― 関 由起子; 桐淵 博 日本臨床救急医学会雑誌 ／ 一般教員の一次救命処置実践力向上を目指して—児童死亡事故の教訓を踏まえたさいたま市の取り組みの評価— 関 由起子; 桐淵 博 日本健康教育学会誌, 巻：29 ／ 看護師の多重課題及び業務中断の検討 : Time and Motion Study、ビデオ分析法を用いて 関 由起子; 高山 智子 保健医療社会学論集, 巻
+  科研費: 感染症陽性者の生活・人生と社会的なあり方の意義に基づく新たなモデル構築の試み 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽),  ／ 「チーム学校」による心身緊急時等対応体制構築のための教育プログラム開発と情報支援 日本学術振興会, 科学研究費助成事業, 基盤研究(B),  ／ 「チーム学校」による心身緊急時等対応体制構築のための教育プログラム開発と情報支援 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 
+#152 下野 純平 | 教育学部 養護教諭養成課程 学校保健学講座／教育学研究科 | 自動:層[人・社会]度34
+  KW: 小児看護、家族看護、新生児看護、学校看護、学校保健、質的研究、障害児、医療的ケア
+  分野: ライフサイエンス, 生涯発達看護学, 小児看護学
+  論文: 教育学部生が捉える家族および学校・家族間の連携のあり方－教育学部生を対象とした授業のアンケート分析から－ 下野純平; 関由起子; 遠藤麻子; 齋藤千景; 西 ／ NICU退院児フォローアップ外来における看護実践の現状と看護職の思い 下野純平; 遠藤麻子 日本小児看護学会誌, 巻：34 , 開始ページ：197 , 終了 ／ NICU退院児フォローアップ外来における看護実践の実態 下野純平; 遠藤麻子; 濱中喜代 日本小児看護学会誌, 巻：33 , 開始ページ：79 , 終了ペー ／ 在宅療養生活を継続している学童期の医療的ケア児とその家族に対する訪問看護師の支援の現状とその課題 遠藤麻子; 下野純平; 濱中喜代 日本小児看護学会誌, 巻
+  科研費: 早産児の両親を支援するフォローアップ外来における看護援助開発に向けた基礎的研究 日本学術振興会, 科学研究費助成事業, 若手研究, 2021 ／ 脳性麻痺発症のリスクが高い早産児の両親の父親役割遂行に向けた調整を支える看護援助 日本学術振興会, 科学研究費助成事業（若手研究（B））,  ／ 重症心身障害児者通所施設看護師の実践能力向上支援方法の開発にむけた基礎的研究 日本学術振興会, 科学研究費助成事業（研究活動スタート支援）,
+#153 谷津 修一 | 教育機構 学生相談・特別支援センター 障がい学生支援室 | 自動:層[人・社会]度53
+  KW: 障がい学生支援, 大学における合理的配慮, 障がい者の権利擁護
+  分野: 
+  論文: 令和元年度 流通経済大学学生相談室活動報告 谷津 修一 流通経済大学学生相談室年報, 巻：11 , 開始ページ：25 , 終了ページ：26 , 2020年1 ／ 平成30年度 流通経済大学学生相談室活動報告 谷津 修一 流通経済大学学生相談室年報, 巻：10 , 開始ページ：25 , 終了ページ：26 , 2019年 ／ UPIからみた平成30年度本学新入生の特徴について 谷津 修一 流通経済大学学生相談室年報, 号：10 , 開始ページ：8 , 終了ページ：23 , 201 ／ 平成29年度 流通経済大学学生相談室活動報告 谷津 修一 流通経済大学学生相談室年報, 巻：9 , 開始ページ：22 , 終了ページ：23 , 2018年1
+  科研費: 
+#154 山田 真弓 | 教育機構 基盤教育研究センター | 自動:層[人・自然]度42
+  KW: United Nations, Sustainable Development, Sustaining Peace, Disaster Risk Reduction, Climate Change, Global Youth, SDGs、国連、持続可能な開発、持続する平和、気候変動、防災、グローバル・ユース, SDGs.
+  分野: 人文・社会, 政治学 | 人文・社会, 地域研究 | 人文・社会, 国際関係論
+  論文: 岐路に立つ南スーダン ー 国家建設支援と国内統治の問題 山田真弓 岐路に立つアフリカ, 巻：210 , 開始ページ：47 , 終了ページ：62 , 2023 ／ 人道・開発 (Humanitarian Development) と平和構築における国連の役割：南スーダン共和国の現状と課題 山田真弓 日本国際政治学会 国 ／ COVID-19危機と人道支援 山田真弓 立命館国際研究, 巻：33 , 号：1 , 開始ページ：159 , 終了ページ：172 , 2020年06月, ［ ／ 国連平和維持活動（UNPKO)に関するキャビアート（CAVEAT)の考察から：変わりゆく国連平和活動の現状と文民保護 山田真弓 立命館国際研究, 巻：32 
+  科研費: 平和構築プロセスにおける国連の役割: 南スーダン共和国の事例 日本学術振興会, 科学研究費助成事業 研究活動スタート支援, 研究活動スタート ／ Urbanisation and Community Based Disaster Management (CBDM) United Nat
+#155 石阪 督規 | 教育機構 基盤教育研究センター／教育機構 キャリアセンター | 自動:層[人・社会]度34
+  KW: 男女共同参画、若年無業者、地域創生、社会学
+  分野: 人文・社会, 社会学
+  論文: 
+  科研費: 集落法人の展開と農村社会構造に関する研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2010年 - 2012年 秋葉 節夫; ／ 日系ブラジル・ペルー人のソシオセントリック・ネットワークの機能の社会学的調査 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 20 ／ 農山村地域居住高齢者への遠隔地介護・支援に関する研究 日本学術振興会, 科学研究費助成事業, 若手研究(B), 2004年 - 2006年 
+#156 趙 丹寧 | 教育機構 多文化共修センター | 自動:層[人]度17
+  KW: 森田療法 感動 留学生 ウクライナ心理支援
+  分野: 人文・社会, 社会心理学 | 人文・社会, 臨床心理学
+  論文: 戦時下における生活と教育：ウクライナ人教師のメンタルヘルス支援に向けた森田療法的アプローチ D. Zhao; O. Nikolenko; K. Nikole ／ 戦時下のウクライナ人教師に対する心理的支援：森田療法に基づく学習ガイド D. Zhao; O. Nikolenko; K. Nikolenko; L. Kr ／ 戦時下におけるウクライナ人教師の心理的課題と教育的創造性：森田療法の可能性に関するさらなる探求 D. ZHAO; O. NIKOLENKO; K. NIKO ／ 中国人留学生の対人不安とその対処―森田療法のグループ学習の試み 趙 丹寧; 宮崎 さおり; 松浦 隆信; 久保田 幹子 精神療法, 巻：51巻 , 号：4号
+  科研費: ウクライナ教師の心理支援における森田療法の応用可能性―不安対処を中心にー 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2026 ／ ウクライナの子供の心理支援における森田療法の応用―教育関係者への心理教育を通して－ 公益財団法人メンタルヘルス岡本財団, 研究活動助成金,  ／ 留学生の適応不安における森田療法的アプローチの応用 公益財団法人メンタルヘルス岡本記念財団, 研究活動助成金, 2023年 - 2025年
+#157 近江 翼 | 教育機構 保健センター／教育機構 学生相談・特別支援センター 学生相談室 | 自動:層[人・社会]度38
+  KW: 
+  分野: ライフサイエンス, 精神神経科学, リエゾン精神医学 老年精神医学 精神保健学 地域精神医学
+  論文: 発達障害の精神医学的位置づけ 近江 翼 埼玉大学紀要（教養学部）, 巻：61 , 号：2 , 2026年, ［筆頭著者, 責任著者］ ／ eIF5 stimulates the CUG initiation of RAN translation of poly-GA dipeptide rep ／ 本学学生のメンタルヘルスケア －メンタルヘルスチェック体制の構築に向けて－ 近江 翼; 落合 洋士 埼玉大学紀要（教養学部）, 巻：59 , 号：2 , 2 ／ C9orf72遺伝子変異FTDの治療法開発に向けたRAN翻訳調整因子の探索 後藤 志帆; 森 康治; 宮本 哲愼; 魚住 亮太; 山下 智子; 赤嶺 祥真;
+  科研費: 令和5年度ヘルスケア産業基盤高度化推進事業（サステナブルな高齢化社会実現及び当事者参画型開発普及に向けた関連事業） 経済産業省, 2023年 ／ 高齢精神障害者支援体制の構築に求められる諸課題の調査と考察 公益財団法人 三井住友海上福祉財団, 2022年11月 - 2023年11月 埼 ／ 前頭側頭型認知症の病態における細胞ストレス関連翻訳機構の関与について 日本学術振興会, 科学研究費助成事業 若手研究, 2019年 - 20
+#158 岡部 正義 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人・社会・自然]度59
+  KW: 開発経済学、教育経済学、家計経済学、家族経済学、教育開発、農村経済、行動経済学、労働市場、逆編入、社会的排除、インフォーマリティ研究、規範、慣習、制度、時間非整合性、地域研究と経済学、フィリピン、東南アジア
+  分野: 人文・社会, 経済政策 | 人文・社会, 地域研究 | 人文・社会, 公共経済、労働経済 | 環境・農学, 農業社会構造 | 人文・社会, 教育社会学
+  論文: Unintended Effect of Mothers’ Labor Force Participation on Child Time Allocati ／ Boys’ Underperformance, Teacher Scoring Bias, and Unbalanced Teacher Market in ／ フィリピン就学前教育義務化政策による就学前教育・初等教育接続の変化：教育統計および全国世帯調査データを用いて 堀家望仁香; 岡部正義 『共立国際研究』, 巻 ／ 「石ころ」たることを捨て「巻き込み巻き込まれ」を目指す現地主義研究者の来し方にふれて 岡部正義 『東洋文化』, 巻：102 , 開始ページ：147 , 終了
+  科研費: リバース・ジェンダー・ギャップ（RGG）の国際比較：地域研究の視座で読みとく多層性 日本学術振興会, 科学研究費助成事業 基盤研究（A）,  ／ 男子教育離脱と社会経済・政治的インフォーマリティの交錯：アジア3か国比較地域研究 日本学術振興会, 科学研究費助成事業 基盤研究（B）, 総 ／ 途上国における中等教育の制度拡充とその政策効果に関する実証研究：フィリピンの事例 日本学術振興会, 科学研究費助成事業 若手研究 / 経済学
+#159 大仲 千華 | 人文社会科学研究科 経済学研究領域／経済学部 経済学科 | 自動:層[人]度25
+  KW: 平和構築、紛争当事者、関係変容、仲裁、和平合意履行メカニズム、紛争変容、和平調停、対話、南スーダン
+  分野: 人文・社会, 国際関係論, 紛争変容、平和構築、関係変容、調停、仲裁、対話、和平合意
+  論文: 法と公共政策メジャーへの招待 ー東日本大震災から 15年：トラウマ再考ー 社会科学論集, 号：167 , 2026年03月 研究論文（大学，研究機関等紀要） ／ 和平合意の関係変容における役割 ー南北スーダン包括和平合意(CPA)履行監視メカニズムを事例としてー 国際開発学会第35回全国大会・人間の安全保障学会第14 ／ 『民族、開発、紛争予防ー不平等と差別の是正にむけて』 国際協力事業団国際協力総合研修所発行準客員研究員報告書, 2003年06月 ／ 「東ティモールの独立と『国民文化』の創造ー国連暫定統治下の東ティモールからー」 PRIME15号, 明治学院大学国際平和問題研究所発行, 開始ページ：83 
+  科研費: 和平合意の紛争当事者の関係変容における役割についてー南北スーダン和平合意の検証 科学研究費助成事業 基盤研究(C), 2025年04月 - 
+#160 市江 愛 | 人文社会科学研究科 言語学研究領域／教養学部 教養学科／教育機構 日本語教育センター | 自動:層[人]度25
+  KW: 日本語教育学、第二言語習得、通言語的影響、Function-to-form Analysis、Crosslinguistic Influence、Conceptual Transfer
+  分野: 人文・社会, 外国語教育, 第二言語習得研究 | 人文・社会, 日本語教育
+  論文: 多文化共生社会の構築を目指す支援者・当事者の取り組み－TMU サステナブル研究推進機構サステナブルスタートアップ調査より－ 岡村 郁子; 市江愛; ラナウィ ／ 東京都台東区における多文化共生に向けた取り組み－多文化共生コーディネーターの内省から－ 市江愛; 山藤弘子 国際学報, 号：3 , 開始ページ：32 , 終 ／ アカデミック・ライティング・ワークショップの実施経験が与える学びとプレFD としての可能性 市江愛; 河野静香; 菱谷怜; 山岸哲也; 松岡竜大 国際学報, ／ 言語景観調査を通じた国際共修の試み―多文化共生に向けた日本語授業の実践から― 市江愛; 川久保華世; 烏日哲 成城大学 共通教育論集, 号：16 , 開始ペ
+  科研費: 日本語アカデミック・ライティング支援のチューター育成における研修転移と熟達化 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20 ／ 条件表現の概念差における中国人日本語学習者の思考過程の解明 日本学術振興会, 科学研究費助成事業, 若手研究, 2024年04月 - 202
+#161 井上 史 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[人]度21
+  KW: 沖縄、グローバルヒストリー、トランスインペリアルヒストリー、トランスナショナルヒストリー、日本近現代史、沖縄・日本・アメリカ関係史、日米関係史、外交史、社会運動史、平和研究、史学史
+  分野: 人文・社会, ヨーロッパ史、アメリカ史, アメリカ外交史 | 人文・社会, 日本史, 現代史 | 人文・社会, 史学一般, 沖縄・日本・アメリカ関係史
+  論文: 日米トランスインペリアルヒストリーとしての日系アメリカ人史－－あるハワイ沖縄移民における包摂的レイシズムと二世兵ナショナリズムの展開 井上 史 年報日本現代 ／ Japanese Solidarity with U.S.-Occupied Okinawa in the 1950s: Historical Reflec ／ 比嘉トーマス太郎と第二次世界大戦 ―人種・戦争協力・沖縄をめぐる思想および態度の考察― 井上 史 『人間文化研究機構ネットワーク型基幹研究プロジェクト 「日 ／ Rethinking the Power of the Voiceless: The Universal Declaration of Human Righ
+  科研費: 安全保障と人権 戦後沖縄・日本事例をめぐる歴史学的実証研究 日本学術振興会 科学研究費助成事業, 国際共同研究加速基金（国際先導研究）「国際 ／ 講和後日本および占領下沖縄における米軍刑事裁判権政策の史的展開 日本学術振興会, 科学研究費助成事業, 若手研究（日本史）, 2025年04
+#162 中村 大介 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[人・社会]度34
+  KW: モンゴル、草原地帯、ガラス、装身具、墓制、青銅器、東アジア
+  分野: 人文・社会, 考古学
+  論文: 殷代の車馬導入経路 中村 大介 埼玉大学紀要. 教養学部, 巻：61 , 号：1 , 開始ページ：115 , 終了ページ：126 , 2025年09月 te ／ 東胡の後裔 中村大介 待兼山考古学論集Ⅳ, 開始ページ：31 , 終了ページ：40 , 2025年03月, ［筆頭著者］ 日本語, 論文集(書籍)内論文 共 ／ 匈奴のガラス : 草原の道と古シルクロード 中村大介 中央評論, 巻：77 , 号：4 , 開始ページ：35 , 終了ページ：44 , 2025年02月,  ／ Dating and interaction of the Xiongnu according to the Han mirror Daisuke Naka
+  科研費: アルタイ地域における騎馬遊牧社会の形成と東西交易路の活性化に関する学際的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 20 ／ 囲壁施設・生産遺跡を中心とした初期遊牧国家の考古学的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2023年04月01日  ／ 初期国家形成期における山城地域の地域開発と地方政体の成長に関する包括的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 202
+#163 井上 智勝 | 人文社会科学研究科 史学研究領域／教養学部 教養学科 | 自動:層[人・社会]度34
+  KW: 日本史、近世史、宗教社会史、東アジア、吉田神道、儒学、儒教、国家祭祀、神社史、神社、神職、神道
+  分野: 人文・社会, 日本史 | 人文・社会, 思想史
+  論文: 正徳年間における出羽久保田藩の式内社再興と山林政策 井上智勝 埼玉大学 教養学部, 巻：61 , 号：2 , 開始ページ：(17) , 終了ページ：(33) ／ 岩槻遷喬館への菅神奉斎と児玉南柯の思想（下） 埼玉大学紀要（教養学部）, 巻：61 , 号：1 , 開始ページ：(1) , 終了ページ：(15) , 202 ／ 岩槻遷喬館への菅神奉斎と児玉南柯の思想（上） 井上智勝 埼玉大学紀要（教養学部）, 巻：60 , 号：2 , 開始ページ：(1) , 終了ページ：(17)  ／ Domain Shinto: Religious Policies, Guiding Ideas, and Historical Development I
+  科研費: ベトナム近世文書の東アジア文書世界における位置づけ 日本学術振興会, 科学研究費助成事業 基盤研究(B), 基盤研究(B), 2021年04 ／ 東アジアにおける影幀を用いた人霊祭祀研究に対する学際的方法論の構築 日本学術振興会, 科学研究費助成事業 挑戦的研究(萌芽), 挑戦的研究( ／ 史料形態の検討を通じた日朝越比較史研究の基盤形成 日本学術振興会, 科学研究費助成事業 挑戦的萌芽研究, 挑戦的萌芽研究, 2016年04月
+#164 佐藤 雅浩 | 人文社会科学研究科 社会学研究領域／教養学部 教養学科 | 自動:層[人・社会]度49
+  KW: 
+  分野: 人文・社会, 社会学
+  論文: 精神医学的治療に対する選好の規定要因 佐藤雅浩 埼玉大学紀要（教養学部）, 巻：61 , 号：2 , 開始ページ：43 , 終了ページ：61 , 2026年 ／ 精神科薬物療法を支持するのはどのような人々か：一般人口を対象とした社会調査データの分析から 佐藤雅浩 埼玉大学紀要（教養学部）, 巻：60 , 号：2 ,  ／ 1980～90年代の大衆的な精神疾患言説 佐藤雅浩 日本アジア研究, 号：22 , 開始ページ：61 , 終了ページ：78 , 2025年03月 ／ 戦後日本のノイローゼ言説について 精神医学史研究, 巻：28 , 号：2 , 開始ページ：130 , 終了ページ：134 , 2024年11月
+  科研費: 「心」と「精神」をめぐる知の普及とその効果に関する社会学的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2025年04月  ／ 人口減少社会における多重的社会問題の総合的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2022年04月01日 - 202 ／ 語り・身体・イメージの連関と変容の学際的研究―エスノメディアロジーの構築 日本学術振興会, 科学研究費助成事業, 挑戦的研究(萌芽), 20
+#165 大茂矢 由佳 | 人文社会科学研究科 社会学研究領域／教養学部 教養学科 | 自動:層[人・社会]度53
+  KW: 
+  分野: 
+  論文: 韓国にとってのロシア・ウクライナ戦争：定性・定量分析の融合の試み 岩下 明裕; 大茂矢 由佳; 洪 琇振 ロシア・東欧研究, 巻：54 , 開始ページ：93 ／ 2023年入管法改正をめぐる国会審議の争点―国会会議録の定量テキスト分析による予備的研究― 大茂矢 由佳 埼玉大学紀要（教養学部）, 巻：60 , 号：2  ／ Discussion or Monologue?: Insights into Japanese Twitter Discourse on #kiko-he ／ 転機を迎えた日本の難民政策と日本人の対難民意識の変遷―ミャンマー、アフガニスタン、ウクライナでの政変を経て― 滝澤 三郎; 大茂矢 由佳 政治社会論叢, 号
+  科研費: 日本における難民・強制移民への意識と社会受容に関する実証分析 日本学術振興会, 科学研究費助成事業, 若手研究, 2025年04月 - 20 ／ 国際移民の統合に関する実証分析と理論的制度設計に基づく地域社会実装研究 日本学術振興会, 科学研究費助成事業, 挑戦的研究(開拓), 202 ／ 難民・強制移民をめぐるディスコース分析：政治的議論、マスメディア、SNSの比較研究 日本学術振興会, 科学研究費助成事業, 研究活動スタート
+#166 長沢 誠 | 人文社会科学研究科 社会学研究領域／教養学部 教養学科／国際本部 | 自動:層[人・社会]度30
+  KW: 
+  分野: 人文・社会, 高等教育学, 国際教育、 比較教育、大学国際化
+  論文: 特集論文の趣旨：「デモクラシー」のための教育の再考 長沢 誠 アメリカ教育研究, 号：36 , 開始ページ：1 , 終了ページ：3 , 2026年01月 日 ／ 民主主義のための教育再考ー真の市民的関与のための技能育成ー ロバート・A・フィルバック; 訳:長沢 誠 アメリカ教育研究, 号：36 , 開始ページ：13  ／ コロナ禍における「アメリカモデル」の構造的問題—Structural Issues of the "American Model" amid the COV ／ Inclusive Higher Education and the Non-University Sector : A Comparative View 
+  科研費: 持続可能な中小規模私立大学モデルの探求 ：カリフォルニア地域の事例研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年 ／ 非英語圏の大学における講義の英語化の実施過程に関する国際比較研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2018年04月
+#167 三浦 敦 | 人文社会科学研究科 人類学・地理学研究領域／教養学部 教養学科 | 自動:層[人・社会・自然]度55
+  KW: 家族制農業, 土地所有権, 協同組合、経済人類学 協同組合 法 所有 物語 ミメーシス
+  分野: 人文・社会, 経済政策, 農村開発論 | 人文・社会, 文化人類学、民俗学, 経済人類学
+  論文: マナ・供犠・贈与：フランス農村社会の経済取引における人格性 三浦敦 埼玉大学紀要（教養学部）, 巻：61 , 号：2 , 開始ページ：155 , 終了ページ ／ マナ・供犠・技能：フランス農村社会における労働と商品の人格性 三浦敦 埼玉大学紀要（教養学部）, 巻：61 , 号：2 , 開始ページ：139 , 終了ペー ／ Kunio Yanagita et le développement des coopératives agricoles japonaises Atsus ／ マナ・供犠・分業：フランス農村社会における農村工業と社会主義 三浦敦 埼玉大学紀要（教養学部）, 巻：61 , 号：1 , 開始ページ：175 , 終了ペー
+  科研費: 現代セネガルにおける農村協同組織と家族制農業を通して見る開発と国家 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2024年04 ／ 現代市場経済下のセネガル農村における家族制農業の可能性についての人類学的研究 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 20 ／ 日本の若者のボランティアのSNS利用に見る現実の身体とヴァーチャルな身体の交錯 日本学術振興会, 科学研究費助成事業, 挑戦的萌芽研究, 2
+#168 井口 欣也 | 人文社会科学研究科 人類学・地理学研究領域／教養学部 教養学科 | 自動:層[人・社会]度38
+  KW: アンデス考古学、文化遺産、文化人類学、考古学
+  分野: 人文・社会, 考古学 | 人文・社会, 文化人類学、民俗学
+  論文: Pacopampa and Kuntur Wasi: The implications of Two Ceremonial Centers. Inokuch ／ モニュメントにおける記憶と行為の過程－－アンデス文明形成期の神殿を事例として 井口欣也 文化人類学, 巻：89 , 号：2 , 開始ページ：250 , 終了 ／ Transformation Process of the Ceremonial Center and Interactions at Kuntur Was ／ Las excavaciones de la temporada 2019 en Kuntur Wasi Inokuchi,Kinya; Diana Her
+  科研費: モニュメンタリティの視点からみるアンデス文明形成過程の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月 -  ／ 社会的記憶の観点からみたアンデス文明史の再構築 日本学術振興会, 科学研究費助成事業 基盤研究(A), 基盤研究(A), 2020年04月  ／ アンデス文明初期における神殿の資源利用からみた社会複雑化プロセスの研究 日本学術振興会, 科学研究費補助金 基盤研究（B）, 基盤研究(B)
+#169 杉浦 晋 | 人文社会科学研究科 文学研究領域／教養学部 教養学科 | 自動:層[人・社会]度30
+  KW: 
+  分野: 人文・社会, 日本文学
+  論文: 偶感 杉浦晋 日本近代文学館, 号：321 , 開始ページ：11 , 終了ページ：11 , 2024年09月, ［招待有り］ , ［筆頭著者］ 公益財団法人 ／ 太宰治「魚服記」一面 : 完遂された心中の物語 杉浦 晋 埼玉大学紀要. 教養学部, 巻：59 , 号：2 , 開始ページ：213 , 終了ページ：220  ／ 偽書というフェイク : 芥川龍之介、谷崎潤一郎、そして石川淳 杉浦 晋 埼玉大学紀要. 教養学部, 巻：57 , 号：2 , 開始ページ：187 , 終了ペ ／ 石川淳「山桜」をめぐって : ネルヴァルから秋成へ、あるいはロマン主義の克服 杉浦 晋 埼玉大学紀要. 教養学部, 巻：55 , 号：2 , 開始ページ：2
+  科研費: ウクライナの文学教育への協力を通しての世界文学研究の発展 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月01日  ／ ウクライナの文学教育への協力を通しての世界文学研究の発展 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2023年04月 - 2 ／ 編集文献学の実践的展開―文化の継承と教育への応用― 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2016年04月01日 - 2
+#170 西山 尚志 | 人文社会科学研究科 文学研究領域／教養学部 教養学科 | 自動:層[人]度21
+  KW: 中国古代思想史、中国出土文献研究、諸子百家、近現代日本漢学史、近現代中国学術史、漢学復興
+  分野: 人文・社会, 中国哲学、印度哲学、仏教学 | 人文・社会, アジア史、アフリカ史
+  論文: 歴史“抹殺”論争的源流 西山尚志 鄭煒明・羅慧主編、香港大學饒宗頤学術館編『饒宗頤教授百歳華誕國際學術研討會論文集』第三冊（中華書局）, 開始ページ：147 ／ 日本明治初期的"漢学復興"熱潮——近代東亜最初的"漢学熱" 西山尚志 『論道稷下 新材料、新方向下的中国文化』（山東大学出版社）, 開始ページ：95 , 終 ／ 日俄战争后日本的“汉学复兴”热潮 西山尚志 『文史哲』2023年第3期, 号：3 , 開始ページ：152 , 終了ページ：164 , 2023年05月, ［ ／ 20世紀初日本史学争論与漢学復興運動 西山尚志 『国際儒学発展報告2018-2019』（山東友誼出版社）, 開始ページ：322 , 終了ページ：337 , 
+  科研費: 日本埼玉大学図書館等3館漢籍調査与編目 山東省哲学社会科学工作辨公室, 2025年04月 - 2027年12月 山平、李梅訓、鄧紅、張世響、 ／ 近代日本的“儒学復興”運動研究 山東大学, 山東大学人文社会科学研究項目, 2020年04月 - 2023年03月 西山尚志, 研究代表者 ／ 近代日本的儒家经典与出土文献研究 儒家文明協同創新, 山東大学儒家文明協同創新中心研究項目, 2019年12月 - 2021年03月 西山尚
+#171 綿貫 啓一 | 理工学研究科 機械科学部門／工学部 機械工学・システムデザイン学科／研究機構 先端産業国際ラボラトリー | 自動:層[人・自然]度38
+  KW: 
+  分野: 情報通信, ヒューマンインタフェース、インタラクション | 情報通信, 感性情報学 | 情報通信, 知能情報学 | 情報通信, 生命、健康、医療情報学 | 情報通信, ロボティクス、知能機械システム | ものづくり技術（機械・電気電子・化学工学）, 制御、システム工学 | ものづくり技術（機械・電気電子・化学工学）, 設計工学
+  論文: An in silico structural approach to calcified nodules using a viscoelastic mod ／ Natural language processing-based emotion and usage analysis of an AI-powered  ／ Evaluating the impact of an AI-powered chatbot on epilepsy education and stigm ／ The cross-cultural interplay of visual attention and artistic design in comics
+  科研費: 道徳発達の文化差と親子間の転移：認知神経科学的アプローチによる検討 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04 ／ 道徳発達の文化差と親子間の転移：認知神経科学的アプローチによる検討 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2021年04 ／ 身体的引き込みに基づく対話場の生成・制御システム 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2020年04月01日 - 20
+#172 安積 卓也 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[人]度21
+  KW: リアルタイムOS、コンポーネントベース開発、自動運転、システムソフトウェア、組込みシステム
+  分野: 情報通信, 高性能計算 | 情報通信, ソフトウェア | 情報通信, 計算機システム
+  論文: SC-MII: Infrastructure LiDAR-based 3D Object Detection on Edge Devices for Spl ／ Model-Based Development for Event-Driven and Timer-Driven ROS 2 Nodes Consider ／ SplitFed-CKD: SplitFed Learning with Contrastive Learning and Knowledge Distil ／ FMP3+TECS/Rust: Memory-Safe Component Framework for Multiprocessor Embedded Sy
+  科研費: モデルベース開発が導く自律的な設計探索と検証プロセスの革新 科学技術振興機構, 戦略的な研究開発の推進 創発的研究支援事業, 2025年 - ／ 次世代車載基盤システムのための形式手法と検証ツールの創出 科学技術振興機構, 戦略的な研究開発の推進 戦略的創造研究推進事業 CREST,  ／ モビリティ革新に向けた大規模点群のリアルタイム推論のための分散機械学習理論と基盤 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 
+#173 島田 裕 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[人]度21
+  KW: 
+  分野: 情報通信, ソフトコンピューティング | 情報通信, 感性情報学
+  論文: Analysis of the Effect of Music on Audience Behavior at a Concert Ban Takahiro ／ macOSマシン群におけるメッシュ型NFSホーム共有による分散型計算機ネットワークの構築—Unixにおけるレガシーな技術とモダンな技術の融合— 山田 泰司; ／ A heuristic method for solving the Steiner tree problem in graphs using networ ／ Central emotions and hubs in a colexification network. Mitsuki Fukuya; Tomoko 
+  科研費: ブレインモルフィックコンピューティングハードウェア基盤の拡張と展開 日本学術振興会, 科学研究費助成事業, 基盤研究(S), 2025年04 ／ フィールド・センシングによる集合的感情創発メカニズムの解明 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年04月01日 ／ 次世代配送計画に対する非線形力学系理論を利用したハイパーヒューリスティック手法 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 2
+#174 栗木 一郎 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[人]度21
+  KW: 色覚メカニズム、脳機能計測、視覚情報の脳内表現
+  分野: 人文・社会, 認知科学 | 人文・社会, 実験心理学, 心理物理学 | ライフサイエンス, 神経科学一般, 脳機能イメージング | 情報通信, 知能ロボティクス | 情報通信, 知覚情報処理
+  論文: 画像変換DNNモデルを利用した色恒常性メカニズムの研究 斉藤輝; 大久保類; 清川宏暁; 篠崎隆志; 栗木一郎 映像情報メディア学会誌, 巻：80 , 号： ／ Can DNN models simulate appearance variations of #TheDress? Ichiro Kuriki; Hik ／ Individual variability in steady-state VEP responses for hues sweeping around  ／ Effects of inter-stimulus interval on the analysis of color representation in 
+  科研費: 脳活動および知覚の個人差に基づく脳内色情報表現の研究 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2024年04月 - 202 ／ ＡＩの導入による総合的錯視研究の新展開 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2021年04月05日 - 2026年03 ／ 変角光学的要因に基づく「本物らしさ」の質感知覚への能動性の寄与の脳神経機序の解明 日本学術振興会, 科学研究費助成事業, 基盤研究(C), 
+#175 鈴木 亮太 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[人・自然]度34
+  KW: 
+  分野: 
+  論文: I Can See All of You: Supporting User Awareness with Augmented Field-of-View f ／ Crossing over Virtual and Real Experiences through Digital Twin Partner Robot  ／ Pedestrian Tracking Using Ankle-Level 2D-LiDAR Based on ByteTrack Md. Mohibull ／ Impression Evaluation of Chat Robot with Bodily Emotional Expression Incorpora
+  科研費: 法と医療・ケアの実践的基盤－身体と規範のエスノメソドロジー・会話分析 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2024年0 ／ パートナーロボットによるユーザ体験強化の研究 日本学術振興会, 科学研究費助成事業, 若手研究, 2023年04月01日 - 2028年03 ／ 超高齢化社会における医療ケアと日常活動の遠隔技術支援の国際比較研究 日本学術振興会, 科学研究費助成事業, 国際共同研究加速基金(海外連携研
+#176 小林 貴訓 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[人・自然]度42
+  KW: ヒューマンロボットインタラクション、ヒューマンコンピュータインタラクション、コンピュータビジョン
+  分野: 情報通信, 知能ロボティクス | 情報通信, 知覚情報処理
+  論文: Privacy-preserving 3D human skeleton reconstruction from ankle-level 2D LiDAR  ／ I Can See All of You: Supporting User Awareness with Augmented Field-of-View f ／ Crossing Over Virtual and Real Experiences Through Digital Twin Partner Robot  ／ Pedestrian Tracking Using Ankle-Level 2D-LiDAR Based on ByteTrack Md. Mohibull
+  科研費: 人間とロボットとAIの協調と共生のための社会学的ロボット学：その創成と国際的展開 日本学術振興会, 科学研究費助成事業, 基盤研究(A),  ／ 法と医療・ケアの実践的基盤－身体と規範のエスノメソドロジー・会話分析 日本学術振興会, 科学研究費助成事業, 基盤研究(A), 2024年0 ／ 超高齢化社会における医療ケアと日常活動の遠隔技術支援の国際比較研究 日本学術振興会, 科学研究費助成事業, 国際共同研究加速基金(海外連携研
+#177 原田 智広 | 理工学研究科 数理電子情報部門／工学部 情報工学科 | 自動:層[人・自然]度42
+  KW: 進化計算、機械学習、最適化、計算知能
+  分野: 情報通信, 知能情報学 | 情報通信, ソフトコンピューティング
+  論文: A Practical Methodology for Surrogates in Optimization Enrique Alba; Tomohiro  ／ Automatic Generation of Multi-Objective Optimization Benchmark Problems via Ev ／ Multi-Objective Multi-Agent Path Finding Based on Two-Stage Evolutionary Algor ／ Impact of Surrogate Model Selection and Retraining Interval on Energy Efficien
+  科研費: 問題設定へのフィードバックで最適化プロセスを支援する進化計算 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年04月 - ／ 多目的進化計算を用いたエージェント群の戦略的意思決定を実現する強化学習 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年 ／ 最適化ベンチマーク問題自動生成のための大規模言語モデル駆動型進化的アルゴリズム 一般財団法人 高度情報科学技術研究機構, 2025年度学際大
+#178 松岡 浩司 | 理工学研究科 物質科学部門／研究機構 研究推進室／工学部 応用化学科 | 自動:層[人]度17
+  KW: 生理活性物質、生体高分子、糖鎖高分子、糖鎖デンドリマー、糖鎖クラスター、高分子化学、生化学、合成化学、有機化学、複合糖質
+  分野: ライフサイエンス, 生物有機化学 | ナノテク・材料, 有機合成化学 | ナノテク・材料, 高分子化学 | ライフサイエンス, 薬系化学、創薬科学, 水溶性高分子、デンドリマー、ゲル | ナノテク・材料, ナノバイオサイエンス, 糖鎖材料、生体適合材料
+  論文: Effect of sulfur oxidation state on aggregation-related and interfacial behavi ／ Length and density of α2-3 sialyllactose-containing chains on glycopolymers de ／ Impact of zwitterionic valency on the self-assembly and membrane adhesion of d ／ Functional inhibition of wheat germ agglutinin by glycodendrimers: Interplay o
+  科研費: 糖鎖クラスターによる腫瘍関連マクロファージの高感度検出 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2024年04月 - 20 ／ 糖鎖還元法を用いた病原体検出金ナノ微粒子の大量合成技術 日本学術振興会, 科学研究費助成事業, 挑戦的萌芽研究, 2016年04月01日 - ／ C型肝炎ウイルス糖ペプチドを用いた中和抗体作製と、新規診断技術への応用 日本学術振興会, 科学研究費助成事業, 基盤研究(B), 2013年

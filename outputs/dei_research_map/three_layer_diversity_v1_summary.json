@@ -1,0 +1,23 @@
+{
+  "definition": "ダイバーシティ科学とは、人・社会・自然に存在する多様性を尊重するだけでなく、それらの相互作用を通じて生じる課題を分析し、公正で持続可能な社会の実現を目指す学際的研究領域である。",
+  "source": "https://rdb.eva.saitama-u.ac.jp/search/search.html?typeSearch=mFreeword&keyword=&lang=ja&st=researcher&type=s&page=1&size=500",
+  "collectedAt": "2026-07-03T06:53:14.733Z",
+  "allFacultyRetrieved": 434,
+  "candidateFaculty": 283,
+  "mappedFaculty": 93,
+  "edges": 560,
+  "layerCounts": {
+    "社会の多様性": 36,
+    "生態系・自然の多様性": 35,
+    "人の多様性": 22
+  },
+  "connectorCounts": {
+    "持続可能性": 7,
+    "社会実装・地域連携": 13,
+    "公正・人権": 17,
+    "包摂・参加": 21,
+    "ウェルビーイング": 6,
+    "レジリエンス": 19
+  },
+  "method": "Three-layer diversity science map. Faculty are scored by Human Diversity, Social Diversity, and Ecological Diversity concepts, then evaluated by bridging concepts including justice/human rights, inclusion, sustainability, coexistence, resilience, well-being, social implementation, and regional collaboration."
+}

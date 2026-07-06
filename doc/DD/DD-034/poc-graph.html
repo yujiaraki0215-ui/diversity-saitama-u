@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ダイバーシティ科学マップ PoC (14名)｜DD-034-1</title>
+<style>
+  :root{ --ink:#1a2233; --sub:#5b6675; --line:#e2e6ee; --bg:#f7f9fc; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; color:var(--ink); background:var(--bg); }
+  header{ padding:18px 22px 12px; border-bottom:1px solid var(--line); background:#fff; }
+  h1{ font-size:18px; margin:0 0 4px; }
+  .def{ font-size:12.5px; color:var(--sub); max-width:900px; line-height:1.6; }
+  .def b{ color:var(--ink); }
+  .note{ font-size:11.5px; color:var(--sub); margin-top:6px; }
+  .wrap{ display:flex; flex-wrap:wrap; }
+  .graph{ flex:1 1 640px; min-width:320px; }
+  svg{ width:100%; height:72vh; min-height:460px; display:block; }
+  aside{ width:250px; padding:16px 18px; border-left:1px solid var(--line); background:#fff; font-size:12px; }
+  aside h2{ font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--sub); margin:0 0 8px; }
+  .leg{ display:flex; align-items:center; gap:8px; margin:5px 0; }
+  .dot{ width:14px; height:14px; border-radius:50%; flex:none; }
+  .lg-line{ width:26px; height:0; flex:none; }
+  .edge-c{ stroke:#9fb0c8; }
+  .edge-a{ stroke:#e8663d; }
+  .lbl{ font-size:11px; fill:var(--ink); paint-order:stroke; stroke:#fff; stroke-width:3px; stroke-linejoin:round; pointer-events:none; }
+  .lbl.dim{ fill:#9aa4b2; }
+  circle.node{ cursor:grab; stroke:#fff; stroke-width:1.5px; }
+  circle.tri{ stroke:#f5b300; stroke-width:3px; }
+  #tip{ position:fixed; pointer-events:none; background:#1a2233; color:#fff; font-size:11.5px; padding:6px 9px; border-radius:6px; opacity:0; transition:opacity .1s; max-width:220px; line-height:1.5; z-index:9; }
+  .foot{ padding:8px 22px 16px; font-size:11px; color:var(--sub); border-top:1px solid var(--line); background:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ダイバーシティ科学マップ ― PoC (14名) <span style="font-weight:400;color:#5b6675;font-size:13px;">DD-034-1 / 埼玉大RDB</span></h1>
+  <div class="def"><b>ダイバーシティ科学</b>とは、人・社会・自然に存在する多様性を尊重するだけでなく、それらの相互作用を通じて生じる課題を分析し、公正で持続可能な社会の実現を目指す学際的研究領域である。</div>
+  <div class="note">※ 全434名から意図的に14名を抽出した検証用サンプル。分類は暫定スコア式v0（副学長レビュー前）。ノードをドラッグできます。</div>
+</header>
+<div class="wrap">
+  <div class="graph">
+    <svg id="svg" viewBox="0 0 960 640" preserveAspectRatio="xMidYMid meet"></svg>
+  </div>
+  <aside>
+    <h2>層（ノード色）</h2>
+    <div class="leg"><span class="dot" style="background:#7c4dff"></span>人の多様性</div>
+    <div class="leg"><span class="dot" style="background:#2196f3"></span>社会の多様性</div>
+    <div class="leg"><span class="dot" style="background:#43a047"></span>自然の多様性</div>
+    <div class="leg"><span class="dot" style="background:#fff;border:3px solid #f5b300"></span>三層横断（学際）</div>
+    <div class="leg"><span class="dot" style="background:#c2c8d2"></span>非該当（DS外）</div>
+    <h2 style="margin-top:16px">エッジ（つながり）</h2>
+    <div class="leg"><span style="display:inline-block;width:26px;height:0;border-top:3px solid #e8663d;flex:none"></span>実結合：共著・科研費共同</div>
+    <div class="leg"><span style="display:inline-block;width:26px;height:0;border-top:2px dashed #9fb0c8;flex:none"></span>概念結合：層・関係軸が近い</div>
+    <h2 style="margin-top:16px">ノードの大きさ</h2>
+    <div style="color:#5b6675">DS該当度（0–100）に比例</div>
+  </aside>
+</div>
+<div class="foot">実結合3本（田代–渡辺／山中・磯田・荒木の学部長裁量プロジェクト「多様性と包摂」）・概念結合24本。概念結合は関係軸8種のコサイン類似≥0.7かつ共有層≥1。</div>
+<div id="tip"></div>
+<script>
+const COL={ '人':'#7c4dff','社会':'#2196f3','自然':'#43a047','非':'#c2c8d2' };
+const nodes=[
+ {id:0,name:'田代 美江子',g:'人',s:64,tri:false,ds:true,lay:'人・社会',note:'ジェンダー/包括的性教育'},
+ {id:1,name:'瀬山 紀子',g:'人',s:60,tri:false,ds:true,lay:'人・社会',note:'障害/公務非正規'},
+ {id:2,name:'渡辺 大輔',g:'人',s:64,tri:false,ds:true,lay:'人・社会',note:'性の多様性/包摂'},
+ {id:3,name:'山中 冴子',g:'人',s:60,tri:false,ds:true,lay:'人・社会',note:'障害/インクルーシブ教育'},
+ {id:4,name:'對馬 果莉',g:'人',s:43,tri:false,ds:true,lay:'人',note:'ケアの倫理/フェミニズム'},
+ {id:5,name:'越智 貴子',g:'人',s:81,tri:true,ds:true,lay:'人・社会・自然',note:'移民/防災（三層横断・最高スコア）'},
+ {id:6,name:'磯田 三津子',g:'人',s:60,tri:false,ds:true,lay:'人・社会',note:'多文化共生/社会正義'},
+ {id:7,name:'持木 克之',g:'社会',s:60,tri:false,ds:true,lay:'社会・自然',note:'環境計画/レジリエンス'},
+ {id:8,name:'東 智美',g:'社会',s:74,tri:true,ds:true,lay:'人・社会・自然',note:'資源管理/家族農業（三層横断）'},
+ {id:9,name:'荒木 祐二',g:'自然',s:32,tri:false,ds:true,lay:'自然',note:'保全生態/生物多様性（境界事例）'},
+ {id:10,name:'蔭山 健介',g:'非',s:4,tri:false,ds:false,lay:'非該当',note:'AEセンサ工学（「生物のAE」＝語一致のみ→除外）'},
+ {id:11,name:'田所 千治',g:'非',s:4,tri:false,ds:false,lay:'非該当',note:'トライボロジー'},
+ {id:12,name:'道下 佳寛',g:'非',s:0,tri:false,ds:false,lay:'非該当',note:'物性物理'},
+ {id:13,name:'齋藤 英樹',g:'非',s:0,tri:false,ds:false,lay:'非該当',note:'結晶構造化学'},
+];
+const edges=[
+ {s:0,t:2,type:'a'},{s:3,t:9,type:'a'},{s:6,t:9,type:'a'},
+ {s:0,t:1,w:.91,type:'c'},{s:0,t:3,w:.97,type:'c'},{s:0,t:4,w:.94,type:'c'},{s:0,t:5,w:.76,type:'c'},{s:0,t:6,w:.91,type:'c'},
+ {s:1,t:2,w:.91,type:'c'},{s:1,t:3,w:.87,type:'c'},{s:1,t:4,w:.97,type:'c'},{s:1,t:5,w:.71,type:'c'},{s:1,t:6,w:.75,type:'c'},
+ {s:2,t:3,w:.97,type:'c'},{s:2,t:4,w:.94,type:'c'},{s:2,t:5,w:.76,type:'c'},{s:2,t:6,w:.91,type:'c'},
+ {s:3,t:4,w:.90,type:'c'},{s:3,t:5,w:.77,type:'c'},{s:3,t:6,w:.88,type:'c'},
+ {s:4,t:6,w:.78,type:'c'},
+ {s:5,t:6,w:.83,type:'c'},{s:5,t:7,w:.89,type:'c'},{s:5,t:8,w:.89,type:'c'},
+ {s:7,t:8,w:.87,type:'c'},{s:7,t:9,w:.92,type:'c'},{s:8,t:9,w:.84,type:'c'},
+];
+const W=960,H=640, svg=document.getElementById('svg'), NS='http://www.w3.org/2000/svg';
+const rad=n=> n.ds ? 9+n.s/6 : 7;
+// 初期配置：円状
+nodes.forEach((n,i)=>{ const a=i/nodes.length*Math.PI*2; n.x=W/2+Math.cos(a)*180; n.y=H/2+Math.sin(a)*150; n.vx=0; n.vy=0; });
+const eByNode=nodes.map(()=>[]); edges.forEach(e=>{eByNode[e.s].push(e);eByNode[e.t].push(e);});
+// 力学シミュレーション
+function tick(){
+  for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+    const a=nodes[i],b=nodes[j]; let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy||1,d=Math.sqrt(d2);
+    const rep=7400/d2; const fx=dx/d*rep, fy=dy/d*rep; a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;
+  }
+  edges.forEach(e=>{ const a=nodes[e.s],b=nodes[e.t]; let dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1;
+    const target=e.type==='a'?95:140; const k=(e.type==='a'?.045:.02)*(d-target);
+    const fx=dx/d*k, fy=dy/d*k; a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy; });
+  nodes.forEach(n=>{ n.vx+=(W/2-n.x)*0.008; n.vy+=(H/2-n.y)*0.008;
+    if(n===drag) return; n.x+=n.vx*0.85; n.y+=n.vy*0.85; n.vx*=0.82; n.vy*=0.82;
+    n.x=Math.max(40,Math.min(W-40,n.x)); n.y=Math.max(30,Math.min(H-30,n.y)); });
+}
+// 描画
+let gEdges='',gNodes='';
+svg.innerHTML='<g id="ge"></g><g id="gn"></g>';
+const ge=svg.querySelector('#ge'), gn=svg.querySelector('#gn');
+edges.forEach((e,i)=>{ const l=document.createElementNS(NS,'line'); l.setAttribute('class',e.type==='a'?'edge-a':'edge-c');
+  l.setAttribute('stroke-width', e.type==='a'?3:Math.max(.8,(e.w-0.6)*4));
+  if(e.type==='c'){ l.setAttribute('stroke-dasharray','4 3'); l.setAttribute('opacity',0.75);} e._el=l; ge.appendChild(l); });
+nodes.forEach(n=>{ const c=document.createElementNS(NS,'circle'); c.setAttribute('class','node'+(n.tri?' tri':''));
+  c.setAttribute('r',rad(n)); c.setAttribute('fill',COL[n.g]); c.setAttribute('opacity',n.ds?1:0.55); n._el=c; gn.appendChild(c);
+  const t=document.createElementNS(NS,'text'); t.setAttribute('class','lbl'+(n.ds?'':' dim')); t.setAttribute('text-anchor','middle'); t.textContent=n.name; n._t=t; gn.appendChild(t);
+  c.addEventListener('mousedown',ev=>{drag=n;ev.preventDefault();});
+  c.addEventListener('mousemove',ev=>showTip(ev,n)); c.addEventListener('mouseleave',hideTip);
+});
+function render(){ edges.forEach(e=>{const a=nodes[e.s],b=nodes[e.t];e._el.setAttribute('x1',a.x);e._el.setAttribute('y1',a.y);e._el.setAttribute('x2',b.x);e._el.setAttribute('y2',b.y);});
+  nodes.forEach(n=>{ n._el.setAttribute('cx',n.x); n._el.setAttribute('cy',n.y); n._t.setAttribute('x',n.x); n._t.setAttribute('y',n.y-rad(n)-4); }); }
+let drag=null;
+const tip=document.getElementById('tip');
+function showTip(ev,n){ tip.innerHTML='<b>'+n.name+'</b><br>層: '+n.lay+'<br>DS該当度: '+n.s+(n.ds?'':' （非該当）')+'<br>'+n.note; tip.style.left=(ev.clientX+12)+'px'; tip.style.top=(ev.clientY+12)+'px'; tip.style.opacity=1; }
+function hideTip(){ tip.style.opacity=0; }
+addEventListener('mousemove',ev=>{ if(!drag)return; const r=svg.getBoundingClientRect(); drag.x=(ev.clientX-r.left)/r.width*W; drag.y=(ev.clientY-r.top)/r.height*H; drag.vx=drag.vy=0; });
+addEventListener('mouseup',()=>drag=null);
+function loop(){ for(let k=0;k<2;k++) tick(); render(); requestAnimationFrame(loop); }
+for(let k=0;k<220;k++) tick(); loop();
+</script>
+</body>
+</html>

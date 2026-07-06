@@ -1,0 +1,18 @@
+{
+  "source": "https://rdb.eva.saitama-u.ac.jp/search/search.html?typeSearch=mFreeword&keyword=&lang=ja&st=researcher&type=s&page=1&size=500",
+  "collectedAt": "2026-07-03T06:53:14.733Z",
+  "allFaculty": 434,
+  "detailedFaculty": 434,
+  "potentialFacultyThreshold": 3.0,
+  "potentialFaculty": 364,
+  "edges": 51940,
+  "axes": {
+    "human_social": "人間・社会の多様性",
+    "nature_environment": "自然・環境の多様性",
+    "learning": "学びの多様性",
+    "technology_inclusion": "技術と包摂",
+    "policy_economy": "制度・政策・経済",
+    "cocreation": "共創・実装"
+  },
+  "method": "All faculty N=434. Concepts extracted from profile, research keywords, research areas, papers, MISC, books, and project titles. Japanese/English variants are normalized by concept dictionary. Search-hit candidates are not used as the mother population."
+}

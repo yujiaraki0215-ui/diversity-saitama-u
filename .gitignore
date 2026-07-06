@@ -1,0 +1,12 @@
+# 大容量・再生成可能なRDB取得キャッシュ（rdb_fetch.ps1で再取得可能）
+outputs/rdb/html/
+
+# Python / Node
+__pycache__/
+node_modules/
+
+# Excel の一時ロックファイル
+~$*
+
+# Playwright MCP
+.playwright-mcp/
