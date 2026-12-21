@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>専門性×社会課題 接点マップ（試作15名）</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff;
+  --ink: #191919; --ink-2: #666666; --ink-3: #9a9a9a;
+  --hair: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+  --c-h: #f47230; --c-s: #257de0; --c-e: #00b894; --c-m: #666666;
+  --chip: #f1f1f1; --accent-bg: #eef5fd;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919;
+    --ink: #efefef; --ink-2: #9c9c9c; --ink-3: #6b6b6b;
+    --hair: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --c-h: #e76624; --c-s: #338ced; --c-e: #00a888; --c-m: #9c9c9c;
+    --chip: #262626; --accent-bg: #16263a;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919;
+  --ink: #efefef; --ink-2: #9c9c9c; --ink-3: #6b6b6b;
+  --hair: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+  --c-h: #e76624; --c-s: #338ced; --c-e: #00a888; --c-m: #9c9c9c;
+  --chip: #262626; --accent-bg: #16263a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root {
+  background: var(--page); color: var(--ink); min-height: 100vh;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  font-size: 14px; line-height: 1.6; padding: 24px;
+}
+.wrap { max-width: 1240px; margin: 0 auto; }
+h1 { font-size: 20px; margin: 0 0 4px; font-weight: 650; }
+.sub { color: var(--ink-2); margin: 0 0 16px; max-width: 900px; }
+.note { color: var(--ink-2); font-size: 12px; }
+
+/* filters: one row above the chart */
+.filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin: 0 0 12px; }
+.seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; }
+.seg button { background: var(--surface); color: var(--ink); border: 0; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--axis); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.flabel { color: var(--ink-2); font-size: 12px; margin-right: 6px; }
+
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; }
+@media (max-width: 1100px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 16px; }
+.chart-card { padding: 12px 8px 8px; overflow-x: auto; }
+
+/* legend */
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 12px; color: var(--ink-2); margin: 0 8px 6px; }
+.legend .item { display: inline-flex; align-items: center; gap: 6px; }
+.legend svg { overflow: visible; }
+
+/* svg marks */
+svg text { fill: var(--ink); font-size: 13px; }
+.t2 { fill: var(--ink-2); font-size: 11px; }
+.layer-h { font-size: 12px; font-weight: 650; }
+.edge { fill: none; stroke-linecap: round; transition: opacity .15s; }
+.edge.dim { opacity: 0.08; }
+.edge.off { display: none; }
+.hit { fill: none; stroke: transparent; stroke-width: 12; cursor: pointer; pointer-events: stroke; }
+.hit.off { display: none; }
+.pnode, .inode { cursor: pointer; }
+.pnode .lab, .inode .lab { transition: opacity .15s; }
+.pnode.dim, .inode.dim { opacity: 0.25; }
+.pnode:focus, .inode:focus { outline: none; }
+.pnode:focus-visible .bg, .inode:focus-visible .bg { stroke: var(--ink-2); stroke-width: 1.5; }
+.panel { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; }
+.pnode.focus text.name { font-weight: 700; }
+.pnode .bg, .inode .bg { fill: transparent; }
+.pnode:hover .bg, .inode:hover .bg { fill: var(--chip); }
+.inode.empty text { fill: var(--ink-3); }
+
+/* side panel */
+.panel h2 { font-size: 15px; margin: 0 0 6px; }
+.panel h3 { font-size: 13px; margin: 14px 0 6px; color: var(--ink-2); font-weight: 600; }
+.kpi { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 8px 0 4px; }
+.kpi div { background: var(--chip); border-radius: 8px; padding: 8px 10px; }
+.kpi b { display: block; font-size: 20px; line-height: 1.2; }
+.kpi span { font-size: 12px; color: var(--ink-2); }
+.pairs { list-style: none; margin: 0; padding: 0; }
+.pairs li button { all: unset; display: block; width: 100%; cursor: pointer; padding: 7px 8px; border-radius: 8px; }
+.pairs li button:hover, .pairs li button:focus-visible { background: var(--chip); outline: none; }
+.pairs .who { font-weight: 600; font-size: 13px; }
+.pairs .why { color: var(--ink-2); font-size: 12px; }
+.chip { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 999px; background: var(--chip); color: var(--ink-2); margin-left: 4px; white-space: nowrap; }
+.chip.done { background: var(--accent-bg); color: var(--ink); }
+.contact { border-top: 1px solid var(--hair); padding: 10px 0 2px; }
+.contact .head { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; transform: translateY(1px); }
+.contact .title { font-weight: 600; }
+.contact .meta { font-size: 12px; color: var(--ink-2); }
+.contact p { margin: 4px 0; }
+.contact .ev { font-size: 11px; color: var(--ink-2); }
+.wg { margin-top: 12px; padding: 8px 10px; background: var(--chip); border-radius: 8px; font-size: 12px; }
+.hint { color: var(--ink-2); font-size: 12px; }
+.back { all: unset; cursor: pointer; color: var(--ink-2); font-size: 12px; text-decoration: underline; }
+
+/* tooltip */
+.tip { position: fixed; pointer-events: none; z-index: 10; max-width: 340px; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--ring); border-radius: 8px; padding: 8px 10px; font-size: 12px; line-height: 1.5;
+  box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none; }
+.tip b { font-size: 13px; }
+.tip .meta { color: var(--ink-2); }
+
+/* table view */
+details.table { margin-top: 16px; }
+details.table summary { cursor: pointer; color: var(--ink-2); }
+table { border-collapse: collapse; width: 100%; font-size: 12px; margin-top: 8px; background: var(--surface); }
+th, td { border-bottom: 1px solid var(--hair); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { color: var(--ink-2); font-weight: 600; }
+@media (forced-colors: active) { .edge { stroke: CanvasText !important; } }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <h1>専門性×社会課題 接点マップ（試作15名）</h1>
+  <p class="sub">「ダイバーシティ研究をしているのは誰か」ではなく、「一人ひとりの専門性は、ダイバーシティ社会のどの課題にどう貢献しうるか」を描いた図です。
+    左が教員、右が社会課題（人・社会・自然の3層と、多様性の科学）。線は接点で、線種が接点の種類、太さが確度を表します。
+    <span class="note">WG内部の検討資料です。接点はAIによる推定で、本人の確認前です。</span></p>
+
+  <div class="filters" role="group" aria-label="表示の絞り込み">
+    <span><span class="flabel">教員</span><span class="seg" id="f-who">
+      <button aria-pressed="true" data-v="all">全員</button><button aria-pressed="false" data-v="new">従来は該当外だった先生</button></span></span>
+    <span><span class="flabel">確度</span><span class="seg" id="f-conf">
+      <button aria-pressed="true" data-v="1">すべて</button><button aria-pressed="false" data-v="2">中以上</button><button aria-pressed="false" data-v="3">高のみ</button></span></span>
+  </div>
+
+  <div class="grid">
+    <div class="card chart-card">
+      <div class="legend" id="legend"></div>
+      <svg id="chart" role="img" aria-label="教員15名と社会課題16件の接点を結んだ図"></svg>
+    </div>
+    <aside class="card panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <details class="table" id="tableview">
+    <summary>表で見る（接点の一覧）</summary>
+    <div id="table"></div>
+  </details>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+</div>
+
+<script>
+const D = __DATA__;
+
+const LAYER_ORDER = ["H", "S", "E", "M"];
+const LCOLOR = { H: "var(--c-h)", S: "var(--c-s)", E: "var(--c-e)", M: "var(--c-m)" };
+const DASH = { "直接": "", "応用": "7 4", "方法": "1.5 4", "実践": "9 3 2 3" };
+const WIDTH = { "高": 2.6, "中": 1.6, "低": 1.0 };
+const CONF = { "高": 3, "中": 2, "低": 1 };
+const GROUP_ORDER = ["DEIセンター", "人文社会", "教育学部", "理学部", "工学部", "その他"];
+const isNew = p => p.pilot_class === "従来:該当外";
+const shortLabel = s => s.split("（")[0];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+const issues = D.issues;
+const issueById = Object.fromEntries(issues.map(i => [i.id, i]));
+const issueByLabel = Object.fromEntries(issues.map(i => [i.label, i]));
+const people = [...D.people].sort((a, b) => GROUP_ORDER.indexOf(a.group) - GROUP_ORDER.indexOf(b.group));
+const personByName = Object.fromEntries(people.map(p => [p.name, p]));
+const contacts = D.contacts;
+const nContacts = Object.fromEntries(issues.map(i => [i.id, contacts.filter(c => c.issue === i.id).length]));
+
+// ---- geometry -----------------------------------------------------------------
+const W = 800, LX = 236, RX = 548, TOP = 14;
+const ROW = 27, HEAD = 30;
+const iy = {}; let y = TOP;
+const layerHeads = [];
+for (const L of LAYER_ORDER) {
+  layerHeads.push({ L, y: y + 16 }); y += HEAD;
+  for (const i of issues.filter(i => i.layer === L)) { iy[i.id] = y + ROW / 2; y += ROW; }
+}
+const H = y + 8;
+const py = {};
+const step = (H - TOP - 8) / people.length;
+people.forEach((p, k) => { py[p.name] = TOP + step * (k + 0.5); });
+
+const svg = document.getElementById("chart");
+svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+svg.setAttribute("width", W); svg.setAttribute("height", H);
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs = {}, parent = svg) => {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  parent.appendChild(e); return e;
+};
+
+// edges first (under nodes)
+const gEdges = el("g");
+const edgeEls = contacts.map((c, k) => {
+  const y1 = py[c.name], y2 = iy[c.issue];
+  const d = `M${LX},${y1} C${LX + 130},${y1} ${RX - 130},${y2} ${RX},${y2}`;
+  const layer = issueById[c.issue].layer;
+  const path = el("path", { d, class: "edge", stroke: LCOLOR[layer], "stroke-width": WIDTH[c.confidence],
+    "stroke-dasharray": DASH[c.type] }, gEdges);
+  return { c, path };
+});
+const gHits = el("g");
+edgeEls.forEach(e => {
+  const hit = el("path", { d: e.path.getAttribute("d"), class: "hit" }, gHits);
+  e.hit = hit;
+  hit.addEventListener("mousemove", ev => showTip(ev, tipFor(e.c)));
+  hit.addEventListener("mouseleave", hideTip);
+  hit.addEventListener("click", () => setFocus({ kind: "person", id: e.c.name }, true));
+});
+
+// layer headers
+for (const h of layerHeads) {
+  const t = el("text", { x: RX - 8, y: h.y, class: "layer-h" });
+  t.textContent = D.layers[h.L].label;
+  t.style.fill = "var(--ink-2)";
+  el("line", { x1: RX - 8, x2: W - 6, y1: h.y + 6, y2: h.y + 6, stroke: "var(--hair)" });
+}
+
+// issue nodes
+const inodes = {};
+for (const i of issues) {
+  const g = el("g", { class: "inode" + (nContacts[i.id] ? "" : " empty"), tabindex: 0, role: "button",
+    "aria-label": `${i.label}（接点${nContacts[i.id]}件）` });
+  el("rect", { class: "bg", x: RX - 10, y: iy[i.id] - ROW / 2 + 2, width: W - RX + 6, height: ROW - 4, rx: 6 }, g);
+  if (nContacts[i.id]) {
+    el("circle", { cx: RX, cy: iy[i.id], r: 6, fill: LCOLOR[i.layer], stroke: "var(--surface)", "stroke-width": 2 }, g);
+  } else {
+    el("circle", { cx: RX, cy: iy[i.id], r: 5, fill: "var(--surface)", stroke: "var(--axis)", "stroke-width": 1.5 }, g);
+  }
+  const t = el("text", { x: RX + 12, y: iy[i.id] + 4.5, class: "lab" }, g);
+  t.textContent = shortLabel(i.label) + (nContacts[i.id] ? "" : "（接点なし）");
+  const n = el("text", { x: W - 8, y: iy[i.id] + 4.5, class: "t2", "text-anchor": "end" }, g);
+  n.textContent = nContacts[i.id] || "";
+  bindNode(g, { kind: "issue", id: i.id });
+  inodes[i.id] = g;
+}
+
+// person nodes
+const pnodes = {};
+let lastGroup = null;
+for (const p of people) {
+  const g = el("g", { class: "pnode", tabindex: 0, role: "button", "aria-label": `${p.name}（${p.group}）` });
+  el("rect", { class: "bg", x: 2, y: py[p.name] - step / 2 + 2, width: LX + 10, height: step - 4, rx: 6 }, g);
+  // 塗り＝従来のマップでも該当、輪＝従来は該当外（今回新たに接点が見えた）
+  if (isNew(p)) el("circle", { cx: LX, cy: py[p.name], r: 5, fill: "var(--surface)", stroke: "var(--ink)", "stroke-width": 2 }, g);
+  else el("circle", { cx: LX, cy: py[p.name], r: 5.5, fill: "var(--ink)" }, g);
+  const t = el("text", { x: LX - 12, y: py[p.name] + 4.5, "text-anchor": "end", class: "lab" }, g);
+  const t1 = el("tspan", { class: "name" }, t); t1.textContent = p.name;
+  const t2 = el("tspan", { class: "t2", dx: 6 }, t); t2.textContent = p.group;
+  if (!p.n_contacts) { t1.style.fill = "var(--ink-2)"; }
+  bindNode(g, { kind: "person", id: p.name });
+  pnodes[p.name] = g;
+}
+
+// legend
+const lg = document.getElementById("legend");
+lg.innerHTML =
+  LAYER_ORDER.map(L => `<span class="item"><span class="dot" style="background:${LCOLOR[L]}"></span>${esc(D.layers[L].label)}</span>`).join("") +
+  Object.entries(DASH).map(([k, v]) => `<span class="item"><svg width="28" height="8"><line x1="1" y1="4" x2="27" y2="4" stroke="var(--ink-2)" stroke-width="2" stroke-dasharray="${v}" stroke-linecap="round"/></svg>${k}</span>`).join("") +
+  `<span class="item"><svg width="28" height="10"><line x1="1" y1="3" x2="27" y2="3" stroke="var(--ink-2)" stroke-width="2.6"/><line x1="1" y1="8" x2="27" y2="8" stroke="var(--ink-2)" stroke-width="1"/></svg>太いほど確度が高い</span>` +
+  `<span class="item"><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/></svg>従来のマップでは該当外</span>`;
+
+// ---- state & interaction ------------------------------------------------------
+const state = { focus: null, pinned: false, who: "all", conf: 1 };
+
+function bindNode(g, f) {
+  g.addEventListener("mouseenter", () => { if (!state.pinned) setFocus(f, false); });
+  g.addEventListener("mouseleave", () => { if (!state.pinned) setFocus(null, false); });
+  g.addEventListener("click", ev => { ev.stopPropagation(); togglePin(f); });
+  g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); togglePin(f); } });
+}
+function togglePin(f) {
+  const same = state.pinned && state.focus && state.focus.kind === f.kind && state.focus.id === f.id;
+  setFocus(same ? null : f, !same);
+}
+svg.addEventListener("click", () => { if (state.pinned) setFocus(null, false); });
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") setFocus(null, false); });
+
+function setFocus(f, pin) { state.focus = f; state.pinned = !!(f && pin); render(); }
+
+function visibleContact(c) {
+  if (CONF[c.confidence] < state.conf) return false;
+  if (state.who === "new" && !isNew(personByName[c.name])) return false;
+  return true;
+}
+function related(f) {
+  // returns {people:Set, issues:Set, contact:(c)=>bool}
+  if (!f) return null;
+  if (f.kind === "person") {
+    const cs = contacts.filter(c => c.name === f.id);
+    return { people: new Set([f.id]), issues: new Set(cs.map(c => c.issue)), contact: c => c.name === f.id };
+  }
+  if (f.kind === "issue") {
+    const cs = contacts.filter(c => c.issue === f.id);
+    return { people: new Set(cs.map(c => c.name)), issues: new Set([f.id]), contact: c => c.issue === f.id };
+  }
+  if (f.kind === "pair") {
+    const pr = D.pairs[f.id];
+    const iss = new Set(pr["共通課題"].split(" / ").map(l => issueByLabel[l]?.id).filter(Boolean));
+    const ppl = new Set([pr.A, pr.B]);
+    return { people: ppl, issues: iss, contact: c => ppl.has(c.name) && iss.has(c.issue) };
+  }
+}
+
+function render() {
+  const r = related(state.focus);
+  for (const e of edgeEls) {
+    const vis = visibleContact(e.c);
+    e.path.classList.toggle("off", !vis); e.hit.classList.toggle("off", !vis);
+    e.path.classList.toggle("dim", !!r && !r.contact(e.c));
+  }
+  for (const p of people) {
+    const dimByFilter = state.who === "new" && !isNew(p);
+    pnodes[p.name].classList.toggle("dim", dimByFilter || (!!r && !r.people.has(p.name)));
+    pnodes[p.name].classList.toggle("focus", !!r && r.people.has(p.name));
+  }
+  for (const i of issues) inodes[i.id].classList.toggle("dim", !!r && !r.issues.has(i.id));
+  renderPanel();
+}
+
+// ---- panel ----------------------------------------------------------------------
+const panel = document.getElementById("panel");
+const realOf = name => D.real_links.filter(l => l.a === name);
+
+function contactHTML(c, showName) {
+  const i = issueById[c.issue];
+  const also = (c.also || []).map(a => shortLabel(issueById[a].label)).join("・");
+  return `<div class="contact">
+    <div class="head"><span class="dot" style="background:${LCOLOR[i.layer]}"></span>
+      <span class="title">${esc(showName ? c.name : shortLabel(i.label))}</span>
+      <span class="chip">${esc(c.type)}・確度${esc(c.confidence)}</span></div>
+    <div class="meta">${esc(c.angle)}${c.who?.length ? "／対象: " + esc(c.who.join("・")) : ""}${also ? "／関連: " + esc(also) : ""}</div>
+    <p>${esc(c.explanation)}</p>
+    <div class="ev">根拠（研究者総覧）: ${c.evidence.map(esc).join(" ／ ")}</div>
+  </div>`;
+}
+
+function renderPanel() {
+  const f = state.focus;
+  const back = state.pinned ? `<button class="back" onclick="setFocus(null,false)">← 全体に戻る</button>` : "";
+  if (!f) { panel.innerHTML = overviewHTML(); bindPairs(); return; }
+  if (f.kind === "person") {
+    const p = personByName[f.id];
+    const cs = contacts.filter(c => c.name === f.id);
+    const real = realOf(f.id);
+    panel.innerHTML = `${back}
+      <h2>${esc(p.name)} <span class="chip">${esc(p.group)}</span>${isNew(p) ? '<span class="chip">従来は該当外</span>' : ""}</h2>
+      <div class="hint">${esc(p.affiliation)}</div>
+      <p>${esc(p.summary)}</p>
+      ${cs.length ? cs.map(c => contactHTML(c, false)).join("") : `<p class="hint">研究内容からは、社会課題との接点を見いだせませんでした（無理に結びつけていません）。</p>`}
+      ${real.length ? `<h3>学内の実際の共同（科研費・論文）</h3><div>${real.map(l => esc(l.b) + `<span class="chip">科${l.grant}・論${l.paper}</span>`).join("、 ")}</div>` : ""}
+      ${D.ask[f.id] ? `<h3>本人に確認したいこと</h3><p>${esc(D.ask[f.id])}</p>` : ""}
+      <div class="wg"><b>WGメモ</b>（本人には送らない）<br>${esc(D.wg_note[f.id])}</div>`;
+    return;
+  }
+  if (f.kind === "issue") {
+    const i = issueById[f.id];
+    const cs = contacts.filter(c => c.issue === f.id);
+    panel.innerHTML = `${back}<h2><span class="dot" style="background:${LCOLOR[i.layer]}"></span> ${esc(i.label)}</h2>
+      <div class="hint">${esc(D.layers[i.layer].label)}・接点 ${cs.length}件</div>
+      ${cs.length ? cs.map(c => contactHTML(c, true)).join("") : `<p class="hint">試作15名には、この課題との接点がありませんでした。434名に広げた際に、学内の手薄な領域かどうかを確かめます。</p>`}`;
+    return;
+  }
+  if (f.kind === "pair") {
+    const pr = D.pairs[f.id];
+    panel.innerHTML = `${back}<h2>${esc(pr.A)} × ${esc(pr.B)}</h2>
+      <div class="hint">${esc(pr.A部局)} × ${esc(pr.B部局)}・${esc(pr.状態)}${pr.紹介役の候補 ? "・紹介役の候補: " + esc(pr.紹介役の候補) : ""}</div>
+      <p>${esc(pr.組み合わせの理由)}</p>
+      ${contacts.filter(c => related(f).contact(c)).map(c => contactHTML(c, true)).join("")}`;
+  }
+}
+
+function overviewHTML() {
+  const newP = people.filter(isNew);
+  const newWith = newP.filter(p => p.n_contacts > 0).length;
+  const newHigh = newP.filter(p => contacts.some(c => c.name === p.name && c.confidence === "高")).length;
+  const items = D.pairs.map((pr, k) => `<li><button data-pair="${k}">
+      <span class="who">${esc(pr.A)} × ${esc(pr.B)}</span>${pr.状態.startsWith("既に") ? '<span class="chip done">既に共同あり</span>' : ""}${pr.紹介役の候補 ? `<span class="chip">紹介役: ${esc(pr.紹介役の候補)}</span>` : ""}
+      <div class="why">${esc(pr.共通課題.split(" / ").map(shortLabel).join("・"))}</div></button></li>`).join("");
+  return `<h2>試作の結果</h2>
+    <div class="kpi">
+      <div><b>${newWith}/${newP.length}</b><span>従来は該当外だった先生のうち、接点が見つかった人数</span></div>
+      <div><b>${newHigh}</b><span>そのうち確度「高」の接点がある人数</span></div>
+      <div><b>${contacts.length}</b><span>接点の総数（根拠はすべて総覧の原文と照合済み）</span></div>
+      <div><b>${D.pairs.length}</b><span>引き合わせ候補（同じ課題・同じ対象者×異なる分野）</span></div>
+    </div>
+    <p class="hint">教員名や課題にカーソルを合わせると接点が強調されます。クリックで固定、Escで解除。</p>
+    <h3>引き合わせ候補</h3>
+    <ul class="pairs">${items}</ul>`;
+}
+function bindPairs() {
+  panel.querySelectorAll("[data-pair]").forEach(b => {
+    const k = +b.dataset.pair;
+    b.addEventListener("mouseenter", () => { if (!state.pinned) { state.focus = { kind: "pair", id: k }; highlightOnly(); } });
+    b.addEventListener("mouseleave", () => { if (!state.pinned) { state.focus = null; highlightOnly(); } });
+    b.addEventListener("click", () => setFocus({ kind: "pair", id: k }, true));
+  });
+}
+function highlightOnly() { // panel stays as the overview while hovering the pair list
+  const r = related(state.focus);
+  for (const e of edgeEls) e.path.classList.toggle("dim", !!r && !r.contact(e.c));
+  for (const p of people) pnodes[p.name].classList.toggle("dim", (state.who === "new" && !isNew(p)) || (!!r && !r.people.has(p.name)));
+  for (const i of issues) inodes[i.id].classList.toggle("dim", !!r && !r.issues.has(i.id));
+}
+
+// ---- tooltip ------------------------------------------------------------------
+const tip = document.getElementById("tip");
+function tipFor(c) {
+  const i = issueById[c.issue];
+  return `<b>${esc(c.name)} → ${esc(shortLabel(i.label))}</b><div class="meta">${esc(c.type)}・確度${esc(c.confidence)}・${esc(c.angle)}</div><div>${esc(c.explanation)}</div>`;
+}
+function showTip(ev, html) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const pad = 14, w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = ev.clientX + pad, yy = ev.clientY + pad;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - pad;
+  if (yy + h > innerHeight - 8) yy = ev.clientY - h - pad;
+  tip.style.left = x + "px"; tip.style.top = yy + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+
+// ---- filters --------------------------------------------------------------------
+function bindSeg(id, key, cast) {
+  const seg = document.getElementById(id);
+  seg.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    state[key] = cast(b.dataset.v); render();
+  }));
+}
+bindSeg("f-who", "who", String);
+bindSeg("f-conf", "conf", Number);
+
+// ---- table view -----------------------------------------------------------------
+document.getElementById("table").innerHTML = `<table><thead><tr><th>教員</th><th>部局</th><th>社会課題</th><th>種類</th><th>確度</th><th>対象者</th><th>説明文（本人向け）</th></tr></thead><tbody>` +
+  contacts.map(c => `<tr><td>${esc(c.name)}</td><td>${esc(personByName[c.name].group)}</td><td>${esc(issueById[c.issue].label)}</td><td>${esc(c.type)}</td><td>${esc(c.confidence)}</td><td>${esc((c.who || []).join("・"))}</td><td>${esc(c.explanation)}</td></tr>`).join("") +
+  `</tbody></table>`;
+
+render();
+</script>
+</body>
+</html>
